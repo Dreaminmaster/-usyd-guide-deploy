@@ -1,1 +1,30 @@
-{}
+{
+  "city-5709-2026-12-02": {
+    "observations": 1,
+    "firstMissingAt": "2026-11-29T03:03:55.360213Z",
+    "title": "Guitar/bass beginner & intermediate group lessons",
+    "date": "2026-12-02",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/guitar-bass-beginner-group-lesson"
+  },
+  "city-7517-2026-12-02": {
+    "observations": 1,
+    "firstMissingAt": "2026-11-29T03:03:55.360213Z",
+    "title": "Free Salsa Classes in Kings Cross",
+    "date": "2026-12-02",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-salsa-classes-in-woolloomooloo"
+  },
+  "city-6261-2026-12-02": {
+    "observations": 1,
+    "firstMissingAt": "2026-11-29T03:03:55.360213Z",
+    "title": "Salsa Wednesdays at Hay St",
+    "date": "2026-12-02",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/salsa-wednesdays-at-hay-st"
+  },
+  "city-6702-2026-12-03": {
+    "observations": 1,
+    "firstMissingAt": "2026-11-29T03:03:55.360213Z",
+    "title": "Chinese painting for beginners to advanced",
+    "date": "2026-12-03",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/introduction-to-chinese-painting"
+  }
+}
