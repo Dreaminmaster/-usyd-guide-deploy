@@ -1,220 +1,71 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-29T18:43:38.747736Z",
-  "sourceCheckedAt": "2026-11-29T18:43:52.168Z",
+  "checkedAt": "2026-11-30T03:29:04.360132Z",
+  "sourceCheckedAt": "2026-11-30T03:29:18.005Z",
   "hasBaseline": true,
   "latest": [
     {
-      "kind": "possible_reschedule",
-      "id": "city-4128-2026-11-30",
-      "title": "Curtains Jazz Festival",
-      "oldDate": "2026-11-29",
+      "kind": "new",
+      "id": "city-12921-2026-11-30",
+      "title": "Sydney Town Hall Christmas lights show",
       "date": "2026-11-30",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/curtains-jazz-festival",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
       "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
+      "detectedAt": "2026-11-30T03:29:04.360132Z",
+      "notice": "First observed in Radar snapshot"
     },
     {
-      "kind": "possible_reschedule",
-      "id": "city-12882-2026-11-30",
-      "title": "Portraits with a voice",
-      "oldDate": "2026-11-29",
+      "kind": "new",
+      "id": "city-9383-2026-11-30",
+      "title": "Homegrown Christmas at The Rocks",
       "date": "2026-11-30",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/portraits-with-a-voice",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/homegrown-christmas-at-the-rocks",
       "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5583-2026-11-30",
-      "title": "Frontline yoga at the Anzac Memorial",
-      "oldDate": "2026-11-29",
-      "date": "2026-11-30",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-10544-2026-11-30",
-      "title": "Wrap the Community in Support",
-      "oldDate": "2026-11-29",
-      "date": "2026-11-30",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/wrap-the-community-in-support",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8272-2026-11-30",
-      "title": "Floating Christmas Tree",
-      "oldDate": "2026-11-29",
-      "date": "2026-11-30",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/floating-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-11824-2026-11-30",
-      "title": "Christmas under the lucky stars at Market City",
-      "oldDate": "2026-11-29",
-      "date": "2026-11-30",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-10379-2026-11-30",
-      "title": "VERÃO, the Brazilian-Inspired Experience at Zephyr Sky Bar",
-      "oldDate": "2026-11-29",
-      "date": "2026-11-30",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/vero-the-brazilian-inspired-experience-at-zephyr-sky-bar",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-7958-2026-12-02",
-      "title": "Modernism and World Revolution",
-      "oldDate": "2026-11-29",
-      "date": "2026-12-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/modernism-and-world-revolution",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6425-2026-12-02",
-      "title": "Martin Place Christmas Markets",
-      "oldDate": "2026-11-29",
-      "date": "2026-12-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-5709-2026-12-02",
-      "title": "Guitar/bass beginner & intermediate group lessons",
-      "date": "2026-12-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/guitar-bass-beginner-group-lesson",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
+      "detectedAt": "2026-11-30T03:29:04.360132Z",
       "notice": "First observed in Radar snapshot"
     },
     {
       "kind": "new",
-      "id": "city-7517-2026-12-02",
-      "title": "Free Salsa Classes in Kings Cross",
-      "date": "2026-12-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-salsa-classes-in-woolloomooloo",
+      "id": "city-6681-2026-12-01",
+      "title": "Choirs in the City: Martin Place",
+      "date": "2026-12-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place",
       "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6261-2026-12-02",
-      "title": "Salsa Wednesdays at Hay St",
-      "date": "2026-12-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/salsa-wednesdays-at-hay-st",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6702-2026-12-03",
-      "title": "Chinese painting for beginners to advanced",
-      "date": "2026-12-03",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/introduction-to-chinese-painting",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-7963-2026-12-03",
-      "title": "Movement and dance class",
-      "date": "2026-12-03",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/movement-and-dance",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-7949-2026-12-03",
-      "title": "iMeditate free meditation",
-      "date": "2026-12-03",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/meditation-classes",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6269-2026-12-03",
-      "title": "Line Dancing Thursdays at Hay St",
-      "date": "2026-12-03",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/line-dancing-thursdays-at-hay-st",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-3901-2026-12-03",
-      "title": "DJ Nights",
-      "date": "2026-12-03",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dj-nights",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-3421-2026-12-04",
-      "title": "Computer and mobile phone help",
-      "date": "2026-12-04",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/computer-tablet-and-mobile-phone-tech-support-at-redfern",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-10682-2026-12-04",
-      "title": "End of Year Celebration at Ultimo Community Centre",
-      "date": "2026-12-04",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/end-of-year-celebration-at-ultimo-community-centre",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-8270-2026-12-04",
-      "title": "Latin Nights by the Bay",
-      "date": "2026-12-04",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/latin-nights-by-the-bay",
-      "priority": "low",
-      "detectedAt": "2026-11-29T18:43:38.747736Z",
+      "detectedAt": "2026-11-30T03:29:04.360132Z",
       "notice": "First observed in Radar snapshot"
     }
   ],
   "history": [
+    {
+      "kind": "new",
+      "id": "city-12921-2026-11-30",
+      "title": "Sydney Town Hall Christmas lights show",
+      "date": "2026-11-30",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
+      "priority": "low",
+      "detectedAt": "2026-11-30T03:29:04.360132Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-9383-2026-11-30",
+      "title": "Homegrown Christmas at The Rocks",
+      "date": "2026-11-30",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/homegrown-christmas-at-the-rocks",
+      "priority": "low",
+      "detectedAt": "2026-11-30T03:29:04.360132Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6681-2026-12-01",
+      "title": "Choirs in the City: Martin Place",
+      "date": "2026-12-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place",
+      "priority": "low",
+      "detectedAt": "2026-11-30T03:29:04.360132Z",
+      "notice": "First observed in Radar snapshot"
+    },
     {
       "kind": "possible_reschedule",
       "id": "city-4128-2026-11-30",
@@ -450,16 +301,6 @@
       "title": "Homegrown Christmas at The Rocks",
       "date": "2026-11-29",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events/homegrown-christmas-at-the-rocks",
-      "priority": "low",
-      "detectedAt": "2026-11-29T03:03:55.360213Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6681-2026-12-01",
-      "title": "Choirs in the City: Martin Place",
-      "date": "2026-12-01",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place",
       "priority": "low",
       "detectedAt": "2026-11-29T03:03:55.360213Z",
       "notice": "First observed in Radar snapshot"
@@ -1241,33 +1082,13 @@
       "priority": "low",
       "detectedAt": "2026-11-26T04:10:36.124095Z",
       "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-12878-2026-11-28",
-      "title": "Pet Santa Photos",
-      "date": "2026-11-28",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pet-santa-photos",
-      "priority": "low",
-      "detectedAt": "2026-11-26T04:10:36.124095Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "usu-usyd-store-black-friday-sale-2026-2026-11-29",
-      "title": "USYD Store Black Friday Sale · 第4天",
-      "date": "2026-11-29",
-      "url": "https://usu.edu.au/events/usyd-store-black-friday-sale-2026",
-      "priority": "low",
-      "detectedAt": "2026-11-26T04:10:36.124095Z",
-      "notice": "First observed in Radar snapshot"
     }
   ],
   "counts": {
-    "new": 11,
+    "new": 3,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 9,
+    "possibleReschedule": 0,
     "notObserved": 0
   },
   "warning": "A missing listing is NOT confirmation of cancellation. See original organiser."

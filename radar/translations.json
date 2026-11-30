@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-29T18:43:52.296428Z",
+  "updatedAt": "2026-11-30T03:29:18.200339Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 43,
+  "count": 53,
   "entries": {
     "usyd-d9a37489-d6b3-420c-8953-51367df9655d-2026-11-30": {
       "sourceTitle": "Artificial Intelligence and Human Creativity",
@@ -347,6 +347,86 @@
       "sourceSummary": "Got a burning tech question? Get 1:1 tech help at the Library",
       "summaryZh": "",
       "translatedAt": "2026-11-29T18:43:52.296428Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12921-2026-11-30": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5583-2026-11-30": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6393-2026-11-30": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6703-2026-11-30": {
+      "sourceTitle": "Music instrument class",
+      "titleZh": "乐器课程",
+      "sourceSummary": "Learn how to play the ukulele, hulusi and erhu in this fun class for Mandarin and Cantonese speakers",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6954-2026-11-30": {
+      "sourceTitle": "StudioRCC Ableton Live 12: 10-week beginner course",
+      "titleZh": "StudioRCC Ableton Live 12：10周入门课程",
+      "sourceSummary": "Learn the fundamentals of Ableton Live 12. Facilitated by Dyan Tai",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7438-2026-11-30": {
+      "sourceTitle": "Free Salsa Classes in Surry Hills",
+      "titleZh": "萨里山的免费萨尔萨舞课程",
+      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7743-2026-11-30": {
+      "sourceTitle": "StudioRCC beginner singing group lessons",
+      "titleZh": "StudioRCC 初级声乐小组课",
+      "sourceSummary": "Come join this friendly community singing group facilitated by Leo Abisaab.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8272-2026-11-30": {
+      "sourceTitle": "Floating Christmas Tree",
+      "titleZh": "漂浮圣诞树",
+      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-9383-2026-11-30": {
+      "sourceTitle": "Homegrown Christmas at The Rocks",
+      "titleZh": "The Rocks 的本土圣诞节",
+      "sourceSummary": "Embrace a Homegrown Christmas in The Rocks, with festive markets, dining, shopping and summer magic.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10510-2026-12-01": {
+      "sourceTitle": "Speaking Up: Workshop for carers of people with disability",
+      "titleZh": "发声：残疾人士照护者工作坊",
+      "sourceSummary": "Build the skills and confidence to advocate for yourself and the person you care for in this free, practical workshop.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T03:29:18.200339Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
