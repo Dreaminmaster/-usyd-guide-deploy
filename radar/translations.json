@@ -1,18 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-30T03:29:18.200339Z",
+  "updatedAt": "2026-11-30T23:26:26.009686Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 53,
+  "count": 43,
   "entries": {
-    "usyd-d9a37489-d6b3-420c-8953-51367df9655d-2026-11-30": {
-      "sourceTitle": "Artificial Intelligence and Human Creativity",
-      "titleZh": "人工智能与人类创造力",
-      "sourceSummary": "You are invited to join us for one of the most important conversations of the year on the future of creativity in the age of artificial intelligence. 费用说明：free",
-      "summaryZh": "诚邀您与我们一同参与今年最重要的对话之一，探讨人工智能时代创造力的未来。",
-      "translatedAt": "2026-11-13T04:36:45.558567Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-0ed2cd81-df6a-43e4-922c-13eaa43c42a9-2026-12-02": {
       "sourceTitle": "ITLS Seminar Series: Leadership, Policy and Research: Professor Emeritus Avishai (Avi) Ceder",
       "titleZh": "ITLS系列研讨会：领导力、政策和研究： Avishai名誉教授（ AVI ） Ceder",
@@ -253,36 +245,12 @@
       "translatedAt": "2026-11-27T04:17:37.315977Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5193-2026-11-30": {
-      "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
-      "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-11-27T19:30:15.196181Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-10614-2026-12-12": {
       "sourceTitle": "Christmas Latch-Hook Workshop with The Social Outfit",
       "titleZh": "The Social Outfit 圣诞节绒钩编织工坊",
       "sourceSummary": "Make a mini latch-hook rug at this free workshop with The Social Outfit at the Martin Place Christmas Markets.",
       "summaryZh": "",
       "translatedAt": "2026-11-28T18:15:42.055138Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-4128-2026-11-30": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-12882-2026-11-30": {
-      "sourceTitle": "Portraits with a voice",
-      "titleZh": "有声肖像",
-      "sourceSummary": "An online exhibition featuring portraits and stories from people with lived experience of disability.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-7958-2026-12-02": {
@@ -293,140 +261,92 @@
       "translatedAt": "2026-11-29T18:43:52.296428Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10379-2026-11-30": {
-      "sourceTitle": "VERÃO, the Brazilian-Inspired Experience at Zephyr Sky Bar",
-      "titleZh": "VERÃO：Zephyr Sky Bar的巴西风情体验",
-      "sourceSummary": "Enjoy Brazilian-inspired cocktails, bites, live percussion and DJs at Zephyr Sky Bar's rooftop experience.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10520-2026-11-30": {
-      "sourceTitle": "A World Away - Christmas at South Eveleigh",
-      "titleZh": "远离尘嚣——南伊夫利圣诞节",
-      "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10544-2026-11-30": {
-      "sourceTitle": "Wrap the Community in Support",
-      "titleZh": "为社区提供支持",
-      "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-11-30": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-3718-2026-11-30": {
-      "sourceTitle": "Forms and case management help in Mandarin and Hokkien",
-      "titleZh": "提供普通话和闽南语的表格和个案管理帮助",
-      "sourceSummary": "This free service is provided by Chinese Australian Services Society (CASS) trained volunteers and caseworkers.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-4204-2026-11-30": {
-      "sourceTitle": "Come and get techie at Surry Hills Library",
-      "titleZh": "来Surry Hills图书馆体验科技魅力",
-      "sourceSummary": "Got a burning tech question? Get 1:1 tech help at the Library",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-4205-2026-11-30": {
-      "sourceTitle": "Come and get techie at Kings Cross Library",
-      "titleZh": "来国王十字图书馆体验科技魅力",
-      "sourceSummary": "Got a burning tech question? Get 1:1 tech help at the Library",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-12921-2026-11-30": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-11-30": {
-      "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
-      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6393-2026-11-30": {
-      "sourceTitle": "OK? Ok, ok…",
-      "titleZh": "行行行",
-      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6703-2026-11-30": {
-      "sourceTitle": "Music instrument class",
-      "titleZh": "乐器课程",
-      "sourceSummary": "Learn how to play the ukulele, hulusi and erhu in this fun class for Mandarin and Cantonese speakers",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6954-2026-11-30": {
-      "sourceTitle": "StudioRCC Ableton Live 12: 10-week beginner course",
-      "titleZh": "StudioRCC Ableton Live 12：10周入门课程",
-      "sourceSummary": "Learn the fundamentals of Ableton Live 12. Facilitated by Dyan Tai",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7438-2026-11-30": {
-      "sourceTitle": "Free Salsa Classes in Surry Hills",
-      "titleZh": "萨里山的免费萨尔萨舞课程",
-      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7743-2026-11-30": {
-      "sourceTitle": "StudioRCC beginner singing group lessons",
-      "titleZh": "StudioRCC 初级声乐小组课",
-      "sourceSummary": "Come join this friendly community singing group facilitated by Leo Abisaab.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-8272-2026-11-30": {
-      "sourceTitle": "Floating Christmas Tree",
-      "titleZh": "漂浮圣诞树",
-      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-9383-2026-11-30": {
-      "sourceTitle": "Homegrown Christmas at The Rocks",
-      "titleZh": "The Rocks 的本土圣诞节",
-      "sourceSummary": "Embrace a Homegrown Christmas in The Rocks, with festive markets, dining, shopping and summer magic.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-10510-2026-12-01": {
       "sourceTitle": "Speaking Up: Workshop for carers of people with disability",
       "titleZh": "发声：残疾人士照护者工作坊",
       "sourceSummary": "Build the skills and confidence to advocate for yourself and the person you care for in this free, practical workshop.",
       "summaryZh": "",
       "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-4128-2026-12-01": {
+      "sourceTitle": "Curtains Jazz Festival",
+      "titleZh": "库尔蒂内斯爵士音乐节",
+      "sourceSummary": "Live Jazz at Curtains Jazz Club",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12882-2026-12-01": {
+      "sourceTitle": "Portraits with a voice",
+      "titleZh": "有声肖像",
+      "sourceSummary": "An online exhibition featuring portraits and stories from people with lived experience of disability.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5193-2026-12-01": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“生活剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10379-2026-12-01": {
+      "sourceTitle": "VERÃO, the Brazilian-Inspired Experience at Zephyr Sky Bar",
+      "titleZh": "VERÃO：Zephyr Sky Bar的巴西风情体验",
+      "sourceSummary": "Enjoy Brazilian-inspired cocktails, bites, live percussion and DJs at Zephyr Sky Bar's rooftop experience.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10520-2026-12-01": {
+      "sourceTitle": "A World Away - Christmas at South Eveleigh",
+      "titleZh": "远离尘嚣——南伊夫利圣诞节",
+      "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10544-2026-12-01": {
+      "sourceTitle": "Wrap the Community in Support",
+      "titleZh": "为社区提供支持",
+      "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10674-2026-12-01": {
+      "sourceTitle": "Aboriginal & Torres Strait Islander Community Event",
+      "titleZh": "原住民和托雷斯海峡岛民社区活动",
+      "sourceSummary": "Coming together to raise awareness and stand against gender-based violence.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11824-2026-12-01": {
+      "sourceTitle": "Christmas under the lucky stars at Market City",
+      "titleZh": "在Market City的幸运星下欢度圣诞",
+      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-2617-2026-12-01": {
+      "sourceTitle": "Healthy Ageing Hub",
+      "titleZh": "健康老龄化中心",
+      "sourceSummary": "Learn about and access the services and support you need to live well and independently",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5088-2026-12-01": {
+      "sourceTitle": "Musical bingo and $1 dogs",
+      "titleZh": "音乐宾果游戏和 1 美元热狗",
+      "sourceSummary": "Your ultimate Tuesday night out",
+      "summaryZh": "",
+      "translatedAt": "2026-11-30T23:26:26.009686Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
