@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-30T23:26:26.009686Z",
+  "updatedAt": "2026-12-02T08:02:36.554196Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 43,
+  "count": 39,
   "entries": {
     "usyd-0ed2cd81-df6a-43e4-922c-13eaa43c42a9-2026-12-02": {
       "sourceTitle": "ITLS Seminar Series: Leadership, Policy and Research: Professor Emeritus Avishai (Avi) Ceder",
@@ -53,14 +53,6 @@
       "translatedAt": "2026-11-14T22:31:58.631018Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "usyd-eca3b500-a9ba-44a2-8f5d-7621847aee15-2026-12-01": {
-      "sourceTitle": "15th Annual Warren Hogan Memorial Lecture",
-      "titleZh": "第15届沃伦·霍根纪念讲座",
-      "sourceSummary": "The School of Economics warmly invites you to the 15th Annual Warren Hogan Memorial Lecture, featuring keynote speaker Danielle Wood, Chair of the Productivity Commission of Australia. 费用说明：free",
-      "summaryZh": "经济学院诚挚邀请您参加第15届沃伦·霍根纪念年度讲座，主旨演讲嘉宾为澳大利亚生产力委员会主席丹妮尔·伍德（Danielle Wood）。",
-      "translatedAt": "2026-11-14T16:37:42.975602Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-0c76154d-ba3e-4daa-af2f-a3e91f87eb69-2026-12-03": {
       "sourceTitle": "Yasmina Sadiki | Seymour Sounds (Free Event)",
       "titleZh": "Yasmina Sadiki | Seymour Sounds （免费活动）",
@@ -107,14 +99,6 @@
       "sourceSummary": "Celebrate DHIN’s 2026 achievements with a short presentation, networking, drinks, and catering provided. 费用说明：free",
       "summaryZh": "通过简短的演讲、社交、饮品和餐饮，庆祝 DHIN 在 2026 年取得的成就。",
       "translatedAt": "2026-11-14T22:31:23.085360Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usyd-53746926-f79b-47ef-9dc1-a45c71da1256-2026-12-01": {
-      "sourceTitle": "Microeconomics Theory seminar | Jonathan Newton | Kyoto Institute of Economic Research",
-      "titleZh": "微观经济学理论研讨会 | Jonathan Newton | 京都经济研究所",
-      "sourceSummary": "Little Platoons: Coalitional Procedural Rationality and the Provision of Public Goods 费用说明：free",
-      "summaryZh": "小分队：联盟程序理性与公共物品的提供",
-      "translatedAt": "2026-11-17T04:33:16.607511Z",
       "provider": "MyMemory (free, best effort)"
     },
     "usu-city-of-sydney-summer-open-day-2026-12-05": {
@@ -189,14 +173,6 @@
       "translatedAt": "2026-11-24T06:05:56.848326Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "usyd-9173b6d2-371b-4421-b46e-9a155dfdec7c-2026-12-01": {
-      "sourceTitle": "Ithaca Beyond The Odyssey",
-      "titleZh": "《奥德赛》之外的伊萨卡",
-      "sourceSummary": "Hear from Nicholas Flynn about new maritime archaeological research into the Greek island of Ithaca, the famed homeland of Odysseus. 费用说明：paid",
-      "summaryZh": "听尼古拉斯·弗林（Nicholas Flynn）讲述对希腊伊萨卡岛（奥德修斯著名的故乡）进行的新海上考古研究。",
-      "translatedAt": "2026-11-25T04:54:40.299069Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-25df16c4-0929-4d93-8684-0f9681923e18-2026-12-05": {
       "sourceTitle": "Seidler Session 5: Seidler, the Sydney Opera House and thin-shell concrete structures",
       "titleZh": "Seidler系列课程第5讲：Seidler、悉尼歌剧院和薄壳混凝土结构",
@@ -261,92 +237,84 @@
       "translatedAt": "2026-11-29T18:43:52.296428Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10510-2026-12-01": {
-      "sourceTitle": "Speaking Up: Workshop for carers of people with disability",
-      "titleZh": "发声：残疾人士照护者工作坊",
-      "sourceSummary": "Build the skills and confidence to advocate for yourself and the person you care for in this free, practical workshop.",
+    "supra-267388-2026-12-07": {
+      "sourceTitle": "Aboriginal and Torres Strait Islander Network end of year celebration!",
+      "titleZh": "原住民和托雷斯海峡岛民网络年终庆祝活动！",
+      "sourceSummary": "Celebrate the year with the SUPRA Aboriginal and Torres Strait Islander Network! Join us for our end of year get together, free and catered. All Aboriginal and Torres Strait Islander postgrad students welcome. This is a free event, but registration is necessar",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T03:29:18.200339Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-01": {
+    "city-4128-2026-12-02": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12882-2026-12-01": {
+    "city-12882-2026-12-02": {
       "sourceTitle": "Portraits with a voice",
       "titleZh": "有声肖像",
       "sourceSummary": "An online exhibition featuring portraits and stories from people with lived experience of disability.",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5193-2026-12-01": {
+    "city-5193-2026-12-02": {
       "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“生活剧场”展览",
+      "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10379-2026-12-01": {
+    "city-10379-2026-12-02": {
       "sourceTitle": "VERÃO, the Brazilian-Inspired Experience at Zephyr Sky Bar",
       "titleZh": "VERÃO：Zephyr Sky Bar的巴西风情体验",
       "sourceSummary": "Enjoy Brazilian-inspired cocktails, bites, live percussion and DJs at Zephyr Sky Bar's rooftop experience.",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10520-2026-12-01": {
+    "city-10433-2026-12-02": {
+      "sourceTitle": "Connect Sydney: Disability Inclusion Matters",
+      "titleZh": "悉尼连心：残疾人包容至关重要",
+      "sourceSummary": "Build your knowledge and skills on disability inclusion",
+      "summaryZh": "",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10520-2026-12-02": {
       "sourceTitle": "A World Away - Christmas at South Eveleigh",
       "titleZh": "远离尘嚣——南伊夫利圣诞节",
       "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10544-2026-12-01": {
+    "city-10544-2026-12-02": {
       "sourceTitle": "Wrap the Community in Support",
       "titleZh": "为社区提供支持",
       "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10674-2026-12-01": {
-      "sourceTitle": "Aboriginal & Torres Strait Islander Community Event",
-      "titleZh": "原住民和托雷斯海峡岛民社区活动",
-      "sourceSummary": "Coming together to raise awareness and stand against gender-based violence.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-12-01": {
+    "city-11824-2026-12-02": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
+      "titleZh": "在Market City的幸运星空下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-2617-2026-12-01": {
-      "sourceTitle": "Healthy Ageing Hub",
-      "titleZh": "健康老龄化中心",
-      "sourceSummary": "Learn about and access the services and support you need to live well and independently",
+    "city-5583-2026-12-02": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
       "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5088-2026-12-01": {
-      "sourceTitle": "Musical bingo and $1 dogs",
-      "titleZh": "音乐宾果游戏和 1 美元热狗",
-      "sourceSummary": "Your ultimate Tuesday night out",
-      "summaryZh": "",
-      "translatedAt": "2026-11-30T23:26:26.009686Z",
+      "translatedAt": "2026-12-02T08:02:36.554196Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
