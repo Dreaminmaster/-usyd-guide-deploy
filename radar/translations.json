@@ -1,18 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T08:02:36.554196Z",
+  "updatedAt": "2026-12-03T12:40:11.357873Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 39,
+  "count": 35,
   "entries": {
-    "usyd-0ed2cd81-df6a-43e4-922c-13eaa43c42a9-2026-12-02": {
-      "sourceTitle": "ITLS Seminar Series: Leadership, Policy and Research: Professor Emeritus Avishai (Avi) Ceder",
-      "titleZh": "ITLS系列研讨会：领导力、政策和研究： Avishai名誉教授（ AVI ） Ceder",
-      "sourceSummary": "Rethinking Future Urban Mobility: The Central Role of Public Transport and Artificial Intelligence 费用说明：free",
-      "summaryZh": "重新思考未来城市出行：公共交通和人工智能的核心作用",
-      "translatedAt": "2026-11-13T04:36:45.558567Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-a289711c-2a6a-42e8-a9ba-b1c0758a67c2-2026-12-10": {
       "sourceTitle": "Faculty of Engineering Dean's Lecture Series with Dr Alan Finkel AC",
       "titleZh": "Alan Finkel AC博士的工程学院院长系列讲座",
@@ -93,14 +85,6 @@
       "translatedAt": "2026-11-14T22:31:58.631018Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "usyd-ca049a09-28ca-4ee8-8a91-6781e7721e64-2026-12-02": {
-      "sourceTitle": "DHIN End of Year Celebration",
-      "titleZh": "DHIN 年终庆祝活动",
-      "sourceSummary": "Celebrate DHIN’s 2026 achievements with a short presentation, networking, drinks, and catering provided. 费用说明：free",
-      "summaryZh": "通过简短的演讲、社交、饮品和餐饮，庆祝 DHIN 在 2026 年取得的成就。",
-      "translatedAt": "2026-11-14T22:31:23.085360Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usu-city-of-sydney-summer-open-day-2026-12-05": {
       "sourceTitle": "City of Sydney: Summer Open Day",
       "titleZh": "悉尼市：夏季开放日",
@@ -131,22 +115,6 @@
       "sourceSummary": "Markets, Food Trucks, Kids' Fun + Live Music.",
       "summaryZh": "",
       "translatedAt": "2026-11-21T17:36:48.286607Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usu-campus-on-screen-film-festival-2026-12-03": {
-      "sourceTitle": "Campus on Screen Film Festival",
-      "titleZh": "校园银幕电影节",
-      "sourceSummary": "来自 USU 官方活动日历。门票、活动详情与参加资格以官方页面为准。",
-      "summaryZh": "",
-      "translatedAt": "2026-11-23T22:04:32.759459Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usu-campus-on-screen-film-festival-2026-12-04": {
-      "sourceTitle": "Campus on Screen Film Festival · 第2天",
-      "titleZh": "Campus on Screen Film Festival · 第2天",
-      "sourceSummary": "来自 USU 官方活动日历。门票、活动详情与参加资格以官方页面为准。",
-      "summaryZh": "",
-      "translatedAt": "2026-11-23T22:04:32.759459Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-10556-2026-12-07": {
@@ -185,8 +153,8 @@
       "sourceTitle": "Reimagining heritage and museums for the climate emergency",
       "titleZh": "为应对气候紧急情况，重新构想文化遗产和博物馆",
       "sourceSummary": "How can museums help shape a more sustainable future? Join an international panel exploring the role of cultural heritage in climate action and environmental justice. 费用说明：paid",
-      "summaryZh": "",
-      "translatedAt": "2026-11-25T04:54:40.299069Z",
+      "summaryZh": "博物馆如何帮助塑造一个更加可持续的未来？加入国际专家小组，探讨文化遗产在气候行动和环境正义中的作用。",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
     "usyd-2f308ec5-c381-4753-9af4-0d1f02b5f681-2026-12-12": {
@@ -209,8 +177,8 @@
       "sourceTitle": "The Howard Lecture: Sir David W. C. MacMillan",
       "titleZh": "霍华德讲座：大卫·W.C.麦克米伦爵士",
       "sourceSummary": "Get ready to dive into cutting-edge biomedical breakthroughs with Nobel Laureate Sir Dave MacMillan sharing his latest research and ideas. 费用说明：free",
-      "summaryZh": "",
-      "translatedAt": "2026-11-27T04:17:37.315977Z",
+      "summaryZh": "诺贝尔奖得主戴夫·麦克米伦爵士将分享他的最新研究和观点，敬请准备好深入了解尖端的生物医学突破。",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-12862-2026-12-03": {
@@ -229,92 +197,92 @@
       "translatedAt": "2026-11-28T18:15:42.055138Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-7958-2026-12-02": {
-      "sourceTitle": "Modernism and World Revolution",
-      "titleZh": "现代主义与世界革命",
-      "sourceSummary": "Exhibition and Symposium on Modernism and World Revolution",
-      "summaryZh": "",
-      "translatedAt": "2026-11-29T18:43:52.296428Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "supra-267388-2026-12-07": {
       "sourceTitle": "Aboriginal and Torres Strait Islander Network end of year celebration!",
       "titleZh": "原住民和托雷斯海峡岛民网络年终庆祝活动！",
       "sourceSummary": "Celebrate the year with the SUPRA Aboriginal and Torres Strait Islander Network! Join us for our end of year get together, free and catered. All Aboriginal and Torres Strait Islander postgrad students welcome. This is a free event, but registration is necessar",
-      "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "summaryZh": "与悉尼大学研究生代表协会（SUPRA）的土著和托雷斯海峡岛民网络一起庆祝这一年！欢迎参加我们的年终聚会，活动免费，并提供餐饮。欢迎所有原住民和托雷斯海峡岛民研究生参加。这是一场免费活动，但需要报名。",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-02": {
+    "city-4128-2026-12-03": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12882-2026-12-02": {
+    "city-12882-2026-12-03": {
       "sourceTitle": "Portraits with a voice",
       "titleZh": "有声肖像",
       "sourceSummary": "An online exhibition featuring portraits and stories from people with lived experience of disability.",
       "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5193-2026-12-02": {
+    "city-5193-2026-12-03": {
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10379-2026-12-02": {
+    "city-7958-2026-12-03": {
+      "sourceTitle": "Modernism and World Revolution",
+      "titleZh": "现代主义与世界革命",
+      "sourceSummary": "Exhibition and Symposium on Modernism and World Revolution",
+      "summaryZh": "",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10379-2026-12-03": {
       "sourceTitle": "VERÃO, the Brazilian-Inspired Experience at Zephyr Sky Bar",
       "titleZh": "VERÃO：Zephyr Sky Bar的巴西风情体验",
       "sourceSummary": "Enjoy Brazilian-inspired cocktails, bites, live percussion and DJs at Zephyr Sky Bar's rooftop experience.",
       "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10433-2026-12-02": {
-      "sourceTitle": "Connect Sydney: Disability Inclusion Matters",
-      "titleZh": "悉尼连心：残疾人包容至关重要",
-      "sourceSummary": "Build your knowledge and skills on disability inclusion",
-      "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10520-2026-12-02": {
+    "city-10520-2026-12-03": {
       "sourceTitle": "A World Away - Christmas at South Eveleigh",
       "titleZh": "远离尘嚣——南伊夫利圣诞节",
       "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
       "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10544-2026-12-02": {
+    "city-10544-2026-12-03": {
       "sourceTitle": "Wrap the Community in Support",
       "titleZh": "为社区提供支持",
       "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
       "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-02": {
+    "city-11824-2026-12-03": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
       "titleZh": "在Market City的幸运星空下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5583-2026-12-02": {
-      "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
-      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+    "city-12921-2026-12-03": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
       "summaryZh": "",
-      "translatedAt": "2026-12-02T08:02:36.554196Z",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14018-2026-12-03": {
+      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
+      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
+      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
