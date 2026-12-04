@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-03T12:40:11.357873Z",
+  "updatedAt": "2026-12-04T11:04:45.545436Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 35,
+  "count": 32,
   "entries": {
     "usyd-a289711c-2a6a-42e8-a9ba-b1c0758a67c2-2026-12-10": {
       "sourceTitle": "Faculty of Engineering Dean's Lecture Series with Dr Alan Finkel AC",
@@ -45,14 +45,6 @@
       "translatedAt": "2026-11-14T22:31:58.631018Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "usyd-0c76154d-ba3e-4daa-af2f-a3e91f87eb69-2026-12-03": {
-      "sourceTitle": "Yasmina Sadiki | Seymour Sounds (Free Event)",
-      "titleZh": "Yasmina Sadiki | Seymour Sounds （免费活动）",
-      "sourceSummary": "Seymour Sounds is designed for those who want to hear the music breathe. Across six weeks, we are re-opening our courtyard to host an intimate series of back-to-back live sets from the heavyweights and rising stars of Sydney’s vibrant nu jazz and neo-soul scen",
-      "summaryZh": "Seymour Sounds专为那些希望聆听音乐律动的人士打造。在为期六周的时间里，我们将重新开放我们的庭院，举办一系列亲密连场的现场演出，悉尼活力四射的新爵士和新灵魂乐坛的重量级人物和新星将轮番登场。",
-      "translatedAt": "2026-11-14T22:31:23.085360Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-8e3d6ba8-1d17-4f6a-9d1c-f7937e2f53e2-2026-12-05": {
       "sourceTitle": "RIAH | Seymour Sounds (Free Event)",
       "titleZh": "RIAH | Seymour Sounds （免费活动）",
@@ -91,14 +83,6 @@
       "sourceSummary": "已核对 USU 公开活动日期；详情、报名资格和费用请以官方页面为准。",
       "summaryZh": "",
       "translatedAt": "2026-11-17T04:33:16.607511Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usyd-3cff93e7-1cc5-4297-bf05-e8c6a5c0db3c-2026-12-03": {
-      "sourceTitle": "Microeconometrics & Public Policy seminar | Annika Herr | Leibniz University Hannover",
-      "titleZh": "微观计量经济学与公共政策研讨会 | Annika Herr | 汉诺威莱布尼茨大学",
-      "sourceSummary": "Provider Density and Quality in German Home Health Care 费用说明：free",
-      "summaryZh": "德国居家医疗护理服务提供者的密度和质量",
-      "translatedAt": "2026-11-17T19:12:32.819613Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-10373-2026-12-05": {
@@ -181,14 +165,6 @@
       "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12862-2026-12-03": {
-      "sourceTitle": "OLC Art Exhibition",
-      "titleZh": "OLC 艺术展",
-      "sourceSummary": "Celebrate creativity and community at the Ozanam Learning Centre's 6th Annual Art Exhibition.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-27T04:17:37.315977Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-10614-2026-12-12": {
       "sourceTitle": "Christmas Latch-Hook Workshop with The Social Outfit",
       "titleZh": "The Social Outfit 圣诞节绒钩编织工坊",
@@ -205,84 +181,84 @@
       "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-03": {
+    "city-4128-2026-12-04": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12882-2026-12-03": {
+    "city-12882-2026-12-04": {
       "sourceTitle": "Portraits with a voice",
       "titleZh": "有声肖像",
       "sourceSummary": "An online exhibition featuring portraits and stories from people with lived experience of disability.",
       "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5193-2026-12-03": {
+    "city-5193-2026-12-04": {
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-7958-2026-12-03": {
-      "sourceTitle": "Modernism and World Revolution",
-      "titleZh": "现代主义与世界革命",
-      "sourceSummary": "Exhibition and Symposium on Modernism and World Revolution",
-      "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10379-2026-12-03": {
+    "city-10379-2026-12-04": {
       "sourceTitle": "VERÃO, the Brazilian-Inspired Experience at Zephyr Sky Bar",
       "titleZh": "VERÃO：Zephyr Sky Bar的巴西风情体验",
       "sourceSummary": "Enjoy Brazilian-inspired cocktails, bites, live percussion and DJs at Zephyr Sky Bar's rooftop experience.",
       "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10520-2026-12-03": {
+    "city-10458-2026-12-04": {
+      "sourceTitle": "End of year celebration at Pyrmont Community Centre",
+      "titleZh": "Pyrmont社区中心举办的岁末庆祝活动",
+      "sourceSummary": "Enjoy food, mocktails, music and community spirit at Pyrmont Community Centre's year-end event.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10520-2026-12-04": {
       "sourceTitle": "A World Away - Christmas at South Eveleigh",
       "titleZh": "远离尘嚣——南伊夫利圣诞节",
       "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
       "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10544-2026-12-03": {
+    "city-10544-2026-12-04": {
       "sourceTitle": "Wrap the Community in Support",
       "titleZh": "为社区提供支持",
       "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
       "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-03": {
+    "city-10682-2026-12-04": {
+      "sourceTitle": "End of Year Celebration at Ultimo Community Centre",
+      "titleZh": "Ultimo社区中心举办的岁末庆祝活动",
+      "sourceSummary": "Come along and celebrate the end of 2026 with the local community",
+      "summaryZh": "",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11824-2026-12-04": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星空下欢度圣诞",
+      "titleZh": "在Market City的幸运星下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12921-2026-12-03": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+    "city-11857-2026-12-04": {
+      "sourceTitle": "The Rocks Markets: Christmas Edition",
+      "titleZh": "岩石区集市：圣诞版",
+      "sourceSummary": "Discover handcrafted gifts, festive food and a picnic spot at The Rocks Markets this Christmas season.",
       "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-14018-2026-12-03": {
-      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
-      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
-      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
+      "translatedAt": "2026-12-04T11:04:45.545436Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
