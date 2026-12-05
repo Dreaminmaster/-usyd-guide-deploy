@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-05T03:39:47.476803Z",
-  "feedCheckedAt": "2026-12-05T03:39:57.717Z",
+  "checkedAt": "2026-12-05T18:47:40.992514Z",
+  "feedCheckedAt": "2026-12-05T18:47:54.021Z",
   "feedStatus": "ok",
-  "events": 72,
-  "news": 12,
+  "events": 68,
+  "news": 10,
   "sourceCount": 25,
   "archiveMethod": "GitHub Actions",
   "runEvent": "schedule",
-  "lastScheduledRunAt": "2026-12-05T03:39:47.476803Z",
+  "lastScheduledRunAt": "2026-12-05T18:47:40.992514Z",
   "changes": {
-    "new": 5,
+    "new": 22,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 14,
+    "possibleReschedule": 10,
     "notObserved": 0
   },
   "coverage": {
@@ -46,8 +46,10 @@
       "USYD Students · 学生服务",
       "USYD SRC · 本科生权益",
       "SUPRA · 研究生权益",
+      "USU · 全部公开活动",
       "SRC · 本科生代表组织活动",
       "University of Sydney · Sydney Ideas",
+      "USU · Official public event calendar",
       "GPT-reviewed public discoveries (GitHub)"
     ],
     "campusZeroExtracted": [
@@ -56,25 +58,26 @@
       "USYD Students · 学生服务",
       "USYD SRC · 本科生权益",
       "SUPRA · 研究生权益",
+      "USU · 全部公开活动",
       "SRC · 本科生代表组织活动",
-      "University of Sydney · Sydney Ideas"
+      "University of Sydney · Sydney Ideas",
+      "USU · Official public event calendar"
     ],
     "providerCoverage": {
       "USU": {
         "sourceCount": 3,
-        "channelsWithRecords": [
+        "channelsWithRecords": [],
+        "maxChannelRecordCount": 0,
+        "zeroChannels": [
+          "USU 学生会",
           "USU · 全部公开活动",
           "USU · Official public event calendar"
-        ],
-        "maxChannelRecordCount": 1,
-        "zeroChannels": [
-          "USU 学生会"
         ],
         "partialChannels": [
           "USU 学生会",
           "USU · Official public event calendar"
         ],
-        "hasExtractedRecords": true
+        "hasExtractedRecords": false
       },
       "SUPRA": {
         "sourceCount": 3,
@@ -115,7 +118,7 @@
           "City of Sydney · Seminars",
           "City of Sydney · Festivals"
         ],
-        "maxChannelRecordCount": 47,
+        "maxChannelRecordCount": 35,
         "zeroChannels": [
           "City of Sydney · What's On"
         ],
@@ -126,6 +129,7 @@
       }
     },
     "priorityProviderGaps": [
+      "USU",
       "SRC"
     ],
     "complete": false,

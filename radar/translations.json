@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-05T03:39:57.912568Z",
+  "updatedAt": "2026-12-05T18:47:54.142373Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 32,
+  "count": 27,
   "entries": {
     "usyd-a289711c-2a6a-42e8-a9ba-b1c0758a67c2-2026-12-10": {
       "sourceTitle": "Faculty of Engineering Dean's Lecture Series with Dr Alan Finkel AC",
@@ -45,14 +45,6 @@
       "translatedAt": "2026-11-14T22:31:58.631018Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "usyd-8e3d6ba8-1d17-4f6a-9d1c-f7937e2f53e2-2026-12-05": {
-      "sourceTitle": "RIAH | Seymour Sounds (Free Event)",
-      "titleZh": "RIAH | Seymour Sounds （免费活动）",
-      "sourceSummary": "Seymour Sounds is designed for those who want to hear the music breathe. Across six weeks, we are re-opening our courtyard to host an intimate series of back-to-back live sets from the heavyweights and rising stars of Sydney’s vibrant nu jazz and neo-soul scen",
-      "summaryZh": "Seymour Sounds专为那些希望聆听音乐律动的人士打造。在为期六周的时间里，我们将重新开放我们的庭院，举办一系列亲密无间的连续现场演出，悉尼活力四射的新爵士和新灵魂乐坛的重量级人物和新星将轮番登场。",
-      "translatedAt": "2026-11-14T22:31:23.085360Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-cd86264e-5cc5-43ff-8b13-fea6ea7f3eb3-2026-12-10": {
       "sourceTitle": "Hey, Love | Seymour Sounds (Free Event)",
       "titleZh": "嘿，爱| Seymour Sounds （免费活动）",
@@ -67,38 +59,6 @@
       "sourceSummary": "Seymour Sounds is designed for those who want to hear the music breathe. Across six weeks, we are re-opening our courtyard to host an intimate series of back-to-back live sets from the heavyweights and rising stars of Sydney’s vibrant nu jazz and neo-soul scen",
       "summaryZh": "Seymour Sounds专为那些希望聆听音乐律动的人士打造。在为期六周的时间里，我们将重新开放我们的庭院，举办一系列亲密连场的现场演出，悉尼活力四射的新爵士和新灵魂乐坛的重量级人物和新星将轮番登场。",
       "translatedAt": "2026-11-15T01:57:37.445171Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usyd-a04cfa5f-d729-45e3-95f4-5a5723845ed9-2026-12-05": {
-      "sourceTitle": "Sydney University Choir's 2026 Sydney Sings Concert: From Leipzig to London: Christmas Concert",
-      "titleZh": "悉尼大学合唱团2026年悉尼歌唱音乐会：从莱比锡到伦敦：圣诞音乐会",
-      "sourceSummary": "Our 2026 Sydney Sings concert features two brilliant German composers who succeeded at the English Court in London, the great G. F. Handel and his admirer, C.P.E. Bach, the second son of J.S. Bach. 费用说明：paid",
-      "summaryZh": "我们的2026年悉尼歌唱音乐会（Sydney Sings）将上演两位杰出德国作曲家的作品，他们曾在伦敦的英国宫廷取得成功，他们就是伟大的乔治·弗里德里希·亨德尔（G. F. Handel）和他的崇拜者、约翰·塞巴斯蒂安·巴赫（J.S. Bach）的次子卡尔·菲利普·埃马努埃尔·巴赫（C.P.E. Bach）。",
-      "translatedAt": "2026-11-14T22:31:58.631018Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usu-city-of-sydney-summer-open-day-2026-12-05": {
-      "sourceTitle": "City of Sydney: Summer Open Day",
-      "titleZh": "悉尼市：夏季开放日",
-      "sourceSummary": "已核对 USU 公开活动日期；详情、报名资格和费用请以官方页面为准。",
-      "summaryZh": "",
-      "translatedAt": "2026-11-17T04:33:16.607511Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10373-2026-12-05": {
-      "sourceTitle": "2026 Mudgin-Gal Women's Festival",
-      "titleZh": "2026年Mudgin-Gal妇女节",
-      "sourceSummary": "Celebrate Aboriginal women's strength and culture with performances, workshops and storytelling.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-21T17:36:48.286607Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6445-2026-12-05": {
-      "sourceTitle": "Vine Church Christmas Festival",
-      "titleZh": "葡萄树教会圣诞节庆祝活动",
-      "sourceSummary": "Markets, Food Trucks, Kids' Fun + Live Music.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-21T17:36:48.286607Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-10556-2026-12-07": {
@@ -123,14 +83,6 @@
       "sourceSummary": "Official SUPRA event. See source for eligibility, registration and costs.",
       "summaryZh": "",
       "translatedAt": "2026-11-24T06:05:56.848326Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usyd-25df16c4-0929-4d93-8684-0f9681923e18-2026-12-05": {
-      "sourceTitle": "Seidler Session 5: Seidler, the Sydney Opera House and thin-shell concrete structures",
-      "titleZh": "Seidler系列课程第5讲：Seidler、悉尼歌剧院和薄壳混凝土结构",
-      "sourceSummary": "James Weirick keynote on Seidler, the Sydney Opera House and thin-shell concrete structures 费用说明：paid",
-      "summaryZh": "James Weirick关于Seidler、悉尼歌剧院和薄壳混凝土结构的专题演讲",
-      "translatedAt": "2026-11-25T04:54:40.299069Z",
       "provider": "MyMemory (free, best effort)"
     },
     "usyd-b95f6d92-da92-44ff-940a-6f585d439fae-2026-12-08": {
@@ -181,22 +133,6 @@
       "translatedAt": "2026-12-03T12:40:11.357873Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-05": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
-      "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-12882-2026-12-05": {
-      "sourceTitle": "Portraits with a voice",
-      "titleZh": "有声肖像",
-      "sourceSummary": "An online exhibition featuring portraits and stories from people with lived experience of disability.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-5193-2026-12-07": {
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
@@ -205,60 +141,84 @@
       "translatedAt": "2026-12-05T03:39:57.912568Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10461-2026-12-05": {
-      "sourceTitle": "All wrapped up",
-      "titleZh": "一切就绪",
-      "sourceSummary": "Create festive portraits, wrapping paper and gift tags with Studio A artists.",
+    "city-4128-2026-12-06": {
+      "sourceTitle": "Curtains Jazz Festival",
+      "titleZh": "库尔蒂内斯爵士音乐节",
+      "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10462-2026-12-05": {
-      "sourceTitle": "Makertime for families: Festive edition 8+yrs",
-      "titleZh": "适合家庭的创客时光：节日版，8 岁及以上",
-      "sourceSummary": "Craft, create and get into the festive spirit with a hands-on workshop.",
+    "city-10750-2026-12-10": {
+      "sourceTitle": "Jolly: Sydney's Christmas Night Market",
+      "titleZh": "欢乐时光：悉尼圣诞夜市",
+      "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
       "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10520-2026-12-05": {
+    "city-8271-2026-12-19": {
+      "sourceTitle": "Christmas Festival",
+      "titleZh": "圣诞节",
+      "sourceSummary": "Darling Harbour Christmas Festival is back by popular demand with live performances and the big man himself...Santa!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12882-2026-12-06": {
+      "sourceTitle": "Portraits with a voice",
+      "titleZh": "有声肖像",
+      "sourceSummary": "An online exhibition featuring portraits and stories from people with lived experience of disability.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10520-2026-12-06": {
       "sourceTitle": "A World Away - Christmas at South Eveleigh",
       "titleZh": "远离尘嚣——南伊夫利圣诞节",
       "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
       "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10544-2026-12-05": {
+    "city-10544-2026-12-06": {
       "sourceTitle": "Wrap the Community in Support",
       "titleZh": "为社区提供支持",
       "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
       "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10546-2026-12-05": {
-      "sourceTitle": "Yirranma Place Community Open Day",
-      "titleZh": "Yirranma Place社区开放日",
-      "sourceSummary": "Free community open day with activities, live organ music, and a social enterprise Christmas market.",
+    "city-11824-2026-12-06": {
+      "sourceTitle": "Christmas under the lucky stars at Market City",
+      "titleZh": "在Market City的幸运星下欢度圣诞",
+      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10616-2026-12-05": {
-      "sourceTitle": "Christmas Yo-Tee workshop with Slogue at Martin Place",
-      "titleZh": "Slogue 在马丁广场举办的圣诞节 Yo-Tee 工作坊",
-      "sourceSummary": "Decorate or upcycle a T-shirt at this free drop-in workshop with Slogue at the Martin Place Christmas Markets.",
+    "city-15033-2026-12-06": {
+      "sourceTitle": "Free gelato, flower giveaways and live music at Sydney Place",
+      "titleZh": "悉尼广场提供免费冰淇淋、鲜花赠品和现场音乐表演",
+      "sourceSummary": "Sydney Place hosts free gelato, flower giveaways, live music and festive offers this December.",
       "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10721-2026-12-05": {
-      "sourceTitle": "Celebrate and support Gaywaves and 2SER",
-      "titleZh": "庆祝并支持 Gaywaves 和 2SER",
-      "sourceSummary": "A community gathering celebrating Gaywaves, 2SER, queer creativity, music, and conversations in Sydney.",
+    "city-5583-2026-12-06": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
       "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7413-2026-12-06": {
+      "sourceTitle": "Pyrmont Christmas Concert",
+      "titleZh": "皮尔蒙特圣诞音乐会",
+      "sourceSummary": "Dust off your reindeer ears and put on your party shoes.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
