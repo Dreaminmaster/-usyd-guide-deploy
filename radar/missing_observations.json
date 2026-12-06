@@ -1,9 +1,72 @@
 {
-  "city-7182-2026-12-06": {
+  "city-10750-2026-12-10": {
     "observations": 1,
-    "firstMissingAt": "2026-12-05T18:47:40.992514Z",
-    "title": "European Christmas Market",
-    "date": "2026-12-06",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/european-christmas-market"
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "Jolly: Sydney's Christmas Night Market",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/jolly-sydneys-christmas-night-market"
+  },
+  "city-15088-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "Christmas craft workshop at JNC",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-craft-workshop-at-jnc"
+  },
+  "city-6702-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "Chinese painting for beginners to advanced",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/introduction-to-chinese-painting"
+  },
+  "city-7963-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "Movement and dance class",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/movement-and-dance"
+  },
+  "city-7146-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "Open Day: Sydney Swans x ISCA Diploma of Sport Management",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/open-day-sydney-swans-x-isca-diploma-of-sport-management"
+  },
+  "city-14017-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "Planning for Life | A series of talks",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/planning-for-life-a-series-of-talks"
+  },
+  "city-13973-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "Discover Korean craft beer & beyond",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/discover-korean-craft-beer-beyond"
+  },
+  "city-7949-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "iMeditate free meditation",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/meditation-classes"
+  },
+  "city-2407-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "The Pier Social",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-pier-social"
+  },
+  "city-6269-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-06T03:16:58.628343Z",
+    "title": "Line Dancing Thursdays at Hay St",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/line-dancing-thursdays-at-hay-st"
   }
 }

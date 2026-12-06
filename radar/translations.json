@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-05T18:47:54.142373Z",
+  "updatedAt": "2026-12-06T03:17:09.043392Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 27,
+  "count": 36,
   "entries": {
     "usyd-a289711c-2a6a-42e8-a9ba-b1c0758a67c2-2026-12-10": {
       "sourceTitle": "Faculty of Engineering Dean's Lecture Series with Dr Alan Finkel AC",
@@ -149,14 +149,6 @@
       "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10750-2026-12-10": {
-      "sourceTitle": "Jolly: Sydney's Christmas Night Market",
-      "titleZh": "欢乐时光：悉尼圣诞夜市",
-      "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-05T18:47:54.142373Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-8271-2026-12-19": {
       "sourceTitle": "Christmas Festival",
       "titleZh": "圣诞节",
@@ -219,6 +211,86 @@
       "sourceSummary": "Dust off your reindeer ears and put on your party shoes.",
       "summaryZh": "",
       "translatedAt": "2026-12-05T18:47:54.142373Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14010-2026-12-06": {
+      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
+      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
+      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11857-2026-12-06": {
+      "sourceTitle": "The Rocks Markets: Christmas Edition",
+      "titleZh": "岩石区市场：圣诞版",
+      "sourceSummary": "Discover handcrafted gifts, festive food and a picnic spot at The Rocks Markets this Christmas season.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12921-2026-12-06": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14018-2026-12-06": {
+      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
+      "titleZh": "圣诞节，很久以前在沃克卢斯府邸",
+      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6681-2026-12-06": {
+      "sourceTitle": "Choirs in the City: Martin Place",
+      "titleZh": "城市合唱团：马丁广场",
+      "sourceSummary": "Enjoy carols sung by a different choir every night under the Christmas tree.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7182-2026-12-06": {
+      "sourceTitle": "European Christmas Market",
+      "titleZh": "欧洲圣诞市场",
+      "sourceSummary": "Enjoy a day filled with Christmas festivities, live entertainment, delicious food, crafts and other wares.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7612-2026-12-06": {
+      "sourceTitle": "World Partnership Walk Australia",
+      "titleZh": "澳大利亚世界伙伴关系步行活动",
+      "sourceSummary": "Join us for Australia’s first World Partnership Walk: a fun day out for an incredible cause",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8173-2026-12-06": {
+      "sourceTitle": "The Coal Loader Artisans Christmas Market",
+      "titleZh": "煤炭装载机工匠圣诞市场",
+      "sourceSummary": "Sydney’s most beautiful market returns this Christmas",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8272-2026-12-06": {
+      "sourceTitle": "Floating Christmas Tree",
+      "titleZh": "漂浮圣诞树",
+      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-9383-2026-12-06": {
+      "sourceTitle": "Homegrown Christmas at The Rocks",
+      "titleZh": "The Rocks 的本土圣诞节",
+      "sourceSummary": "Embrace a Homegrown Christmas in The Rocks, with festive markets, dining, shopping and summer magic.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-06T03:17:09.043392Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
