@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-07T03:32:45.419666Z",
+  "updatedAt": "2026-12-07T23:51:19.028972Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 27,
+  "count": 24,
   "entries": {
     "usyd-a289711c-2a6a-42e8-a9ba-b1c0758a67c2-2026-12-10": {
       "sourceTitle": "Faculty of Engineering Dean's Lecture Series with Dr Alan Finkel AC",
@@ -51,14 +51,6 @@
       "sourceSummary": "Seymour Sounds is designed for those who want to hear the music breathe. Across six weeks, we are re-opening our courtyard to host an intimate series of back-to-back live sets from the heavyweights and rising stars of Sydney’s vibrant nu jazz and neo-soul scen",
       "summaryZh": "Seymour Sounds专为那些希望聆听音乐律动的人士打造。在为期六周的时间里，我们将重新开放我们的庭院，举办一系列亲密连场的现场演出，悉尼活力四射的新爵士和新灵魂乐坛的重量级人物和新星将轮番登场。",
       "translatedAt": "2026-11-15T01:57:37.445171Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10556-2026-12-07": {
-      "sourceTitle": "UNSW Art & Design | The Annual Graduate Exhibition",
-      "titleZh": "新南威尔士大学艺术与设计学院 | 年度研究生作品展",
-      "sourceSummary": "The Annual, Australia's largest showcase of graduate art and design returns from 7 -13 December.",
-      "summaryZh": "",
-      "translatedAt": "2026-11-24T06:05:56.848326Z",
       "provider": "MyMemory (free, best effort)"
     },
     "supra-263132-2026-12-17": {
@@ -117,22 +109,6 @@
       "translatedAt": "2026-12-05T03:39:57.912568Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "supra-267388-2026-12-07": {
-      "sourceTitle": "Aboriginal and Torres Strait Islander Network end of year celebration!",
-      "titleZh": "原住民和托雷斯海峡岛民网络年终庆祝活动！",
-      "sourceSummary": "Celebrate the year with the SUPRA Aboriginal and Torres Strait Islander Network! Join us for our end of year get together, free and catered. All Aboriginal and Torres Strait Islander postgrad students welcome. This is a free event, but registration is necessar",
-      "summaryZh": "与悉尼大学研究生代表协会（SUPRA）的土著和托雷斯海峡岛民网络一起庆祝这一年！欢迎参加我们的年终聚会，活动免费，并提供餐饮。欢迎所有原住民和托雷斯海峡岛民研究生参加。这是一场免费活动，但需要报名。",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5193-2026-12-07": {
-      "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
-      "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-05T03:39:57.912568Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-8271-2026-12-19": {
       "sourceTitle": "Christmas Festival",
       "titleZh": "圣诞节",
@@ -141,84 +117,84 @@
       "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-07": {
+    "city-4128-2026-12-08": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14010-2026-12-07": {
-      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
-      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
-      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
+    "city-10750-2026-12-10": {
+      "sourceTitle": "Jolly: Sydney's Christmas Night Market",
+      "titleZh": "欢乐时光：悉尼圣诞夜市",
+      "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10520-2026-12-07": {
+    "city-10556-2026-12-08": {
+      "sourceTitle": "UNSW Art & Design | The Annual Graduate Exhibition",
+      "titleZh": "新南威尔士大学艺术与设计学院 | 年度研究生作品展",
+      "sourceSummary": "The Annual, Australia's largest showcase of graduate art and design returns from 7 -13 December.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5193-2026-12-08": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“人生剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
+      "summaryZh": "",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10520-2026-12-08": {
       "sourceTitle": "A World Away - Christmas at South Eveleigh",
       "titleZh": "远离尘嚣——南伊夫利圣诞节",
       "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10544-2026-12-07": {
+    "city-10544-2026-12-08": {
       "sourceTitle": "Wrap the Community in Support",
       "titleZh": "为社区提供支持",
       "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-07": {
+    "city-11824-2026-12-08": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星空下欢度圣诞",
+      "titleZh": "在Market City的幸运星下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12921-2026-12-07": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-15033-2026-12-07": {
+    "city-15033-2026-12-08": {
       "sourceTitle": "Free gelato, flower giveaways and live music at Sydney Place",
       "titleZh": "悉尼广场提供免费冰淇淋、鲜花赠品和现场音乐表演",
       "sourceSummary": "Sydney Place hosts free gelato, flower giveaways, live music and festive offers this December.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-3718-2026-12-07": {
-      "sourceTitle": "Forms and case management help in Mandarin and Hokkien",
-      "titleZh": "提供普通话和闽南语的表格填写和个案管理帮助",
-      "sourceSummary": "This free service is provided by Chinese Australian Services Society (CASS) trained volunteers and caseworkers.",
+    "city-5088-2026-12-08": {
+      "sourceTitle": "Musical bingo and $1 dogs",
+      "titleZh": "音乐宾果游戏和 1 美元热狗",
+      "sourceSummary": "Your ultimate Tuesday night out",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5074-2026-12-07": {
-      "sourceTitle": "Free Improv Comedy Class",
-      "titleZh": "免费即兴喜剧课程",
-      "sourceSummary": "Curious about improvisation? Discover more in this fun, free 45-minute workshop before the Improv Comedy Cagefight",
-      "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-12-07": {
+    "city-5583-2026-12-08": {
       "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习前线瑜伽",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
       "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T03:32:45.419666Z",
+      "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
