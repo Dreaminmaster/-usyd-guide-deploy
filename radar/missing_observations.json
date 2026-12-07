@@ -1,16 +1,58 @@
 {
-  "city-10669-2026-12-09": {
+  "city-10750-2026-12-10": {
     "observations": 1,
-    "firstMissingAt": "2026-12-06T18:44:57.447155Z",
-    "title": "Christmas Run Club",
-    "date": "2026-12-09",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-run-club-moore-park"
+    "firstMissingAt": "2026-12-07T03:32:33.211818Z",
+    "title": "Jolly: Sydney's Christmas Night Market",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/jolly-sydneys-christmas-night-market"
   },
-  "city-10668-2026-12-09": {
+  "city-13973-2026-12-10": {
     "observations": 1,
-    "firstMissingAt": "2026-12-06T18:44:57.447155Z",
-    "title": "Christmas Run Club - Moore Park",
-    "date": "2026-12-09",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-run-club-moore-park-archive"
+    "firstMissingAt": "2026-12-07T03:32:33.211818Z",
+    "title": "Discover Korean craft beer & beyond",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/discover-korean-craft-beer-beyond"
+  },
+  "city-7949-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-07T03:32:33.211818Z",
+    "title": "iMeditate free meditation",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/meditation-classes"
+  },
+  "city-2407-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-07T03:32:33.211818Z",
+    "title": "The Pier Social",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-pier-social"
+  },
+  "city-6269-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-07T03:32:33.211818Z",
+    "title": "Line Dancing Thursdays at Hay St",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/line-dancing-thursdays-at-hay-st"
+  },
+  "city-3901-2026-12-10": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-07T03:32:33.211818Z",
+    "title": "DJ Nights",
+    "date": "2026-12-10",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/dj-nights"
+  },
+  "city-8434-2026-12-11": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-07T03:32:33.211818Z",
+    "title": "Gen Xi",
+    "date": "2026-12-11",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/gen-xi"
+  },
+  "city-7763-2026-12-11": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-07T03:32:33.211818Z",
+    "title": "Seniors Christmas reception",
+    "date": "2026-12-11",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/seniors-christmas-reception"
   }
 }
