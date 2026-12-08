@@ -1,23 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-07T23:51:19.028972Z",
+  "updatedAt": "2026-12-08T21:57:35.803503Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 24,
+  "count": 23,
   "entries": {
     "usyd-a289711c-2a6a-42e8-a9ba-b1c0758a67c2-2026-12-10": {
       "sourceTitle": "Faculty of Engineering Dean's Lecture Series with Dr Alan Finkel AC",
       "titleZh": "Alan Finkel AC博士的工程学院院长系列讲座",
       "sourceSummary": "The Dean of Engineering warmly invites you to attend the Dean's Lecture presentation delivered by Dr Alan Finkel AC on AI: Everything, Everywhere, All at Once. 费用说明：free",
       "summaryZh": "工程学院院长诚挚邀请您参加由Alan Finkel AC博士主讲的院长讲座，主题为“人工智能：无处不在，无时不有”。",
-      "translatedAt": "2026-11-14T22:31:58.631018Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usyd-9fdb51a0-83f0-4e97-8252-e2376eed2d3d-2026-12-08": {
-      "sourceTitle": "Carillon Recital and Free Tour",
-      "titleZh": "Carillon独奏会和免费之旅",
-      "sourceSummary": "Come hear the 54 bells of the University of Sydney’s historic carillon, played by one of our carillonists. 费用说明：free",
-      "summaryZh": "来听听悉尼大学历史悠久的钟琴，由我们的钟琴师之一演奏54个钟声。",
       "translatedAt": "2026-11-14T22:31:58.631018Z",
       "provider": "MyMemory (free, best effort)"
     },
@@ -69,14 +61,6 @@
       "translatedAt": "2026-11-24T06:05:56.848326Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "usyd-b95f6d92-da92-44ff-940a-6f585d439fae-2026-12-08": {
-      "sourceTitle": "Reimagining heritage and museums for the climate emergency",
-      "titleZh": "为应对气候紧急情况，重新构想文化遗产和博物馆",
-      "sourceSummary": "How can museums help shape a more sustainable future? Join an international panel exploring the role of cultural heritage in climate action and environmental justice. 费用说明：paid",
-      "summaryZh": "博物馆如何帮助塑造一个更加可持续的未来？加入国际专家小组，探讨文化遗产在气候行动和环境正义中的作用。",
-      "translatedAt": "2026-12-03T12:40:11.357873Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-2f308ec5-c381-4753-9af4-0d1f02b5f681-2026-12-12": {
       "sourceTitle": "Ancient Assyria: New Perspectives on an Ancient Culture",
       "titleZh": "古亚述：对一种古老文化的全新视角",
@@ -117,14 +101,6 @@
       "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-08": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
-      "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-10750-2026-12-10": {
       "sourceTitle": "Jolly: Sydney's Christmas Night Market",
       "titleZh": "欢乐时光：悉尼圣诞夜市",
@@ -133,68 +109,84 @@
       "translatedAt": "2026-12-07T23:51:19.028972Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10556-2026-12-08": {
+    "city-4128-2026-12-09": {
+      "sourceTitle": "Curtains Jazz Festival",
+      "titleZh": "库尔蒂内斯爵士音乐节",
+      "sourceSummary": "Live Jazz at Curtains Jazz Club",
+      "summaryZh": "",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10556-2026-12-09": {
       "sourceTitle": "UNSW Art & Design | The Annual Graduate Exhibition",
       "titleZh": "新南威尔士大学艺术与设计学院 | 年度研究生作品展",
       "sourceSummary": "The Annual, Australia's largest showcase of graduate art and design returns from 7 -13 December.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5193-2026-12-08": {
+    "city-14010-2026-12-09": {
+      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
+      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
+      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5193-2026-12-09": {
       "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
+      "titleZh": "“人生舞台”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10520-2026-12-08": {
+    "city-11863-2026-12-16": {
+      "sourceTitle": "Call Sheet 001",
+      "titleZh": "通告单 001",
+      "sourceSummary": "A group photographic exhibition showcasing personal work by photography assistants.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10520-2026-12-09": {
       "sourceTitle": "A World Away - Christmas at South Eveleigh",
       "titleZh": "远离尘嚣——南伊夫利圣诞节",
       "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10544-2026-12-08": {
+    "city-10544-2026-12-09": {
       "sourceTitle": "Wrap the Community in Support",
       "titleZh": "为社区提供支持",
       "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-08": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+    "city-10597-2026-12-09": {
+      "sourceTitle": "Gathering of voices - end of year choral performance",
+      "titleZh": "声音的汇聚——年末合唱表演",
+      "sourceSummary": "Community choirs from Woolloomooloo, Glebe and Green Square celebrate with festive songs.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-15033-2026-12-08": {
-      "sourceTitle": "Free gelato, flower giveaways and live music at Sydney Place",
-      "titleZh": "悉尼广场提供免费冰淇淋、鲜花赠品和现场音乐表演",
-      "sourceSummary": "Sydney Place hosts free gelato, flower giveaways, live music and festive offers this December.",
+    "city-10668-2026-12-09": {
+      "sourceTitle": "Christmas Run Club - Moore Park",
+      "titleZh": "圣诞跑步俱乐部 - 摩尔公园",
+      "sourceSummary": "Join a festive 5km social run at Moore Park South with Christmas outfits and free coffee",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5088-2026-12-08": {
-      "sourceTitle": "Musical bingo and $1 dogs",
-      "titleZh": "音乐宾果游戏和 1 美元热狗",
-      "sourceSummary": "Your ultimate Tuesday night out",
+    "city-10669-2026-12-09": {
+      "sourceTitle": "Christmas Run Club",
+      "titleZh": "圣诞跑步俱乐部",
+      "sourceSummary": "Join a festive 5km social run at Moore Park South with Christmas outfits and free coffee.",
       "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-12-08": {
-      "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
-      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
-      "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
+      "translatedAt": "2026-12-08T21:57:35.803503Z",
       "provider": "MyMemory (free, best effort)"
     }
   }

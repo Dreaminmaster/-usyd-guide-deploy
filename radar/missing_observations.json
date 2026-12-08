@@ -1,30 +1,23 @@
 {
-  "city-14018-2026-12-09": {
+  "city-11844-2026-12-12": {
     "observations": 1,
-    "firstMissingAt": "2026-12-07T23:51:09.298351Z",
-    "title": "Christmas, once upon a time at Vaucluse House",
-    "date": "2026-12-09",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house"
+    "firstMissingAt": "2026-12-08T21:57:25.985771Z",
+    "title": "WonderLab!",
+    "date": "2026-12-12",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/wonderlab"
   },
-  "city-10669-2026-12-09": {
+  "city-10466-2026-12-12": {
     "observations": 1,
-    "firstMissingAt": "2026-12-07T23:51:09.298351Z",
-    "title": "Christmas Run Club",
-    "date": "2026-12-09",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-run-club-moore-park"
+    "firstMissingAt": "2026-12-08T21:57:25.985771Z",
+    "title": "Pine Street Creative Arts Centre open day",
+    "date": "2026-12-12",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pine-street-creative-arts-centre-open-day"
   },
-  "city-10668-2026-12-09": {
+  "city-15058-2026-12-12": {
     "observations": 1,
-    "firstMissingAt": "2026-12-07T23:51:09.298351Z",
-    "title": "Christmas Run Club - Moore Park",
-    "date": "2026-12-09",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-run-club-moore-park-archive"
-  },
-  "city-10597-2026-12-09": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-07T23:51:09.298351Z",
-    "title": "Gathering of voices - end of year choral performance",
-    "date": "2026-12-09",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/gathering-of-voices-end-of-year-choral-performance"
+    "firstMissingAt": "2026-12-08T21:57:25.985771Z",
+    "title": "Sydney Costume Markets",
+    "date": "2026-12-12",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-costume-markets"
   }
 }
