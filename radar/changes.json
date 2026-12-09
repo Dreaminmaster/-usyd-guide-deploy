@@ -1,272 +1,71 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-08T21:57:25.985771Z",
-  "sourceCheckedAt": "2026-12-08T21:57:35.639Z",
+  "checkedAt": "2026-12-09T06:47:48.252283Z",
+  "sourceCheckedAt": "2026-12-09T06:48:00.353Z",
   "hasBaseline": true,
   "latest": [
     {
-      "kind": "possible_reschedule",
-      "id": "city-4128-2026-12-09",
-      "title": "Curtains Jazz Festival",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/curtains-jazz-festival",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5193-2026-12-09",
-      "title": "Theatre of Life Exhibition",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/theatre-of-life-exhibition",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-10556-2026-12-09",
-      "title": "UNSW Art & Design | The Annual Graduate Exhibition",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/unsw-art-design-the-annual-graduate-exhibition",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
       "kind": "new",
-      "id": "city-14010-2026-12-09",
-      "title": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/elf-on-the-shelf-pop-up-shop-at-museum-of-illusions-sydney",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5583-2026-12-09",
-      "title": "Frontline yoga at the Anzac Memorial",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-10520-2026-12-09",
-      "title": "A World Away - Christmas at South Eveleigh",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/a-world-away-christmas-at-south-eveleigh",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6393-2026-12-09",
-      "title": "OK? Ok, ok…",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/ok-ok-ok",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5655-2026-12-09",
-      "title": "English class for seniors",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/english-class-for-seniors",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-10544-2026-12-09",
-      "title": "Wrap the Community in Support",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/wrap-the-community-in-support",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8272-2026-12-09",
-      "title": "Floating Christmas Tree",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/floating-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-11824-2026-12-09",
-      "title": "Christmas under the lucky stars at Market City",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-15033-2026-12-09",
-      "title": "Free gelato, flower giveaways and live music at Sydney Place",
-      "oldDate": "2026-12-08",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-gelato-flower-giveaways-and-live-music-at-sydney-place",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-14018-2026-12-09",
-      "title": "Christmas, once upon a time at Vaucluse House",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-10669-2026-12-09",
-      "title": "Christmas Run Club",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-run-club-moore-park",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-10668-2026-12-09",
-      "title": "Christmas Run Club - Moore Park",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-run-club-moore-park-archive",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-12921-2026-12-09",
-      "title": "Sydney Town Hall Christmas lights show",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-9383-2026-12-09",
-      "title": "Homegrown Christmas at The Rocks",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/homegrown-christmas-at-the-rocks",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-10597-2026-12-09",
-      "title": "Gathering of voices - end of year choral performance",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/gathering-of-voices-end-of-year-choral-performance",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6681-2026-12-09",
-      "title": "Choirs in the City: Martin Place",
-      "date": "2026-12-09",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-15205-2026-12-10",
-      "title": "Social media content with the Canva team",
-      "date": "2026-12-10",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sale-season-sorted-build-your-brand-system-with-canva-copy",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-7353-2026-12-11",
-      "title": "Bondi Beach Christmas Markets",
+      "id": "supra-267487-2026-12-11",
+      "title": "Chill & Connect",
       "date": "2026-12-11",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/bondi-beach-christmas-markets",
+      "url": "https://supra.net.au/event/chill-connect-2/",
       "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
+      "detectedAt": "2026-12-09T06:47:48.252283Z",
       "notice": "First observed in Radar snapshot"
     },
     {
       "kind": "new",
-      "id": "city-2036-2026-12-11",
-      "title": "Randwick precinct Christmas markets",
-      "date": "2026-12-11",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/heart-of-randwick-christmas-market",
+      "id": "supra-267489-2026-12-16",
+      "title": "Karaoke & Board Game Night",
+      "date": "2026-12-16",
+      "url": "https://supra.net.au/event/karaoke-board-game-night/",
       "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
+      "detectedAt": "2026-12-09T06:47:48.252283Z",
       "notice": "First observed in Radar snapshot"
     },
     {
       "kind": "new",
-      "id": "city-11857-2026-12-11",
-      "title": "The Rocks Markets: Christmas Edition",
-      "date": "2026-12-11",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-rocks-markets-christmas-edition",
+      "id": "supra-267482-2026-12-29",
+      "title": "End-of-year Social",
+      "date": "2026-12-29",
+      "url": "https://supra.net.au/event/end-of-year-social-2026/",
       "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-15167-2026-12-11",
-      "title": "The Iconic David Jones Christmas Choir",
-      "date": "2026-12-11",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/david-jones-christmas-choir",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "usyd-12533d33-ed06-405f-835e-ff80126d450b-2027-01-28",
-      "title": "The Chaser Report Live at Seymour",
-      "date": "2027-01-28",
-      "url": "https://whatson.sydney.edu.au/event/12533d33-ed06-405f-835e-ff80126d450b/The-Chaser-Report-Live-at-Seymour",
-      "priority": "low",
-      "detectedAt": "2026-12-08T21:57:25.985771Z",
+      "detectedAt": "2026-12-09T06:47:48.252283Z",
       "notice": "First observed in Radar snapshot"
     }
   ],
   "history": [
+    {
+      "kind": "new",
+      "id": "supra-267487-2026-12-11",
+      "title": "Chill & Connect",
+      "date": "2026-12-11",
+      "url": "https://supra.net.au/event/chill-connect-2/",
+      "priority": "low",
+      "detectedAt": "2026-12-09T06:47:48.252283Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "supra-267489-2026-12-16",
+      "title": "Karaoke & Board Game Night",
+      "date": "2026-12-16",
+      "url": "https://supra.net.au/event/karaoke-board-game-night/",
+      "priority": "low",
+      "detectedAt": "2026-12-09T06:47:48.252283Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "supra-267482-2026-12-29",
+      "title": "End-of-year Social",
+      "date": "2026-12-29",
+      "url": "https://supra.net.au/event/end-of-year-social-2026/",
+      "priority": "low",
+      "detectedAt": "2026-12-09T06:47:48.252283Z",
+      "notice": "First observed in Radar snapshot"
+    },
     {
       "kind": "possible_reschedule",
       "id": "city-4128-2026-12-09",
@@ -1275,45 +1074,13 @@
       "priority": "low",
       "detectedAt": "2026-12-05T18:47:40.992514Z",
       "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-8271-2026-12-19",
-      "title": "Christmas Festival",
-      "date": "2026-12-19",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-festival",
-      "priority": "low",
-      "detectedAt": "2026-12-05T18:47:40.992514Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-4128-2026-12-05",
-      "title": "Curtains Jazz Festival",
-      "oldDate": "2026-12-04",
-      "date": "2026-12-05",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/curtains-jazz-festival",
-      "priority": "low",
-      "detectedAt": "2026-12-05T03:39:47.476803Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-12882-2026-12-05",
-      "title": "Portraits with a voice",
-      "oldDate": "2026-12-04",
-      "date": "2026-12-05",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/portraits-with-a-voice",
-      "priority": "low",
-      "detectedAt": "2026-12-05T03:39:47.476803Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
     }
   ],
   "counts": {
-    "new": 14,
+    "new": 3,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 11,
+    "possibleReschedule": 0,
     "notObserved": 0
   },
   "warning": "A missing listing is NOT confirmation of cancellation. See original organiser."

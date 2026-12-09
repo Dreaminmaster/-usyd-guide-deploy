@@ -1,23 +1,9 @@
 {
-  "city-11844-2026-12-12": {
+  "usyd-b3bd212c-4638-4894-8690-9582434ce4e9-2027-01-26": {
     "observations": 1,
-    "firstMissingAt": "2026-12-08T21:57:25.985771Z",
-    "title": "WonderLab!",
-    "date": "2026-12-12",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/wonderlab"
-  },
-  "city-10466-2026-12-12": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-08T21:57:25.985771Z",
-    "title": "Pine Street Creative Arts Centre open day",
-    "date": "2026-12-12",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pine-street-creative-arts-centre-open-day"
-  },
-  "city-15058-2026-12-12": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-08T21:57:25.985771Z",
-    "title": "Sydney Costume Markets",
-    "date": "2026-12-12",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-costume-markets"
+    "firstMissingAt": "2026-12-09T06:47:48.252283Z",
+    "title": "Yabun Festival 2027",
+    "date": "2027-01-26",
+    "url": "https://whatson.sydney.edu.au/event/b3bd212c-4638-4894-8690-9582434ce4e9/Yabun-Festival-2027"
   }
 }

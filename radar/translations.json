@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-08T21:57:35.803503Z",
+  "updatedAt": "2026-12-09T06:48:00.489827Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 23,
+  "count": 33,
   "entries": {
     "usyd-a289711c-2a6a-42e8-a9ba-b1c0758a67c2-2026-12-10": {
       "sourceTitle": "Faculty of Engineering Dean's Lecture Series with Dr Alan Finkel AC",
@@ -187,6 +187,86 @@
       "sourceSummary": "Join a festive 5km social run at Moore Park South with Christmas outfits and free coffee.",
       "summaryZh": "",
       "translatedAt": "2026-12-08T21:57:35.803503Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267487-2026-12-11": {
+      "sourceTitle": "Chill & Connect",
+      "titleZh": "放松身心，建立联系",
+      "sourceSummary": "Friday 11 December 2026 5–7:30pm SUPRA Office, Level 1 Take a break from study and join SUPRA to Chill & Connect! Enjoy a relaxed evening with food, drinks, board games and other activities. There’s no fixed program, so just come along, unwind and connect with",
+      "summaryZh": "2026年12月11日（星期五）下午5:00–7:30 SUPRA办公室，1楼从学习中放松一下，加入SUPRA的“放松与交流”活动！享受一个轻松的夜晚，品尝美食、饮品，玩玩棋盘游戏，参与其他活动。没有固定的活动安排，所以你只需前来放松身心，与大家交流互动。",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267489-2026-12-16": {
+      "sourceTitle": "Karaoke & Board Game Night",
+      "titleZh": "卡拉 OK 和棋盘游戏之夜",
+      "sourceSummary": "Wednesday 16 December 2026 5–7:30pm SUPRA Office, Level 1 Sing your favourite songs, play board games and meet new people over food and drinks! Come and enjoy a relaxed evening with fellow postgrads at your own pace. The event is free, but registration is requ",
+      "summaryZh": "2026年12月16日（星期三）下午5:00–7:30 SUPRA办公室，1楼唱你最喜欢的歌曲，玩棋盘游戏，在享用美食和饮品的同时结识新朋友！欢迎前来与研究生同学一起度过一个轻松愉快的夜晚，尽情享受属于自己的节奏。活动免费，但需要报名。",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267482-2026-12-29": {
+      "sourceTitle": "End-of-year Social",
+      "titleZh": "岁末联谊会",
+      "sourceSummary": "Tuesday 29 December 2026 5–8pm The Royal Darlington (upstairs) Staying in Sydney over the summer break? Join fellow University of Sydney postgraduate students for a relaxed evening of food, conversation and new connections at The Royal Darlington! Food will be",
+      "summaryZh": "",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11824-2026-12-09": {
+      "sourceTitle": "Christmas under the lucky stars at Market City",
+      "titleZh": "在Market City的幸运星下欢度圣诞",
+      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12921-2026-12-09": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14018-2026-12-09": {
+      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
+      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
+      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15033-2026-12-09": {
+      "sourceTitle": "Free gelato, flower giveaways and live music at Sydney Place",
+      "titleZh": "悉尼广场提供免费冰淇淋、鲜花赠品和现场音乐表演",
+      "sourceSummary": "Sydney Place hosts free gelato, flower giveaways, live music and festive offers this December.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15099-2026-12-09": {
+      "sourceTitle": "Your Year in Review - Free Webinar for Creatives",
+      "titleZh": "年度回顾 - 创意人士免费网络研讨会",
+      "sourceSummary": "A free webinar guiding creatives through a reflective business review with expert advice and a workbook.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5583-2026-12-09": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习前线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+      "summaryZh": "",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5655-2026-12-09": {
+      "sourceTitle": "English class for seniors",
+      "titleZh": "老年人英语课",
+      "sourceSummary": "Free weekly class suitable for beginner and intermediate level learners",
+      "summaryZh": "",
+      "translatedAt": "2026-12-09T06:48:00.489827Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
