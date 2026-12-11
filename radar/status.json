@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-10T00:56:30.180954Z",
-  "feedCheckedAt": "2026-12-10T00:56:39.120Z",
+  "checkedAt": "2026-12-11T03:33:49.795997Z",
+  "feedCheckedAt": "2026-12-11T03:34:00.707Z",
   "feedStatus": "ok",
   "events": 70,
-  "news": 10,
+  "news": 11,
   "sourceCount": 25,
   "archiveMethod": "GitHub Actions",
   "runEvent": "schedule",
-  "lastScheduledRunAt": "2026-12-10T00:56:30.180954Z",
+  "lastScheduledRunAt": "2026-12-11T03:33:49.795997Z",
   "changes": {
-    "new": 10,
+    "new": 13,
     "newlyObserved": 0,
-    "updated": 0,
-    "possibleReschedule": 17,
+    "updated": 2,
+    "possibleReschedule": 19,
     "notObserved": 0
   },
   "coverage": {

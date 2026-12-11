@@ -1,18 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-10T00:56:39.249088Z",
+  "updatedAt": "2026-12-11T03:34:00.888655Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 26,
+  "count": 23,
   "entries": {
-    "usyd-a289711c-2a6a-42e8-a9ba-b1c0758a67c2-2026-12-10": {
-      "sourceTitle": "Faculty of Engineering Dean's Lecture Series with Dr Alan Finkel AC",
-      "titleZh": "Alan Finkel AC博士的工程学院院长系列讲座",
-      "sourceSummary": "The Dean of Engineering warmly invites you to attend the Dean's Lecture presentation delivered by Dr Alan Finkel AC on AI: Everything, Everywhere, All at Once. 费用说明：free",
-      "summaryZh": "工程学院院长诚挚邀请您参加由Alan Finkel AC博士主讲的院长讲座，主题为“人工智能：无处不在，无时不有”。",
-      "translatedAt": "2026-11-14T22:31:58.631018Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-869963cd-67ca-4dfa-ac06-2d465b7c699e-2026-12-13": {
       "sourceTitle": "Sunday Free Carillon Recital",
       "titleZh": "周日免费Carillon独奏会",
@@ -27,14 +19,6 @@
       "sourceSummary": "Come hear the 54 bells of the University of Sydney’s historic carillon, played by one of our carillonists. 费用说明：free",
       "summaryZh": "来听听悉尼大学历史悠久的钟琴，由我们的钟琴师之一演奏54个钟声。",
       "translatedAt": "2026-11-14T22:31:58.631018Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "usyd-cd86264e-5cc5-43ff-8b13-fea6ea7f3eb3-2026-12-10": {
-      "sourceTitle": "Hey, Love | Seymour Sounds (Free Event)",
-      "titleZh": "嘿，爱| Seymour Sounds （免费活动）",
-      "sourceSummary": "Seymour Sounds is designed for those who want to hear the music breathe. Across six weeks, we are re-opening our courtyard to host an intimate series of back-to-back live sets from the heavyweights and rising stars of Sydney’s vibrant nu jazz and neo-soul scen",
-      "summaryZh": "Seymour Sounds专为那些希望聆听音乐律动的人士打造。在为期六周的时间里，我们将重新开放我们的庭院，举办一系列亲密无间的连续现场演出，悉尼活力四射的新爵士和新灵魂乐坛的重量级人物和新星将轮番登场。",
-      "translatedAt": "2026-11-15T01:57:37.445171Z",
       "provider": "MyMemory (free, best effort)"
     },
     "usyd-9f1e0444-c589-49b6-a76b-71fb3679fdd1-2026-12-12": {
@@ -93,14 +77,6 @@
       "translatedAt": "2026-12-05T18:47:54.142373Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10750-2026-12-10": {
-      "sourceTitle": "Jolly: Sydney's Christmas Night Market",
-      "titleZh": "欢乐时光：悉尼圣诞夜市",
-      "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-07T23:51:19.028972Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-11863-2026-12-16": {
       "sourceTitle": "Call Sheet 001",
       "titleZh": "通告单 001",
@@ -133,84 +109,84 @@
       "translatedAt": "2026-12-09T06:48:00.489827Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-10": {
+    "city-4128-2026-12-11": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6997-2026-12-10": {
+    "city-10750-2026-12-11": {
+      "sourceTitle": "Jolly: Sydney's Christmas Night Market",
+      "titleZh": "欢乐时光：悉尼圣诞夜市",
+      "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6997-2026-12-11": {
       "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
       "titleZh": "面向5–12岁儿童的科技与创意假日营",
       "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10556-2026-12-10": {
+    "city-10556-2026-12-11": {
       "sourceTitle": "UNSW Art & Design | The Annual Graduate Exhibition",
       "titleZh": "新南威尔士大学艺术与设计学院 | 年度研究生作品展",
       "sourceSummary": "The Annual, Australia's largest showcase of graduate art and design returns from 7 -13 December.",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14010-2026-12-10": {
+    "city-14010-2026-12-11": {
       "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
       "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
       "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5193-2026-12-10": {
+    "city-5193-2026-12-11": {
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10520-2026-12-10": {
+    "city-10520-2026-12-11": {
       "sourceTitle": "A World Away - Christmas at South Eveleigh",
       "titleZh": "远离尘嚣——南伊夫利圣诞节",
       "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10544-2026-12-10": {
-      "sourceTitle": "Wrap the Community in Support",
-      "titleZh": "为社区提供支持",
-      "sourceSummary": "A public art installation at Circular Quay raises awareness of domestic and family violence.",
+    "city-10621-2026-12-11": {
+      "sourceTitle": "End of year pool party for high school students",
+      "titleZh": "高中生年末泳池派对",
+      "sourceSummary": "Join us for a fun pool party, with free entry, pool floats and a BBQ.",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-10": {
+    "city-11824-2026-12-11": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
       "titleZh": "在Market City的幸运星下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12921-2026-12-10": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+    "city-11857-2026-12-11": {
+      "sourceTitle": "The Rocks Markets: Christmas Edition",
+      "titleZh": "岩石区集市：圣诞版",
+      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
       "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-13973-2026-12-10": {
-      "sourceTitle": "Discover Korean craft beer & beyond",
-      "titleZh": "探索韩国精酿啤酒及更多",
-      "sourceSummary": "Exploring Korea’s Brewing Culture",
-      "summaryZh": "",
-      "translatedAt": "2026-12-10T00:56:39.249088Z",
+      "translatedAt": "2026-12-11T03:34:00.888655Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
