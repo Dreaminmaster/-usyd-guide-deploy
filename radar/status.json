@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-11T03:33:49.795997Z",
-  "feedCheckedAt": "2026-12-11T03:34:00.707Z",
+  "checkedAt": "2026-12-12T03:26:09.045771Z",
+  "feedCheckedAt": "2026-12-12T03:26:20.793Z",
   "feedStatus": "ok",
-  "events": 70,
+  "events": 69,
   "news": 11,
   "sourceCount": 25,
   "archiveMethod": "GitHub Actions",
   "runEvent": "schedule",
-  "lastScheduledRunAt": "2026-12-11T03:33:49.795997Z",
+  "lastScheduledRunAt": "2026-12-12T03:26:09.045771Z",
   "changes": {
-    "new": 13,
+    "new": 3,
     "newlyObserved": 0,
-    "updated": 2,
-    "possibleReschedule": 19,
+    "updated": 0,
+    "possibleReschedule": 22,
     "notObserved": 0
   },
   "coverage": {
@@ -84,7 +84,7 @@
         "channelsWithRecords": [
           "SUPRA · 活动接口"
         ],
-        "maxChannelRecordCount": 7,
+        "maxChannelRecordCount": 6,
         "zeroChannels": [
           "SUPRA 研究生协会",
           "SUPRA · 研究生权益"

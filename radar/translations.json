@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T03:34:00.888655Z",
+  "updatedAt": "2026-12-12T03:26:20.991628Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 23,
+  "count": 22,
   "entries": {
     "usyd-869963cd-67ca-4dfa-ac06-2d465b7c699e-2026-12-13": {
       "sourceTitle": "Sunday Free Carillon Recital",
@@ -85,14 +85,6 @@
       "translatedAt": "2026-12-08T21:57:35.803503Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "supra-267487-2026-12-11": {
-      "sourceTitle": "Chill & Connect",
-      "titleZh": "放松身心，建立联系",
-      "sourceSummary": "Friday 11 December 2026 5–7:30pm SUPRA Office, Level 1 Take a break from study and join SUPRA to Chill & Connect! Enjoy a relaxed evening with food, drinks, board games and other activities. There’s no fixed program, so just come along, unwind and connect with",
-      "summaryZh": "2026年12月11日（星期五）下午5:00–7:30 SUPRA办公室，1楼从学习中放松一下，加入SUPRA的“放松与交流”活动！享受一个轻松的夜晚，品尝美食、饮品，玩玩棋盘游戏，参与其他活动。没有固定的活动安排，所以你只需前来放松身心，与大家交流互动。",
-      "translatedAt": "2026-12-09T06:48:00.489827Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "supra-267489-2026-12-16": {
       "sourceTitle": "Karaoke & Board Game Night",
       "titleZh": "卡拉 OK 和棋盘游戏之夜",
@@ -109,84 +101,84 @@
       "translatedAt": "2026-12-09T06:48:00.489827Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-11": {
+    "city-4128-2026-12-12": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10750-2026-12-11": {
+    "city-10750-2026-12-12": {
       "sourceTitle": "Jolly: Sydney's Christmas Night Market",
-      "titleZh": "欢乐时光：悉尼圣诞夜市",
+      "titleZh": "欢乐：悉尼圣诞夜市",
       "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
       "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6997-2026-12-11": {
+    "city-6997-2026-12-14": {
       "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
       "titleZh": "面向5–12岁儿童的科技与创意假日营",
       "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
       "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10556-2026-12-11": {
+    "city-10556-2026-12-12": {
       "sourceTitle": "UNSW Art & Design | The Annual Graduate Exhibition",
       "titleZh": "新南威尔士大学艺术与设计学院 | 年度研究生作品展",
       "sourceSummary": "The Annual, Australia's largest showcase of graduate art and design returns from 7 -13 December.",
       "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14010-2026-12-11": {
+    "city-14010-2026-12-12": {
       "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
       "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
       "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
       "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5193-2026-12-11": {
+    "city-5193-2026-12-14": {
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10520-2026-12-11": {
+    "city-10466-2026-12-12": {
+      "sourceTitle": "Pine Street Creative Arts Centre open day",
+      "titleZh": "松树街创意艺术中心开放日",
+      "sourceSummary": "Explore the studios, meet our friendly staff and get hands on with a range of creative activities.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10491-2026-12-12": {
+      "sourceTitle": "Surry Hills Library extended hours",
+      "titleZh": "萨里山图书馆延长开放时间",
+      "sourceSummary": "Festive storytime and craft sessions at Surry Hills Library during the Christmas Street Fair.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10520-2026-12-12": {
       "sourceTitle": "A World Away - Christmas at South Eveleigh",
       "titleZh": "远离尘嚣——南伊夫利圣诞节",
       "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
       "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10621-2026-12-11": {
-      "sourceTitle": "End of year pool party for high school students",
-      "titleZh": "高中生年末泳池派对",
-      "sourceSummary": "Join us for a fun pool party, with free entry, pool floats and a BBQ.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-12-11": {
+    "city-11824-2026-12-12": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
+      "titleZh": "在Market City的幸运星下欢度圣诞节",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11857-2026-12-11": {
-      "sourceTitle": "The Rocks Markets: Christmas Edition",
-      "titleZh": "岩石区集市：圣诞版",
-      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-11T03:34:00.888655Z",
+      "translatedAt": "2026-12-12T03:26:20.991628Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
