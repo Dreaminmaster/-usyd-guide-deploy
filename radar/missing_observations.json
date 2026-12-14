@@ -1,1 +1,16 @@
-{}
+{
+  "city-15167-2026-12-14": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-14T01:57:23.332180Z",
+    "title": "The Iconic David Jones Christmas Choir",
+    "date": "2026-12-14",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/david-jones-christmas-choir"
+  },
+  "city-7377-2026-12-14": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-14T01:57:23.332180Z",
+    "title": "Last Call Legends - Last food & wine trivia quiz for 2026!",
+    "date": "2026-12-14",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/food-and-wine-trivia-quiz"
+  }
+}

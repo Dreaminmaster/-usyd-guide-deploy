@@ -1,24 +1,26 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-13T02:02:21.525917Z",
-  "feedCheckedAt": "2026-12-13T02:02:33.076Z",
+  "checkedAt": "2026-12-14T01:57:23.332180Z",
+  "feedCheckedAt": "2026-12-14T01:57:35.344Z",
   "feedStatus": "ok",
-  "events": 68,
+  "events": 67,
   "news": 11,
   "sourceCount": 25,
   "archiveMethod": "GitHub Actions",
   "runEvent": "schedule",
-  "lastScheduledRunAt": "2026-12-13T02:02:21.525917Z",
+  "lastScheduledRunAt": "2026-12-14T01:57:23.332180Z",
   "changes": {
-    "new": 14,
+    "new": 17,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 19,
+    "possibleReschedule": 8,
     "notObserved": 0
   },
   "coverage": {
     "sourceCount": 25,
-    "failed": [],
+    "failed": [
+      "USYD SRC · 本科生权益"
+    ],
     "partial": [
       "悉尼大学 What's On",
       "USU 学生会",
@@ -29,7 +31,6 @@
       "NSW Government · 节庆活动",
       "Transport for NSW · 出行警报",
       "USYD Students · 学生服务",
-      "USYD SRC · 本科生权益",
       "SUPRA · 研究生权益",
       "SRC · 本科生代表组织活动",
       "University of Sydney · Chau Chak Wing Museum",
@@ -45,7 +46,6 @@
       "NSW Government · 节庆活动",
       "Transport for NSW · 出行警报",
       "USYD Students · 学生服务",
-      "USYD SRC · 本科生权益",
       "SUPRA · 研究生权益",
       "USU · 全部公开活动",
       "SRC · 本科生代表组织活动",
@@ -58,7 +58,6 @@
       "USU 学生会",
       "SUPRA 研究生协会",
       "USYD Students · 学生服务",
-      "USYD SRC · 本科生权益",
       "SUPRA · 研究生权益",
       "USU · 全部公开活动",
       "SRC · 本科生代表组织活动",
@@ -103,11 +102,9 @@
         "channelsWithRecords": [],
         "maxChannelRecordCount": 0,
         "zeroChannels": [
-          "USYD SRC · 本科生权益",
           "SRC · 本科生代表组织活动"
         ],
         "partialChannels": [
-          "USYD SRC · 本科生权益",
           "SRC · 本科生代表组织活动"
         ],
         "hasExtractedRecords": false
@@ -121,7 +118,7 @@
           "City of Sydney · Seminars",
           "City of Sydney · Festivals"
         ],
-        "maxChannelRecordCount": 46,
+        "maxChannelRecordCount": 21,
         "zeroChannels": [
           "City of Sydney · What's On"
         ],
