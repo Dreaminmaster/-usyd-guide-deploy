@@ -1,18 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T02:02:33.258797Z",
+  "updatedAt": "2026-12-15T07:43:06.977965Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 21,
+  "count": 18,
   "entries": {
-    "usyd-869963cd-67ca-4dfa-ac06-2d465b7c699e-2026-12-13": {
-      "sourceTitle": "Sunday Free Carillon Recital",
-      "titleZh": "周日免费Carillon独奏会",
-      "sourceSummary": "Come hear the 54 bells of the University of Sydney carillon, played by one of our carillonists. 费用说明：free",
-      "summaryZh": "来听听悉尼大学钟琴的54口钟声，由我们的钟琴演奏家之一演奏。",
-      "translatedAt": "2026-11-14T22:31:58.631018Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-953cab38-d23e-4f42-bff0-d84b14dd320d-2026-12-15": {
       "sourceTitle": "Carillon Recital and Free Tour",
       "titleZh": "Carillon独奏会和免费之旅",
@@ -77,100 +69,84 @@
       "translatedAt": "2026-12-09T06:48:00.489827Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6997-2026-12-14": {
-      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
-      "titleZh": "面向5–12岁儿童的科技与创意假日营",
-      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
-      "summaryZh": "",
-      "translatedAt": "2026-12-12T03:26:20.991628Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5193-2026-12-14": {
-      "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
-      "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-12T03:26:20.991628Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-4128-2026-12-13": {
+    "city-4128-2026-12-15": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10750-2026-12-13": {
+    "city-10750-2026-12-15": {
       "sourceTitle": "Jolly: Sydney's Christmas Night Market",
       "titleZh": "欢乐时光：悉尼圣诞夜市",
       "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
       "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10556-2026-12-13": {
-      "sourceTitle": "UNSW Art & Design | The Annual Graduate Exhibition",
-      "titleZh": "新南威尔士大学艺术与设计学院 | 年度研究生作品展",
-      "sourceSummary": "The Annual, Australia's largest showcase of graduate art and design returns from 7 -13 December.",
+    "city-6997-2026-12-15": {
+      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
+      "titleZh": "面向5–12岁儿童的科技与创意假日营",
+      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
       "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14010-2026-12-13": {
+    "city-14010-2026-12-15": {
       "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
       "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
       "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
       "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6384-2026-12-13": {
+    "city-5193-2026-12-15": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“人生剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
+      "summaryZh": "",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6384-2026-12-15": {
       "sourceTitle": "Dream Horse",
       "titleZh": "梦幻骏马",
       "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
       "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10520-2026-12-13": {
-      "sourceTitle": "A World Away - Christmas at South Eveleigh",
-      "titleZh": "远离尘嚣——南伊夫利圣诞节",
-      "sourceSummary": "A World Away blends classic Christmas warmth with playful festive experiences at South Eveleigh.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10665-2026-12-13": {
-      "sourceTitle": "Santa Paws: Santa Photos at The Old Fitz",
-      "titleZh": "圣诞爪爪：在The Old Fitz与圣诞老人合影",
-      "sourceSummary": "Festive photos with Santa for you and your dog, plus a special Old Fitz greeting card keepsake.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-12-13": {
+    "city-11824-2026-12-15": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
       "titleZh": "在Market City的幸运星下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11857-2026-12-13": {
-      "sourceTitle": "The Rocks Markets: Christmas Edition",
-      "titleZh": "岩石区集市：圣诞版",
-      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
+    "city-12921-2026-12-15": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
       "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12861-2026-12-13": {
-      "sourceTitle": "Women for Climate Resilience Workshop",
-      "titleZh": "“女性助力气候韧性”研讨会",
-      "sourceSummary": "Explore gender and climate intersections in a two-day workshop with the Australian Youth Climate Coalition.",
+    "city-15033-2026-12-15": {
+      "sourceTitle": "Free gelato, flower giveaways and live music at Sydney Place",
+      "titleZh": "悉尼广场提供免费冰淇淋、鲜花赠品和现场音乐表演",
+      "sourceSummary": "Sydney Place hosts free gelato, flower giveaways, live music and festive offers this December.",
       "summaryZh": "",
-      "translatedAt": "2026-12-13T02:02:33.258797Z",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15167-2026-12-15": {
+      "sourceTitle": "The Iconic David Jones Christmas Choir",
+      "titleZh": "标志性的David Jones圣诞合唱团",
+      "sourceSummary": "Joyful live Christmas carols at David Jones Elizabeth Street during December mornings.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-15T07:43:06.977965Z",
       "provider": "MyMemory (free, best effort)"
     }
   }

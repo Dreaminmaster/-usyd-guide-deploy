@@ -1,16 +1,37 @@
 {
-  "city-15167-2026-12-14": {
+  "city-10535-2026-12-19": {
     "observations": 1,
-    "firstMissingAt": "2026-12-14T01:57:23.332180Z",
-    "title": "The Iconic David Jones Christmas Choir",
-    "date": "2026-12-14",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/david-jones-christmas-choir"
+    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
+    "title": "Guided ride - Figs, fountains and green streets",
+    "date": "2026-12-19",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/guided-ride-figs-fountains-and-green-streets"
   },
-  "city-7377-2026-12-14": {
+  "city-10720-2026-12-19": {
     "observations": 1,
-    "firstMissingAt": "2026-12-14T01:57:23.332180Z",
-    "title": "Last Call Legends - Last food & wine trivia quiz for 2026!",
-    "date": "2026-12-14",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/food-and-wine-trivia-quiz"
+    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
+    "title": "Atomic Spectacular Show",
+    "date": "2026-12-19",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/atomic-spectacular-show"
+  },
+  "city-6270-2026-12-19": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
+    "title": "Latin Nights - Block Party at Hay St",
+    "date": "2026-12-19",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/latin-nights-block-party-at-hay-st"
+  },
+  "city-6364-2026-12-20": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
+    "title": "Culture Fest: Stories, Flavours, and Friendship",
+    "date": "2026-12-20",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/culture-fest-stories-flavours-friendship"
+  },
+  "city-12884-2026-12-21": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
+    "title": "Paws and Wonder: Christmas at Mary MacKillop Place",
+    "date": "2026-12-21",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/paws-wonder-christmas-at-mary-mackillop-place"
   }
 }
