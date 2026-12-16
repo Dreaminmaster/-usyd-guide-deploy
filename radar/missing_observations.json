@@ -1,37 +1,30 @@
 {
-  "city-10535-2026-12-19": {
+  "city-14018-2026-12-16": {
     "observations": 1,
-    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
-    "title": "Guided ride - Figs, fountains and green streets",
-    "date": "2026-12-19",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/guided-ride-figs-fountains-and-green-streets"
+    "firstMissingAt": "2026-12-16T04:45:56.001323Z",
+    "title": "Christmas, once upon a time at Vaucluse House",
+    "date": "2026-12-16",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house"
   },
-  "city-10720-2026-12-19": {
+  "city-15059-2026-12-16": {
     "observations": 1,
-    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
-    "title": "Atomic Spectacular Show",
-    "date": "2026-12-19",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/atomic-spectacular-show"
+    "firstMissingAt": "2026-12-16T04:45:56.001323Z",
+    "title": "Guided Ride - Christmas twilight and lights",
+    "date": "2026-12-16",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/guided-ride-christmas-twilight-and-lights"
   },
-  "city-6270-2026-12-19": {
+  "city-8417-2026-12-17": {
     "observations": 1,
-    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
-    "title": "Latin Nights - Block Party at Hay St",
-    "date": "2026-12-19",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/latin-nights-block-party-at-hay-st"
+    "firstMissingAt": "2026-12-16T04:45:56.001323Z",
+    "title": "Bondi's Twilight Christmas Gift Markets",
+    "date": "2026-12-17",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/bondis-twilight-christmas-gift-markets"
   },
-  "city-6364-2026-12-20": {
+  "city-7353-2026-12-18": {
     "observations": 1,
-    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
-    "title": "Culture Fest: Stories, Flavours, and Friendship",
-    "date": "2026-12-20",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/culture-fest-stories-flavours-friendship"
-  },
-  "city-12884-2026-12-21": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-15T07:42:50.384977Z",
-    "title": "Paws and Wonder: Christmas at Mary MacKillop Place",
-    "date": "2026-12-21",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/paws-wonder-christmas-at-mary-mackillop-place"
+    "firstMissingAt": "2026-12-16T04:45:56.001323Z",
+    "title": "Bondi Beach Christmas Markets",
+    "date": "2026-12-18",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/bondi-beach-christmas-markets"
   }
 }

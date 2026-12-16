@@ -1,18 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T07:43:06.977965Z",
+  "updatedAt": "2026-12-16T04:46:12.702212Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 18,
+  "count": 17,
   "entries": {
-    "usyd-953cab38-d23e-4f42-bff0-d84b14dd320d-2026-12-15": {
-      "sourceTitle": "Carillon Recital and Free Tour",
-      "titleZh": "Carillon独奏会和免费之旅",
-      "sourceSummary": "Come hear the 54 bells of the University of Sydney’s historic carillon, played by one of our carillonists. 费用说明：free",
-      "summaryZh": "来听听悉尼大学历史悠久的钟琴，由我们的钟琴师之一演奏54个钟声。",
-      "translatedAt": "2026-11-14T22:31:58.631018Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "supra-263132-2026-12-17": {
       "sourceTitle": "Migration webinar for 485 visa applicants",
       "titleZh": "针对485签证申请人的移民网络研讨会",
@@ -69,84 +61,84 @@
       "translatedAt": "2026-12-09T06:48:00.489827Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-15": {
+    "city-4128-2026-12-16": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10750-2026-12-15": {
+    "city-10750-2026-12-16": {
       "sourceTitle": "Jolly: Sydney's Christmas Night Market",
       "titleZh": "欢乐时光：悉尼圣诞夜市",
       "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
       "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6997-2026-12-15": {
+    "city-6997-2026-12-16": {
       "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
       "titleZh": "面向5–12岁儿童的科技与创意假日营",
       "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
       "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14010-2026-12-15": {
-      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
-      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
-      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5193-2026-12-15": {
+    "city-5193-2026-12-16": {
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6384-2026-12-15": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦幻骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-12-15": {
+    "city-11824-2026-12-16": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
+      "titleZh": "在Market City的幸运星空下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12921-2026-12-15": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+    "city-12970-2026-12-16": {
+      "sourceTitle": "End of year celebration at the Reg",
+      "titleZh": "在Reg举办的岁末庆祝活动",
+      "sourceSummary": "Enjoy live music, singing, dancing, plus finger food and mocktails at this community celebration.",
       "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-15033-2026-12-15": {
+    "city-15033-2026-12-16": {
       "sourceTitle": "Free gelato, flower giveaways and live music at Sydney Place",
       "titleZh": "悉尼广场提供免费冰淇淋、鲜花赠品和现场音乐表演",
       "sourceSummary": "Sydney Place hosts free gelato, flower giveaways, live music and festive offers this December.",
       "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-15167-2026-12-15": {
-      "sourceTitle": "The Iconic David Jones Christmas Choir",
-      "titleZh": "标志性的David Jones圣诞合唱团",
-      "sourceSummary": "Joyful live Christmas carols at David Jones Elizabeth Street during December mornings.",
+    "city-15137-2026-12-16": {
+      "sourceTitle": "Ron Williams End of Year Celebration",
+      "titleZh": "Ron Williams年终庆祝活动",
+      "sourceSummary": "Festive morning with live carols, old-time favourites and a light lunch at Ron Williams Community Centre.",
       "summaryZh": "",
-      "translatedAt": "2026-12-15T07:43:06.977965Z",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5583-2026-12-16": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+      "summaryZh": "",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5709-2026-12-16": {
+      "sourceTitle": "Guitar/bass beginner & intermediate group lessons",
+      "titleZh": "吉他/贝斯初级和中级团体课程",
+      "sourceSummary": "Join this friendly 10 week course",
+      "summaryZh": "",
+      "translatedAt": "2026-12-16T04:46:12.702212Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
