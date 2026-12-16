@@ -1,30 +1,51 @@
 {
-  "city-14018-2026-12-16": {
+  "city-7869-2026-12-17": {
     "observations": 1,
-    "firstMissingAt": "2026-12-16T04:45:56.001323Z",
-    "title": "Christmas, once upon a time at Vaucluse House",
-    "date": "2026-12-16",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house"
-  },
-  "city-15059-2026-12-16": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-16T04:45:56.001323Z",
-    "title": "Guided Ride - Christmas twilight and lights",
-    "date": "2026-12-16",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/guided-ride-christmas-twilight-and-lights"
-  },
-  "city-8417-2026-12-17": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-16T04:45:56.001323Z",
-    "title": "Bondi's Twilight Christmas Gift Markets",
+    "firstMissingAt": "2026-12-16T19:56:26.165456Z",
+    "title": "Fitness class for older adults",
     "date": "2026-12-17",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/bondis-twilight-christmas-gift-markets"
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/fitness-class-for-older-adults"
   },
-  "city-7353-2026-12-18": {
+  "city-7217-2026-12-18": {
     "observations": 1,
-    "firstMissingAt": "2026-12-16T04:45:56.001323Z",
-    "title": "Bondi Beach Christmas Markets",
+    "firstMissingAt": "2026-12-16T19:56:26.165456Z",
+    "title": "Contact improvisation dance class",
     "date": "2026-12-18",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/bondi-beach-christmas-markets"
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/contact-improvisation-dance-class"
+  },
+  "city-16323-2026-12-18": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-16T19:56:26.165456Z",
+    "title": "Sydney FC v Perth Glory | Friday Night Christmas Football",
+    "date": "2026-12-18",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-fc-v-perth-glory-friday-night-christmas-football"
+  },
+  "city-6098-2026-12-18": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-16T19:56:26.165456Z",
+    "title": "Kookies comedy show at the Royal Hotel Darlington",
+    "date": "2026-12-18",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/kookies-comedy"
+  },
+  "city-15080-2026-12-19": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-16T19:56:26.165456Z",
+    "title": "Bollywood BrownRang Party",
+    "date": "2026-12-19",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/bollywood-hangover-party-copy"
+  },
+  "city-15244-2026-12-21": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-16T19:56:26.165456Z",
+    "title": "Monday Night Speed Dating 2.0 in Surry Hills | Ages 30-45",
+    "date": "2026-12-21",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/monday-night-speed-dating-20-in-surry-hills-ages-30-45"
+  },
+  "city-15245-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-16T19:56:26.165456Z",
+    "title": "Pre-Christmas 50+ Date Night in Chatswood | Ages 50-65",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-christmas-50-date-night-in-chatswood-ages-50-65"
   }
 }

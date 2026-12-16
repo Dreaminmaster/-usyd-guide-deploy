@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-16T04:45:56.001323Z",
-  "feedCheckedAt": "2026-12-16T04:46:12.570Z",
+  "checkedAt": "2026-12-16T19:56:26.165456Z",
+  "feedCheckedAt": "2026-12-16T19:56:37.901Z",
   "feedStatus": "ok",
-  "events": 68,
+  "events": 67,
   "news": 10,
   "sourceCount": 25,
   "archiveMethod": "GitHub Actions",
   "runEvent": "schedule",
-  "lastScheduledRunAt": "2026-12-16T04:45:56.001323Z",
+  "lastScheduledRunAt": "2026-12-16T19:56:26.165456Z",
   "changes": {
     "new": 18,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 11,
+    "possibleReschedule": 12,
     "notObserved": 0
   },
   "coverage": {
@@ -84,7 +84,7 @@
         "channelsWithRecords": [
           "SUPRA · 活动接口"
         ],
-        "maxChannelRecordCount": 8,
+        "maxChannelRecordCount": 7,
         "zeroChannels": [
           "SUPRA 研究生协会",
           "SUPRA · 研究生权益"
@@ -118,7 +118,7 @@
           "City of Sydney · Seminars",
           "City of Sydney · Festivals"
         ],
-        "maxChannelRecordCount": 21,
+        "maxChannelRecordCount": 39,
         "zeroChannels": [
           "City of Sydney · What's On"
         ],
