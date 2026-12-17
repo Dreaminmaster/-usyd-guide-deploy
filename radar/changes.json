@@ -1,21 +1,411 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T02:29:27.408614Z",
-  "sourceCheckedAt": "2026-12-17T02:29:37.197Z",
+  "checkedAt": "2026-12-17T16:39:05.527896Z",
+  "sourceCheckedAt": "2026-12-17T16:39:17.051Z",
   "hasBaseline": true,
   "latest": [
     {
       "kind": "new",
-      "id": "city-6261-2026-12-23",
-      "title": "Salsa Wednesdays at Hay St",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/salsa-wednesdays-at-hay-st",
+      "id": "city-7217-2026-12-18",
+      "title": "Contact improvisation dance class",
+      "date": "2026-12-18",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/contact-improvisation-dance-class",
       "priority": "low",
-      "detectedAt": "2026-12-17T02:29:27.408614Z",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-16323-2026-12-18",
+      "title": "Sydney FC v Perth Glory | Friday Night Christmas Football",
+      "date": "2026-12-18",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-fc-v-perth-glory-friday-night-christmas-football",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6098-2026-12-18",
+      "title": "Kookies comedy show at the Royal Hotel Darlington",
+      "date": "2026-12-18",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/kookies-comedy",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15080-2026-12-19",
+      "title": "Bollywood BrownRang Party",
+      "date": "2026-12-19",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/bollywood-hangover-party-copy",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15244-2026-12-21",
+      "title": "Monday Night Speed Dating 2.0 in Surry Hills | Ages 30-45",
+      "date": "2026-12-21",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/monday-night-speed-dating-20-in-surry-hills-ages-30-45",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15245-2026-12-22",
+      "title": "Pre-Christmas 50+ Date Night in Chatswood | Ages 50-65",
+      "date": "2026-12-22",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-christmas-50-date-night-in-chatswood-ages-50-65",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6443-2026-12-23",
+      "title": "Sydney Sings Christmas",
+      "date": "2026-12-23",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-sings-christmas",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15062-2026-12-23",
+      "title": "Guided Ride - Christmas twilight and carols",
+      "date": "2026-12-23",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/guided-ride-christmas-twilight-and-carols",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-12872-2026-12-23",
+      "title": "Jazz Upstairs featuring Gary Daley & Paul Cutlan",
+      "date": "2026-12-23",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/jazz-upstairs-featuring-gary-daley-paul-cutlan",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6517-2026-12-24",
+      "title": "Celebrate Christmas in Surry Hills",
+      "date": "2026-12-24",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/celebrate-christmas-in-surry-hills",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15252-2026-12-24",
+      "title": "[Test]Tree Lighting Ceremony / Official Launch Event",
+      "date": "2026-12-24",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tree-lighting-ceremony-official-launch-event",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-5893-2026-12-24",
+      "title": "BonkerZ Comedy Clubs Weekly \"Catch A Rising Comic\" Show",
+      "date": "2026-12-24",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/valentine-2-for-1-show",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-10718-2026-12-24",
+      "title": "Christmas Eve at Fitzroy Dining Room",
+      "date": "2026-12-24",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-eve-at-fitzroy-dining-room",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6934-2026-12-25",
+      "title": "Clearview Glass Boat Christmas Day Cruise In Sydney",
+      "date": "2026-12-25",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/clearview-glass-boat-xmas-day-lunch-cruise-on-sydney-harbour",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15284-2026-12-26",
+      "title": "Bondi Boxing Day Party",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/bondi-boxing-day-party",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-10722-2026-12-26",
+      "title": "Rolex Sydney Hobart Yacht Race",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rolex-sydney-hobart-yacht-race",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-16315-2026-12-26",
+      "title": "Paddington's Boxing Day Market",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/paddingtons-boxing-day-market",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15081-2026-12-26",
+      "title": "NAZAKAT Bollywood Party",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/befikre-copy",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6116-2026-12-28",
+      "title": "Rooftop Comedy - Glebe",
+      "date": "2026-12-28",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15246-2026-12-29",
+      "title": "Pre-NYE Date Night in Crows Nest | Ages 43-55",
+      "date": "2026-12-29",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-nye-date-night-in-crows-nest-ages-43-55",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
       "notice": "First observed in Radar snapshot"
     }
   ],
   "history": [
+    {
+      "kind": "new",
+      "id": "city-7217-2026-12-18",
+      "title": "Contact improvisation dance class",
+      "date": "2026-12-18",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/contact-improvisation-dance-class",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-16323-2026-12-18",
+      "title": "Sydney FC v Perth Glory | Friday Night Christmas Football",
+      "date": "2026-12-18",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-fc-v-perth-glory-friday-night-christmas-football",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6098-2026-12-18",
+      "title": "Kookies comedy show at the Royal Hotel Darlington",
+      "date": "2026-12-18",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/kookies-comedy",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15080-2026-12-19",
+      "title": "Bollywood BrownRang Party",
+      "date": "2026-12-19",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/bollywood-hangover-party-copy",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15244-2026-12-21",
+      "title": "Monday Night Speed Dating 2.0 in Surry Hills | Ages 30-45",
+      "date": "2026-12-21",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/monday-night-speed-dating-20-in-surry-hills-ages-30-45",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15245-2026-12-22",
+      "title": "Pre-Christmas 50+ Date Night in Chatswood | Ages 50-65",
+      "date": "2026-12-22",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-christmas-50-date-night-in-chatswood-ages-50-65",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6443-2026-12-23",
+      "title": "Sydney Sings Christmas",
+      "date": "2026-12-23",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-sings-christmas",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15062-2026-12-23",
+      "title": "Guided Ride - Christmas twilight and carols",
+      "date": "2026-12-23",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/guided-ride-christmas-twilight-and-carols",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-12872-2026-12-23",
+      "title": "Jazz Upstairs featuring Gary Daley & Paul Cutlan",
+      "date": "2026-12-23",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/jazz-upstairs-featuring-gary-daley-paul-cutlan",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6517-2026-12-24",
+      "title": "Celebrate Christmas in Surry Hills",
+      "date": "2026-12-24",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/celebrate-christmas-in-surry-hills",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15252-2026-12-24",
+      "title": "[Test]Tree Lighting Ceremony / Official Launch Event",
+      "date": "2026-12-24",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tree-lighting-ceremony-official-launch-event",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-5893-2026-12-24",
+      "title": "BonkerZ Comedy Clubs Weekly \"Catch A Rising Comic\" Show",
+      "date": "2026-12-24",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/valentine-2-for-1-show",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-10718-2026-12-24",
+      "title": "Christmas Eve at Fitzroy Dining Room",
+      "date": "2026-12-24",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-eve-at-fitzroy-dining-room",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6934-2026-12-25",
+      "title": "Clearview Glass Boat Christmas Day Cruise In Sydney",
+      "date": "2026-12-25",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/clearview-glass-boat-xmas-day-lunch-cruise-on-sydney-harbour",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15284-2026-12-26",
+      "title": "Bondi Boxing Day Party",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/bondi-boxing-day-party",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-10722-2026-12-26",
+      "title": "Rolex Sydney Hobart Yacht Race",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rolex-sydney-hobart-yacht-race",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-16315-2026-12-26",
+      "title": "Paddington's Boxing Day Market",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/paddingtons-boxing-day-market",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15081-2026-12-26",
+      "title": "NAZAKAT Bollywood Party",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/befikre-copy",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-6116-2026-12-28",
+      "title": "Rooftop Comedy - Glebe",
+      "date": "2026-12-28",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15246-2026-12-29",
+      "title": "Pre-NYE Date Night in Crows Nest | Ages 43-55",
+      "date": "2026-12-29",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-nye-date-night-in-crows-nest-ages-43-55",
+      "priority": "low",
+      "detectedAt": "2026-12-17T16:39:05.527896Z",
+      "notice": "First observed in Radar snapshot"
+    },
     {
       "kind": "new",
       "id": "city-6261-2026-12-23",
@@ -489,36 +879,6 @@
     },
     {
       "kind": "new",
-      "id": "city-7217-2026-12-18",
-      "title": "Contact improvisation dance class",
-      "date": "2026-12-18",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/contact-improvisation-dance-class",
-      "priority": "low",
-      "detectedAt": "2026-12-16T04:45:56.001323Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-16323-2026-12-18",
-      "title": "Sydney FC v Perth Glory | Friday Night Christmas Football",
-      "date": "2026-12-18",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-fc-v-perth-glory-friday-night-christmas-football",
-      "priority": "low",
-      "detectedAt": "2026-12-16T04:45:56.001323Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6098-2026-12-18",
-      "title": "Kookies comedy show at the Royal Hotel Darlington",
-      "date": "2026-12-18",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/kookies-comedy",
-      "priority": "low",
-      "detectedAt": "2026-12-16T04:45:56.001323Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
       "id": "city-10535-2026-12-19",
       "title": "Guided ride - Figs, fountains and green streets",
       "date": "2026-12-19",
@@ -543,16 +903,6 @@
       "title": "Latin Nights - Block Party at Hay St",
       "date": "2026-12-19",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events/latin-nights-block-party-at-hay-st",
-      "priority": "low",
-      "detectedAt": "2026-12-16T04:45:56.001323Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-15080-2026-12-19",
-      "title": "Bollywood BrownRang Party",
-      "date": "2026-12-19",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/bollywood-hangover-party-copy",
       "priority": "low",
       "detectedAt": "2026-12-16T04:45:56.001323Z",
       "notice": "First observed in Radar snapshot"
@@ -598,16 +948,6 @@
       "notice": "First observed in Radar snapshot"
     },
     {
-      "kind": "new",
-      "id": "city-15244-2026-12-21",
-      "title": "Monday Night Speed Dating 2.0 in Surry Hills | Ages 30-45",
-      "date": "2026-12-21",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/monday-night-speed-dating-20-in-surry-hills-ages-30-45",
-      "priority": "low",
-      "detectedAt": "2026-12-16T04:45:56.001323Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
       "kind": "possible_reschedule",
       "id": "city-8017-2026-12-22",
       "title": "Social sewing sessions",
@@ -628,16 +968,6 @@
       "priority": "low",
       "detectedAt": "2026-12-16T04:45:56.001323Z",
       "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-15245-2026-12-22",
-      "title": "Pre-Christmas 50+ Date Night in Chatswood | Ages 50-65",
-      "date": "2026-12-22",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-christmas-50-date-night-in-chatswood-ages-50-65",
-      "priority": "low",
-      "detectedAt": "2026-12-16T04:45:56.001323Z",
-      "notice": "First observed in Radar snapshot"
     },
     {
       "kind": "possible_reschedule",
@@ -912,153 +1242,10 @@
       "priority": "low",
       "detectedAt": "2026-12-14T01:57:23.332180Z",
       "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-11824-2026-12-14",
-      "title": "Christmas under the lucky stars at Market City",
-      "oldDate": "2026-12-13",
-      "date": "2026-12-14",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-15033-2026-12-14",
-      "title": "Free gelato, flower giveaways and live music at Sydney Place",
-      "oldDate": "2026-12-13",
-      "date": "2026-12-14",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-gelato-flower-giveaways-and-live-music-at-sydney-place",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-2015-2026-12-14",
-      "title": "Cirque du Soleil – Kooza",
-      "date": "2026-12-14",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-15243-2026-12-14",
-      "title": "Monday Date Night in Surry Hills | Ages 60-75",
-      "date": "2026-12-14",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/60-monday-date-night-in-surry-hills-ages-60-75",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-4719-2026-12-14",
-      "title": "Rat Klub Comedy Show | Monday Night | Moshpit Bar | King St.",
-      "date": "2026-12-14",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rat-klub-comedy-show-or-monday-night-or-moshpit-bar-or-king-st",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8434-2026-12-16",
-      "title": "Gen Xi",
-      "oldDate": "2026-12-13",
-      "date": "2026-12-16",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/gen-xi",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-7963-2026-12-17",
-      "title": "Movement and dance class",
-      "date": "2026-12-17",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/movement-and-dance",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-14000-2026-12-17",
-      "title": "Art Dept Studio Xmas pop-up",
-      "date": "2026-12-17",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/art-dept-studio-xmas-pop-up",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-7949-2026-12-17",
-      "title": "iMeditate free meditation",
-      "date": "2026-12-17",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/meditation-classes",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-2407-2026-12-17",
-      "title": "The Pier Social",
-      "date": "2026-12-17",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-pier-social",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-12883-2026-12-17",
-      "title": "Season of wonder: Christmas at Mary Mackillop Place",
-      "date": "2026-12-17",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/season-of-wonder-christmas-at-mary-mackillop-place",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6269-2026-12-17",
-      "title": "Line Dancing Thursdays at Hay St",
-      "date": "2026-12-17",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/line-dancing-thursdays-at-hay-st",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-3901-2026-12-17",
-      "title": "DJ Nights",
-      "date": "2026-12-17",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dj-nights",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-3421-2026-12-18",
-      "title": "Computer and mobile phone help",
-      "date": "2026-12-18",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/computer-tablet-and-mobile-phone-tech-support-at-redfern",
-      "priority": "low",
-      "detectedAt": "2026-12-14T01:57:23.332180Z",
-      "notice": "First observed in Radar snapshot"
     }
   ],
   "counts": {
-    "new": 1,
+    "new": 20,
     "newlyObserved": 0,
     "updated": 0,
     "possibleReschedule": 0,
