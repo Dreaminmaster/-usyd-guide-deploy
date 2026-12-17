@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T19:56:38.087813Z",
+  "updatedAt": "2026-12-17T02:29:37.313427Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 14,
+  "count": 24,
   "entries": {
     "supra-263132-2026-12-17": {
       "sourceTitle": "Migration webinar for 485 visa applicants",
@@ -115,6 +115,86 @@
       "sourceSummary": "Christmas shopping with Sydney's best independent designers, plus DJs and drinks. Free entry.",
       "summaryZh": "",
       "translatedAt": "2026-12-16T19:56:38.087813Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14018-2026-12-17": {
+      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
+      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
+      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15033-2026-12-17": {
+      "sourceTitle": "Free gelato, flower giveaways and live music at Sydney Place",
+      "titleZh": "悉尼广场提供免费冰淇淋、鲜花赠品和现场音乐表演",
+      "sourceSummary": "Sydney Place hosts free gelato, flower giveaways, live music and festive offers this December.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15167-2026-12-17": {
+      "sourceTitle": "The Iconic David Jones Christmas Choir",
+      "titleZh": "标志性的David Jones圣诞合唱团",
+      "sourceSummary": "Joyful live Christmas carols at David Jones Elizabeth Street during December mornings.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-3901-2026-12-17": {
+      "sourceTitle": "DJ Nights",
+      "titleZh": "DJ之夜",
+      "sourceSummary": "Thursdays just got better!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5583-2026-12-17": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6269-2026-12-17": {
+      "sourceTitle": "Line Dancing Thursdays at Hay St",
+      "titleZh": "周四在 Hay St 跳排舞",
+      "sourceSummary": "Boots on, Sydney. Free line dancing, country DJs, food and drinks every Thursday night at Hay St.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6393-2026-12-17": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6425-2026-12-17": {
+      "sourceTitle": "Martin Place Christmas Markets",
+      "titleZh": "马丁广场圣诞集市",
+      "sourceSummary": "Sydney's most enchanting Christmas market experience, in the heart of the city and open late until Christmas Eve.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6681-2026-12-17": {
+      "sourceTitle": "Choirs in the City: Martin Place",
+      "titleZh": "城市合唱团：马丁广场",
+      "sourceSummary": "Enjoy carols sung by a different choir every night under the Christmas tree.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7399-2026-12-17": {
+      "sourceTitle": "Martin Place Christmas tree",
+      "titleZh": "马丁广场圣诞树",
+      "sourceSummary": "Experience the magic of Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-17T02:29:37.313427Z",
       "provider": "MyMemory (free, best effort)"
     }
   }

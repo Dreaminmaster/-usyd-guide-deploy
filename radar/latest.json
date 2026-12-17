@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-16T19:56:37.901Z",
-  "archivedAt": "2026-12-16T19:56:26.165456Z",
+  "checkedAt": "2026-12-17T02:29:37.197Z",
+  "archivedAt": "2026-12-17T02:29:27.408614Z",
   "timezone": "Australia/Sydney",
   "today": "2026-12-17",
   "status": "ok",
   "summary": {
     "events": 67,
-    "news": 10,
+    "news": 11,
     "high": 0,
     "recommended": 2,
     "fromWebsite": 16,
@@ -16,7 +16,7 @@
     "gptEnriched": 0,
     "successfulSources": 3,
     "failedSources": 0,
-    "fetchMs": 10977
+    "fetchMs": 9052
   },
   "coverage": {
     "sourceCount": 25,
@@ -120,7 +120,7 @@
           "City of Sydney · Seminars",
           "City of Sydney · Festivals"
         ],
-        "maxChannelRecordCount": 39,
+        "maxChannelRecordCount": 40,
         "zeroChannels": [
           "City of Sydney · What's On"
         ],
@@ -143,7 +143,7 @@
       "url": "https://whatson.sydney.edu.au/events",
       "status": "partial",
       "message": "已通过官方公开活动查询接口读取 10 条未来活动（10 页）；结果较多，已达到安全分页上限",
-      "checkedAt": "2026-12-16T19:56:37.865Z",
+      "checkedAt": "2026-12-17T02:29:37.160Z",
       "recordCount": 10
     },
     {
@@ -151,7 +151,7 @@
       "url": "https://usu.edu.au/events/usu-events/",
       "status": "partial",
       "message": "页面可访问，但未能可靠识别新增公开活动",
-      "checkedAt": "2026-12-16T19:56:28.714Z",
+      "checkedAt": "2026-12-17T02:29:29.806Z",
       "recordCount": 0
     },
     {
@@ -159,7 +159,7 @@
       "url": "https://nsw.nteu.au/sydney/news/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-16T19:56:29.810Z",
+      "checkedAt": "2026-12-17T02:29:30.665Z",
       "recordCount": 0
     },
     {
@@ -167,7 +167,7 @@
       "url": "https://nteufightback.org/strike/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-16T19:56:28.673Z",
+      "checkedAt": "2026-12-17T02:29:29.638Z",
       "recordCount": 0
     },
     {
@@ -175,7 +175,7 @@
       "url": "https://supra.net.au/events/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-16T19:56:29.923Z",
+      "checkedAt": "2026-12-17T02:29:30.704Z",
       "recordCount": 0
     },
     {
@@ -184,15 +184,15 @@
       "status": "partial",
       "recordCount": 0,
       "message": "官网可访问，但尚未解析到符合条件的活动。",
-      "checkedAt": "2026-12-16T19:56:30.314Z"
+      "checkedAt": "2026-12-17T02:29:30.629Z"
     },
     {
       "name": "Service NSW · 官方资讯",
       "url": "https://www.service.nsw.gov.au/news",
       "status": "ok",
-      "recordCount": 2,
-      "message": "已自动提取 2 则官方资讯（发布日不是活动日期）",
-      "checkedAt": "2026-12-16T19:56:28.428Z"
+      "recordCount": 3,
+      "message": "已自动提取 3 则官方资讯（发布日不是活动日期）",
+      "checkedAt": "2026-12-17T02:29:31.491Z"
     },
     {
       "name": "NSW Government · 节庆活动",
@@ -200,7 +200,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-16T19:56:28.596Z"
+      "checkedAt": "2026-12-17T02:29:29.873Z"
     },
     {
       "name": "Transport for NSW · 出行警报",
@@ -208,7 +208,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-16T19:56:29.204Z"
+      "checkedAt": "2026-12-17T02:29:30.894Z"
     },
     {
       "name": "USYD Students · 学生服务",
@@ -216,7 +216,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-16T19:56:29.217Z"
+      "checkedAt": "2026-12-17T02:29:30.797Z"
     },
     {
       "name": "USYD SRC · 本科生权益",
@@ -224,7 +224,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-16T19:56:29.538Z"
+      "checkedAt": "2026-12-17T02:29:30.968Z"
     },
     {
       "name": "SUPRA · 研究生权益",
@@ -232,7 +232,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-16T19:56:29.863Z"
+      "checkedAt": "2026-12-17T02:29:31.463Z"
     },
     {
       "name": "USU · 全部公开活动",
@@ -240,7 +240,7 @@
       "status": "ok",
       "recordCount": 0,
       "message": "已读取 2 个官方活动页面，解析到 0 条日程",
-      "checkedAt": "2026-12-16T19:56:28.646Z"
+      "checkedAt": "2026-12-17T02:29:29.825Z"
     },
     {
       "name": "Transport for NSW · 官方新闻",
@@ -248,7 +248,7 @@
       "status": "ok",
       "recordCount": 12,
       "message": "解析 12 条交通消息，注意新闻日期不等于出行事故发生日",
-      "checkedAt": "2026-12-16T19:56:31.280Z"
+      "checkedAt": "2026-12-17T02:29:32.426Z"
     },
     {
       "name": "SUPRA · 活动接口",
@@ -256,7 +256,7 @@
       "status": "ok",
       "recordCount": 7,
       "message": "已读取官方活动接口；研究生专属活动不代表 CET 语言班可参加",
-      "checkedAt": "2026-12-16T19:56:29.820Z"
+      "checkedAt": "2026-12-17T02:29:30.979Z"
     },
     {
       "name": "SRC · 本科生代表组织活动",
@@ -264,7 +264,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "网页可访问，但没有识别到未来日期明确的活动",
-      "checkedAt": "2026-12-16T19:56:29.314Z"
+      "checkedAt": "2026-12-17T02:29:30.484Z"
     },
     {
       "name": "City of Sydney · Workshops",
@@ -272,7 +272,7 @@
       "status": "ok",
       "recordCount": 10,
       "message": "Official event-search JSON returned 10 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-16T19:56:27.750Z"
+      "checkedAt": "2026-12-17T02:29:28.806Z"
     },
     {
       "name": "City of Sydney · Technology",
@@ -280,7 +280,7 @@
       "status": "ok",
       "recordCount": 5,
       "message": "Official event-search JSON returned 5 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-16T19:56:27.750Z"
+      "checkedAt": "2026-12-17T02:29:28.806Z"
     },
     {
       "name": "City of Sydney · Coding",
@@ -288,23 +288,23 @@
       "status": "ok",
       "recordCount": 19,
       "message": "Official event-search JSON returned 19 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-16T19:56:27.750Z"
+      "checkedAt": "2026-12-17T02:29:28.806Z"
     },
     {
       "name": "City of Sydney · Seminars",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events",
       "status": "ok",
-      "recordCount": 3,
-      "message": "Official event-search JSON returned 3 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-16T19:56:27.750Z"
+      "recordCount": 2,
+      "message": "Official event-search JSON returned 2 matches; only verified upcoming start dates are included; this is not exhaustive",
+      "checkedAt": "2026-12-17T02:29:28.806Z"
     },
     {
       "name": "City of Sydney · Festivals",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events",
       "status": "ok",
-      "recordCount": 39,
-      "message": "Official event-search JSON returned 40 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-16T19:56:27.750Z"
+      "recordCount": 40,
+      "message": "Official event-search JSON returned 41 matches; only verified upcoming start dates are included; this is not exhaustive",
+      "checkedAt": "2026-12-17T02:29:28.806Z"
     },
     {
       "name": "University of Sydney · Chau Chak Wing Museum",
@@ -312,7 +312,7 @@
       "status": "ok",
       "recordCount": 3,
       "message": "4 structured listings parsed; 3 upcoming verified start dates; multi-day activities are not expanded into unverified sessions",
-      "checkedAt": "2026-12-16T19:56:27.750Z"
+      "checkedAt": "2026-12-17T02:29:28.806Z"
     },
     {
       "name": "University of Sydney · Sydney Ideas",
@@ -320,7 +320,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "45 structured listings parsed; 0 upcoming verified start dates; multi-day activities are not expanded into unverified sessions",
-      "checkedAt": "2026-12-16T19:56:27.750Z"
+      "checkedAt": "2026-12-17T02:29:28.806Z"
     },
     {
       "name": "USU · Official public event calendar",
@@ -328,14 +328,14 @@
       "status": "partial",
       "recordCount": 0,
       "message": "Read 2 event cards. Added only single-date official entries or explicitly confirmed Mon–Thu Exam Ready sessions; other ranges intentionally not expanded.",
-      "checkedAt": "2026-12-16T19:56:27.750Z"
+      "checkedAt": "2026-12-17T02:29:28.806Z"
     },
     {
       "name": "GPT-reviewed public discoveries (GitHub)",
       "url": "https://github.com/Dreaminmaster/-usyd-guide-deploy/blob/main/radar/ai-discoveries.json",
       "status": "ok",
       "recordCount": 0,
-      "checkedAt": "2026-12-16T19:56:27.852Z",
+      "checkedAt": "2026-12-17T02:29:29.012Z",
       "message": "Official or organiser source required. Public events only, no personal data."
     }
   ],
@@ -1215,25 +1215,6 @@
       "priorityReason": "Classified by source, date and relevance"
     },
     {
-      "id": "city-3718-2026-12-21",
-      "title": "Forms and case management help in Mandarin and Hokkien",
-      "date": "2026-12-21",
-      "time": "10:00–13:00",
-      "location": "Ultimo Community Centre",
-      "category": "academic",
-      "priority": "low",
-      "score": 15,
-      "summary": "This free service is provided by Chinese Australian Services Society (CASS) trained volunteers and caseworkers.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/forms-and-case-management-help-in-mandarin-and-hokkien",
-      "verified": "2026-12-17",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
       "id": "city-11858-2026-12-21",
       "title": "The Rocks Markets: One Last Shop this Christmas",
       "date": "2026-12-21",
@@ -1324,6 +1305,25 @@
       "confidence": "confirmed",
       "sourceName": "City of Sydney What's On",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-salsa-classes-in-woolloomooloo",
+      "verified": "2026-12-17",
+      "feedSource": "city-discovery",
+      "priorityReason": "Classified by source, date and relevance"
+    },
+    {
+      "id": "city-6261-2026-12-23",
+      "title": "Salsa Wednesdays at Hay St",
+      "date": "2026-12-23",
+      "time": "18:00–22:00",
+      "location": "13 Hay St",
+      "category": "culture",
+      "priority": "low",
+      "score": 15,
+      "summary": "Turn your midweek into a dance floor –  lesson, DJ and live Latin music.",
+      "eligibility": "Check organiser attendance rules",
+      "registration": "Check booking conditions on the original event page",
+      "confidence": "confirmed",
+      "sourceName": "City of Sydney What's On",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/salsa-wednesdays-at-hay-st",
       "verified": "2026-12-17",
       "feedSource": "city-discovery",
       "priorityReason": "Classified by source, date and relevance"
@@ -1624,6 +1624,15 @@
       "url": "https://transportnsw.info/news/2026/plan-ahead-for-major-road-rail-work-across-sydney-this-summer",
       "type": "transport",
       "dateReliable": true
+    },
+    {
+      "id": "service-new-service-nsw-centre-for-south-west-sydney",
+      "title": "New Service NSW centre for South West Sydney",
+      "date": "2026-12-12",
+      "source": "Service NSW",
+      "summary": "Service NSW 官方公告；点击查看政策适用范围和生效时间。",
+      "url": "https://www.service.nsw.gov.au/news/new-service-nsw-centre-for-south-west-sydney",
+      "type": "service"
     },
     {
       "id": "transport-news-2026-school-bus-services-term-1-2027",
