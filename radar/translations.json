@@ -1,64 +1,16 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T01:22:03.728852Z",
+  "updatedAt": "2026-12-19T15:29:18.403169Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 27,
+  "count": 23,
   "entries": {
-    "city-8271-2026-12-19": {
-      "sourceTitle": "Christmas Festival",
-      "titleZh": "圣诞节",
-      "sourceSummary": "Darling Harbour Christmas Festival is back by popular demand with live performances and the big man himself...Santa!",
-      "summaryZh": "",
-      "translatedAt": "2026-12-05T18:47:54.142373Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "supra-267482-2026-12-29": {
       "sourceTitle": "End-of-year Social",
       "titleZh": "岁末联谊会",
       "sourceSummary": "Tuesday 29 December 2026 5–8pm The Royal Darlington (upstairs) Staying in Sydney over the summer break? Join fellow University of Sydney postgraduate students for a relaxed evening of food, conversation and new connections at The Royal Darlington! Food will be",
       "summaryZh": "",
       "translatedAt": "2026-12-09T06:48:00.489827Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10535-2026-12-19": {
-      "sourceTitle": "Guided ride - Figs, fountains and green streets",
-      "titleZh": "导览骑行：无花果、喷泉和绿化街道",
-      "sourceSummary": "A relaxed 10 km group ride exploring Sydney’s parks, cycleways and green streets from Wimbo Park.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-17T16:39:17.226782Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10720-2026-12-19": {
-      "sourceTitle": "Atomic Spectacular Show",
-      "titleZh": "原子壮观秀",
-      "sourceSummary": "A high-energy science show with fireballs and fog, exploring atoms and the Periodic Table for families.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-17T16:39:17.226782Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-2319-2026-12-19": {
-      "sourceTitle": "EQ Christmas Market",
-      "titleZh": "EQ 圣诞市集",
-      "sourceSummary": "EQ Christmas Market return to the Entertainment Quarter on Saturday 19th December 2026.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-17T16:39:17.226782Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6270-2026-12-19": {
-      "sourceTitle": "Latin Nights - Block Party at Hay St",
-      "titleZh": "拉丁之夜 - 海伊街街区派对",
-      "sourceSummary": "Salsa, bachata, live music and DJs take over two dance floors every Saturday night at Hay St Market.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-17T16:39:17.226782Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7374-2026-12-19": {
-      "sourceTitle": "Paddington's Christmas Market",
-      "titleZh": "帕丁顿圣诞市场",
-      "sourceSummary": "Special twilight market will transform the heart of Paddington into a festive wonderland",
-      "summaryZh": "",
-      "translatedAt": "2026-12-17T16:39:17.226782Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-10755-2026-12-20": {
@@ -141,42 +93,10 @@
       "translatedAt": "2026-12-18T16:18:07.334519Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-19": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
-      "summaryZh": "",
-      "translatedAt": "2026-12-19T01:22:03.728852Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10750-2026-12-19": {
-      "sourceTitle": "Jolly: Sydney's Christmas Night Market",
-      "titleZh": "欢乐时光：悉尼圣诞夜市",
-      "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-19T01:22:03.728852Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-6997-2026-12-21": {
       "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
       "titleZh": "面向5–12岁儿童的科技与创意假日营",
       "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
-      "summaryZh": "",
-      "translatedAt": "2026-12-19T01:22:03.728852Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-14010-2026-12-19": {
-      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
-      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
-      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-19T01:22:03.728852Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6384-2026-12-19": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦中骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
       "summaryZh": "",
       "translatedAt": "2026-12-19T01:22:03.728852Z",
       "provider": "MyMemory (free, best effort)"
@@ -189,36 +109,84 @@
       "translatedAt": "2026-12-19T01:22:03.728852Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-19": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞节",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+    "city-6393-2026-12-21": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
       "summaryZh": "",
-      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11857-2026-12-19": {
-      "sourceTitle": "The Rocks Markets: Christmas Edition",
-      "titleZh": "岩石区集市：圣诞版",
-      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
+    "city-6261-2026-12-23": {
+      "sourceTitle": "Salsa Wednesdays at Hay St",
+      "titleZh": "海街周三萨尔萨舞之夜",
+      "sourceSummary": "Turn your midweek into a dance floor –  lesson, DJ and live Latin music.",
       "summaryZh": "",
-      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12883-2026-12-19": {
-      "sourceTitle": "Season of wonder: Christmas at Mary Mackillop Place",
-      "titleZh": "奇迹的季节：玛丽·麦基洛普故居的圣诞节",
-      "sourceSummary": "Explore festive lights, live performances, treats and magical activations throughout this family-friendly event!",
+    "city-6443-2026-12-23": {
+      "sourceTitle": "Sydney Sings Christmas",
+      "titleZh": "悉尼唱响圣诞",
+      "sourceSummary": "Celebrate the season with festive carols near you",
       "summaryZh": "",
-      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12921-2026-12-19": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+    "city-7517-2026-12-23": {
+      "sourceTitle": "Free Salsa Classes in Kings Cross",
+      "titleZh": "国王十字区的免费萨尔萨舞课程",
+      "sourceSummary": "Discover the fun and energy of salsa with our Wednesday night classes in Kings Cross",
       "summaryZh": "",
-      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15252-2026-12-24": {
+      "sourceTitle": "[Test]Tree Lighting Ceremony / Official Launch Event",
+      "titleZh": "[测试]圣诞树亮灯仪式/正式启动活动",
+      "sourceSummary": "Celebrate the holiday season with tree lighting, carols, treats, Santa photos and family fun.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-3901-2026-12-24": {
+      "sourceTitle": "DJ Nights",
+      "titleZh": "DJ之夜",
+      "sourceSummary": "Thursdays just got better!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6269-2026-12-24": {
+      "sourceTitle": "Line Dancing Thursdays at Hay St",
+      "titleZh": "周四在Hay St跳排舞",
+      "sourceSummary": "Boots on, Sydney. Free line dancing, country DJs, food and drinks every Thursday night at Hay St.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6517-2026-12-24": {
+      "sourceTitle": "Celebrate Christmas in Surry Hills",
+      "titleZh": "在萨里山庆祝圣诞节",
+      "sourceSummary": "You’re invited! Bring your friends and celebrate Christmas with carols, a hope-filled message, and the joy of community.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7949-2026-12-24": {
+      "sourceTitle": "iMeditate free meditation",
+      "titleZh": "iMeditate免费冥想",
+      "sourceSummary": "Find you inner peace amidst the hustle of the city",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10722-2026-12-26": {
+      "sourceTitle": "Rolex Sydney Hobart Yacht Race",
+      "titleZh": "2016劳力士悉尼至霍巴特帆船赛",
+      "sourceSummary": "An iconic 628-nautical-mile offshore yacht race from Sydney to Hobart, testing skill and endurance.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T15:29:18.403169Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
