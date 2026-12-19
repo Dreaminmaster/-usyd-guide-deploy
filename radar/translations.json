@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T16:18:07.334519Z",
+  "updatedAt": "2026-12-19T01:22:03.728852Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 17,
+  "count": 27,
   "entries": {
     "city-8271-2026-12-19": {
       "sourceTitle": "Christmas Festival",
@@ -139,6 +139,86 @@
       "sourceSummary": "A relaxed evening ride through Sydney’s festive lights with carols and a cathedral light show.",
       "summaryZh": "",
       "translatedAt": "2026-12-18T16:18:07.334519Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-4128-2026-12-19": {
+      "sourceTitle": "Curtains Jazz Festival",
+      "titleZh": "库尔蒂内斯爵士音乐节",
+      "sourceSummary": "Live Jazz at Curtains Jazz Club",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10750-2026-12-19": {
+      "sourceTitle": "Jolly: Sydney's Christmas Night Market",
+      "titleZh": "欢乐时光：悉尼圣诞夜市",
+      "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6997-2026-12-21": {
+      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
+      "titleZh": "面向5–12岁儿童的科技与创意假日营",
+      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14010-2026-12-19": {
+      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
+      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
+      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6384-2026-12-19": {
+      "sourceTitle": "Dream Horse",
+      "titleZh": "梦中骏马",
+      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5193-2026-12-21": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“人生剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11824-2026-12-19": {
+      "sourceTitle": "Christmas under the lucky stars at Market City",
+      "titleZh": "在Market City的幸运星下欢度圣诞节",
+      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11857-2026-12-19": {
+      "sourceTitle": "The Rocks Markets: Christmas Edition",
+      "titleZh": "岩石区集市：圣诞版",
+      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12883-2026-12-19": {
+      "sourceTitle": "Season of wonder: Christmas at Mary Mackillop Place",
+      "titleZh": "奇迹的季节：玛丽·麦基洛普故居的圣诞节",
+      "sourceSummary": "Explore festive lights, live performances, treats and magical activations throughout this family-friendly event!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12921-2026-12-19": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-19T01:22:03.728852Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
