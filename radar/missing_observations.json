@@ -1,1 +1,79 @@
-{}
+{
+  "city-15244-2026-12-21": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "Monday Night Speed Dating 2.0 in Surry Hills | Ages 30-45",
+    "date": "2026-12-21",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/monday-night-speed-dating-20-in-surry-hills-ages-30-45"
+  },
+  "city-7869-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "Fitness class for older adults",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/fitness-class-for-older-adults"
+  },
+  "city-15245-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "Pre-Christmas 50+ Date Night in Chatswood | Ages 50-65",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-christmas-50-date-night-in-chatswood-ages-50-65"
+  },
+  "city-12872-2026-12-23": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "Jazz Upstairs featuring Gary Daley & Paul Cutlan",
+    "date": "2026-12-23",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/jazz-upstairs-featuring-gary-daley-paul-cutlan"
+  },
+  "city-5893-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "BonkerZ Comedy Clubs Weekly \"Catch A Rising Comic\" Show",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/valentine-2-for-1-show"
+  },
+  "city-10718-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "Christmas Eve at Fitzroy Dining Room",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-eve-at-fitzroy-dining-room"
+  },
+  "city-6934-2026-12-25": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "Clearview Glass Boat Christmas Day Cruise In Sydney",
+    "date": "2026-12-25",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/clearview-glass-boat-xmas-day-lunch-cruise-on-sydney-harbour"
+  },
+  "city-15081-2026-12-26": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "NAZAKAT Bollywood Party",
+    "date": "2026-12-26",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/befikre-copy"
+  },
+  "city-6116-2026-12-28": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "Rooftop Comedy - Glebe",
+    "date": "2026-12-28",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle"
+  },
+  "city-15246-2026-12-29": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "Pre-NYE Date Night in Crows Nest | Ages 43-55",
+    "date": "2026-12-29",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-nye-date-night-in-crows-nest-ages-43-55"
+  },
+  "city-15247-2027-01-02": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-20T01:02:54.228046Z",
+    "title": "New Year Saturday Night Speed Dating Party | Ages 29-49",
+    "date": "2027-01-02",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-saturday-night-speed-dating-party-ages-29-49"
+  }
+}
