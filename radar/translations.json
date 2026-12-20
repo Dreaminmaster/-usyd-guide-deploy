@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T01:03:05.363653Z",
+  "updatedAt": "2026-12-20T15:42:29.988604Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 33,
+  "count": 31,
   "entries": {
     "supra-267482-2026-12-29": {
       "sourceTitle": "End-of-year Social",
@@ -11,22 +11,6 @@
       "sourceSummary": "Tuesday 29 December 2026 5–8pm The Royal Darlington (upstairs) Staying in Sydney over the summer break? Join fellow University of Sydney postgraduate students for a relaxed evening of food, conversation and new connections at The Royal Darlington! Food will be",
       "summaryZh": "",
       "translatedAt": "2026-12-09T06:48:00.489827Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10755-2026-12-20": {
-      "sourceTitle": "A family night of wonder: Christmas at Mary Mackillop Place",
-      "titleZh": "奇妙的家庭之夜：玛丽·麦基洛普故居的圣诞节",
-      "sourceSummary": "Free festive fun with Santa, face painting, live music and illuminated Christmas displays for families to enjoy.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-18T16:18:07.334519Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6364-2026-12-20": {
-      "sourceTitle": "Culture Fest: Stories, Flavours, and Friendship",
-      "titleZh": "文化节：故事、美食和友谊",
-      "sourceSummary": "Join us for a free day of stories, flavours, friendship, and celebrate the vibrant cultures in your community.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-18T16:18:07.334519Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-11858-2026-12-21": {
@@ -189,84 +173,84 @@
       "translatedAt": "2026-12-19T15:29:18.403169Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-20": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
+    "city-15167-2026-12-21": {
+      "sourceTitle": "The Iconic David Jones Christmas Choir",
+      "titleZh": "标志性的David Jones圣诞合唱团",
+      "sourceSummary": "Joyful live Christmas carols at David Jones Elizabeth Street during December mornings.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-10750-2026-12-20": {
-      "sourceTitle": "Jolly: Sydney's Christmas Night Market",
-      "titleZh": "欢乐时光：悉尼圣诞夜市",
-      "sourceSummary": "Enjoy free Christmas shows, festive markets, drinks, and snow moments by Sydney Harbour.",
+    "city-15284-2026-12-26": {
+      "sourceTitle": "Bondi Boxing Day Party",
+      "titleZh": "邦迪节礼日派对",
+      "sourceSummary": "DJ spins summery house tunes at Beach Road Hotel.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14010-2026-12-20": {
-      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
-      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
-      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
+    "city-16315-2026-12-26": {
+      "sourceTitle": "Paddington's Boxing Day Market",
+      "titleZh": "帕丁顿的节礼日市集",
+      "sourceSummary": "Discover unique gifts from Sydney designers and enjoy festive treats.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6384-2026-12-20": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦幻骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+    "city-16353-2026-12-26": {
+      "sourceTitle": "Boxing Day Rodeo Night",
+      "titleZh": "节礼日牛仔竞技之夜",
+      "sourceSummary": "Mechanical bull rides, cowboy hats, and country bangers keep the dancefloor alive until 4am.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-20": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞节",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+    "city-6270-2026-12-26": {
+      "sourceTitle": "Latin Nights - Block Party at Hay St",
+      "titleZh": "拉丁之夜 - 海伊街街区派对",
+      "sourceSummary": "Salsa, bachata, live music and DJs take over two dance floors every Saturday night at Hay St Market.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11857-2026-12-20": {
-      "sourceTitle": "The Rocks Markets: Christmas Edition",
-      "titleZh": "岩石区集市：圣诞版",
-      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
+    "city-11790-2026-12-31": {
+      "sourceTitle": "Le CTRL Freak: New Year's Eve",
+      "titleZh": "Le CTRL Freak：除夕夜",
+      "sourceSummary": "Dance to Balearic beats, disco and house at Razz Room with UNDR CTRL's New Year's Eve party.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12883-2026-12-20": {
-      "sourceTitle": "Season of wonder: Christmas at Mary Mackillop Place",
-      "titleZh": "奇迹的季节：玛丽·麦基洛普故居的圣诞节",
-      "sourceSummary": "Explore festive lights, live performances, treats and magical activations throughout this family-friendly event!",
+    "city-8274-2026-12-31": {
+      "sourceTitle": "New Year's Eve at Darling Harbour",
+      "titleZh": "达令港跨年夜",
+      "sourceSummary": "Darling Harbour is your ultimate destination to ring in 2026!",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12921-2026-12-20": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+    "city-15244-2026-12-21": {
+      "sourceTitle": "Monday Night Speed Dating 2.0 in Surry Hills | Ages 30-45",
+      "titleZh": "周一晚间速配2.0，苏里山 | 30-45岁",
+      "sourceSummary": "Speed Dating returns to Keg & Brew in Surry Hills.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14018-2026-12-20": {
-      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
-      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
-      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+    "city-15245-2026-12-22": {
+      "sourceTitle": "Pre-Christmas 50+ Date Night in Chatswood | Ages 50-65",
+      "titleZh": "查茨伍德圣诞节前50+约会之夜 | 50-65岁",
+      "sourceSummary": "Speed Dating 2.0 returns to The Orchard Hotel.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-16300-2026-12-20": {
-      "sourceTitle": "Xmas Rave",
-      "titleZh": "圣诞狂欢派对",
-      "sourceSummary": "Seven nights of festive chaos with DJs, immersive installations and tequila specials.",
+    "city-7869-2026-12-22": {
+      "sourceTitle": "Fitness class for older adults",
+      "titleZh": "老年人健身课",
+      "sourceSummary": "Strength training and aerobic exercise to improve balance and flexibility.",
       "summaryZh": "",
-      "translatedAt": "2026-12-20T01:03:05.363653Z",
+      "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
