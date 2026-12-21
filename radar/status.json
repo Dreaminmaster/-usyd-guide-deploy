@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-21T01:17:52.987941Z",
-  "feedCheckedAt": "2026-12-21T01:18:04.208Z",
+  "checkedAt": "2026-12-21T19:50:10.222679Z",
+  "feedCheckedAt": "2026-12-21T19:50:25.167Z",
   "feedStatus": "ok",
-  "events": 56,
+  "events": 66,
   "news": 13,
   "sourceCount": 25,
   "archiveMethod": "GitHub Actions",
   "runEvent": "schedule",
-  "lastScheduledRunAt": "2026-12-21T01:17:52.987941Z",
+  "lastScheduledRunAt": "2026-12-21T19:50:10.222679Z",
   "changes": {
-    "new": 9,
+    "new": 18,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 0,
+    "possibleReschedule": 12,
     "notObserved": 0
   },
   "coverage": {
@@ -118,7 +118,7 @@
           "City of Sydney · Seminars",
           "City of Sydney · Festivals"
         ],
-        "maxChannelRecordCount": 15,
+        "maxChannelRecordCount": 33,
         "zeroChannels": [],
         "partialChannels": [],
         "hasExtractedRecords": true
