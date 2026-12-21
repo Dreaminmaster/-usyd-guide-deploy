@@ -1,1 +1,58 @@
-{}
+{
+  "city-15167-2026-12-21": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-21T01:17:52.987941Z",
+    "title": "The Iconic David Jones Christmas Choir",
+    "date": "2026-12-21",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/david-jones-christmas-choir"
+  },
+  "city-11858-2026-12-21": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-21T01:17:52.987941Z",
+    "title": "The Rocks Markets: One Last Shop this Christmas",
+    "date": "2026-12-21",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-rocks-markets-one-last-shop-this-christmas"
+  },
+  "city-12891-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-21T01:17:52.987941Z",
+    "title": "Carriageworks Twilight Christmas Market",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/carriageworks-twilight-christmas-market"
+  },
+  "city-6443-2026-12-23": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-21T01:17:52.987941Z",
+    "title": "Sydney Sings Christmas",
+    "date": "2026-12-23",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-sings-christmas"
+  },
+  "city-15062-2026-12-23": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-21T01:17:52.987941Z",
+    "title": "Guided Ride - Christmas twilight and carols",
+    "date": "2026-12-23",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/guided-ride-christmas-twilight-and-carols"
+  },
+  "city-6517-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-21T01:17:52.987941Z",
+    "title": "Celebrate Christmas in Surry Hills",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/celebrate-christmas-in-surry-hills"
+  },
+  "city-15252-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-21T01:17:52.987941Z",
+    "title": "[Test]Tree Lighting Ceremony / Official Launch Event",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/tree-lighting-ceremony-official-launch-event"
+  },
+  "city-16315-2026-12-26": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-21T01:17:52.987941Z",
+    "title": "Paddington's Boxing Day Market",
+    "date": "2026-12-26",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/paddingtons-boxing-day-market"
+  }
+}
