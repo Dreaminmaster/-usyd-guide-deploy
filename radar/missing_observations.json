@@ -1,37 +1,121 @@
 {
-  "city-15081-2026-12-26": {
+  "city-14010-2026-12-22": {
     "observations": 1,
-    "firstMissingAt": "2026-12-21T19:50:10.222679Z",
-    "title": "NAZAKAT Bollywood Party",
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/elf-on-the-shelf-pop-up-shop-at-museum-of-illusions-sydney"
+  },
+  "city-6384-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Dream Horse",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/dream-horse"
+  },
+  "city-12921-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Sydney Town Hall Christmas lights show",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show"
+  },
+  "city-9383-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Homegrown Christmas at The Rocks",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/homegrown-christmas-at-the-rocks"
+  },
+  "city-12891-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Carriageworks Twilight Christmas Market",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/carriageworks-twilight-christmas-market"
+  },
+  "city-15167-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "The Iconic David Jones Christmas Choir",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/david-jones-christmas-choir"
+  },
+  "city-11858-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "The Rocks Markets: One Last Shop this Christmas",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-rocks-markets-one-last-shop-this-christmas"
+  },
+  "city-16364-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/teddy-bear-christmas-tree-at-the-fullerton-hotel-sydney"
+  },
+  "city-8494-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Canopy of Light",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pitt-st-mall-canopy-of-light"
+  },
+  "city-7399-2026-12-22": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Martin Place Christmas tree",
+    "date": "2026-12-22",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree"
+  },
+  "city-14018-2026-12-23": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Christmas, once upon a time at Vaucluse House",
+    "date": "2026-12-23",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house"
+  },
+  "city-6443-2026-12-23": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Sydney Sings Christmas",
+    "date": "2026-12-23",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-sings-christmas"
+  },
+  "city-15062-2026-12-23": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Guided Ride - Christmas twilight and carols",
+    "date": "2026-12-23",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/guided-ride-christmas-twilight-and-carols"
+  },
+  "city-6517-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Celebrate Christmas in Surry Hills",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/celebrate-christmas-in-surry-hills"
+  },
+  "city-15252-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "[Test]Tree Lighting Ceremony / Official Launch Event",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/tree-lighting-ceremony-official-launch-event"
+  },
+  "city-11857-2026-12-25": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "The Rocks Markets: Christmas Edition",
+    "date": "2026-12-25",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-rocks-markets-christmas-edition"
+  },
+  "city-16315-2026-12-26": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-22T03:21:24.596123Z",
+    "title": "Paddington's Boxing Day Market",
     "date": "2026-12-26",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/befikre-copy"
-  },
-  "city-6116-2026-12-28": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-21T19:50:10.222679Z",
-    "title": "Rooftop Comedy - Glebe",
-    "date": "2026-12-28",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle"
-  },
-  "city-15246-2026-12-29": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-21T19:50:10.222679Z",
-    "title": "Pre-NYE Date Night in Crows Nest | Ages 43-55",
-    "date": "2026-12-29",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-nye-date-night-in-crows-nest-ages-43-55"
-  },
-  "city-6098-2027-01-02": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-21T19:50:10.222679Z",
-    "title": "Kookies comedy show at the Royal Hotel Darlington",
-    "date": "2027-01-02",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/kookies-comedy"
-  },
-  "city-15247-2027-01-02": {
-    "observations": 1,
-    "firstMissingAt": "2026-12-21T19:50:10.222679Z",
-    "title": "New Year Saturday Night Speed Dating Party | Ages 29-49",
-    "date": "2027-01-02",
-    "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-saturday-night-speed-dating-party-ages-29-49"
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/paddingtons-boxing-day-market"
   }
 }

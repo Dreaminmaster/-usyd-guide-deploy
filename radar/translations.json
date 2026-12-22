@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T19:50:25.257024Z",
+  "updatedAt": "2026-12-22T03:21:34.434666Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 28,
+  "count": 34,
   "entries": {
     "supra-267482-2026-12-29": {
       "sourceTitle": "End-of-year Social",
@@ -173,26 +173,10 @@
       "translatedAt": "2026-12-21T19:50:25.257024Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14010-2026-12-22": {
-      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
-      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
-      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-5193-2026-12-22": {
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6384-2026-12-22": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦幻骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
       "summaryZh": "",
       "translatedAt": "2026-12-21T19:50:25.257024Z",
       "provider": "MyMemory (free, best effort)"
@@ -205,14 +189,6 @@
       "translatedAt": "2026-12-21T19:50:25.257024Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11858-2026-12-22": {
-      "sourceTitle": "The Rocks Markets: One Last Shop this Christmas",
-      "titleZh": "岩石区市场：今年圣诞节的最后一站购物",
-      "sourceSummary": "Explore local makers' handcrafted gifts and unique finds at The Rocks Markets' extended Christmas trading.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-12883-2026-12-22": {
       "sourceTitle": "Season of wonder: Christmas at Mary Mackillop Place",
       "titleZh": "奇迹的季节：玛丽·麦基洛普故居的圣诞节",
@@ -221,12 +197,84 @@
       "translatedAt": "2026-12-21T19:50:25.257024Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12891-2026-12-22": {
-      "sourceTitle": "Carriageworks Twilight Christmas Market",
-      "titleZh": "Carriageworks 暮光圣诞市集",
-      "sourceSummary": "Buy fresh seasonal produce and last-minute gifts at Carriageworks' festive twilight market.",
+    "city-16300-2026-12-22": {
+      "sourceTitle": "Xmas Rave",
+      "titleZh": "圣诞狂欢派对",
+      "sourceSummary": "Seven nights of festive chaos with DJs, immersive installations and tequila specials.",
       "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5583-2026-12-22": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6393-2026-12-22": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6425-2026-12-22": {
+      "sourceTitle": "Martin Place Christmas Markets",
+      "titleZh": "马丁广场圣诞集市",
+      "sourceSummary": "Sydney's most enchanting Christmas market experience, in the heart of the city and open late until Christmas Eve.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8272-2026-12-22": {
+      "sourceTitle": "Floating Christmas Tree",
+      "titleZh": "漂浮圣诞树",
+      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-17460-2026-12-23": {
+      "sourceTitle": "A Very Weird Xmas Market",
+      "titleZh": "一个非常奇特的圣诞集市",
+      "sourceSummary": "Explore unusual locally made gifts and hands-on workshops at The Nest Creative Space in Alexandria.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7438-2026-12-24": {
+      "sourceTitle": "Free Salsa Classes in Surry Hills",
+      "titleZh": "萨里山的免费萨尔萨舞课程",
+      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-17435-2026-12-22": {
+      "sourceTitle": "Make Merry, Make Stuff: Design & Make Workshops",
+      "titleZh": "欢度佳节，动手制作：设计与制作工坊",
+      "sourceSummary": "Hands-on creative workshops exploring 3D printing, puzzles, percussion, lamps, fidgets and upcycling.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-2015-2026-12-22": {
+      "sourceTitle": "Cirque du Soleil – Kooza",
+      "titleZh": "太阳马戏团 – Kooza",
+      "sourceSummary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10718-2026-12-24": {
+      "sourceTitle": "Christmas Eve at Fitzroy Dining Room",
+      "titleZh": "Fitzroy Dining Room 的平安夜",
+      "sourceSummary": "Set menu Christmas favourites including glazed ham, gratin, and pudding at Fitzroy Dining Room.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T03:21:34.434666Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
