@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T03:21:34.434666Z",
+  "updatedAt": "2026-12-22T17:35:01.849002Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 34,
+  "count": 28,
   "entries": {
     "supra-267482-2026-12-29": {
       "sourceTitle": "End-of-year Social",
@@ -11,22 +11,6 @@
       "sourceSummary": "Tuesday 29 December 2026 5–8pm The Royal Darlington (upstairs) Staying in Sydney over the summer break? Join fellow University of Sydney postgraduate students for a relaxed evening of food, conversation and new connections at The Royal Darlington! Food will be",
       "summaryZh": "2026年12月29日（星期二）下午5点至8点The Royal Darlington（楼上）暑假期间留在悉尼吗？与悉尼大学的研究生同学们一起，在The Royal Darlington度过一个轻松愉快的夜晚，享受美食、畅谈交流并结识新朋友！美食将由",
       "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5088-2026-12-22": {
-      "sourceTitle": "Musical bingo and $1 dogs",
-      "titleZh": "音乐宾果游戏和 1 美元热狗",
-      "sourceSummary": "Your ultimate Tuesday night out",
-      "summaryZh": "",
-      "translatedAt": "2026-12-18T16:18:07.334519Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-8017-2026-12-22": {
-      "sourceTitle": "Social sewing sessions",
-      "titleZh": "社交缝纫课程",
-      "sourceSummary": "Come along to sew and chat with friends.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-18T16:18:07.334519Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-6261-2026-12-23": {
@@ -117,22 +101,6 @@
       "translatedAt": "2026-12-20T15:42:29.988604Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-15245-2026-12-22": {
-      "sourceTitle": "Pre-Christmas 50+ Date Night in Chatswood | Ages 50-65",
-      "titleZh": "查茨伍德圣诞节前50+约会之夜 | 50-65岁",
-      "sourceSummary": "Speed Dating 2.0 returns to The Orchard Hotel.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-20T15:42:29.988604Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7869-2026-12-22": {
-      "sourceTitle": "Fitness class for older adults",
-      "titleZh": "老年人健身课",
-      "sourceSummary": "Strength training and aerobic exercise to improve balance and flexibility.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-20T15:42:29.988604Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-8434-2026-12-23": {
       "sourceTitle": "Gen Xi",
       "titleZh": "玄溪",
@@ -149,92 +117,12 @@
       "translatedAt": "2026-12-21T01:18:04.303674Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-22": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6997-2026-12-22": {
-      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
-      "titleZh": "面向5–12岁儿童的科技与创意假日营",
-      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-baf24de8-5514-4350-be80-52dafc9e5489-2027-01-12": {
       "sourceTitle": "Escape from Pompeii!",
       "titleZh": "逃离庞贝！",
       "sourceSummary": "Join our archaeologists and ancient historians for an interactive family workshop exploring life in ancient Pompeii, with real artefacts and activities for children aged 5–8 and their families. 费用说明：paid",
       "summaryZh": "",
       "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5193-2026-12-22": {
-      "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
-      "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-12-22": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-12883-2026-12-22": {
-      "sourceTitle": "Season of wonder: Christmas at Mary Mackillop Place",
-      "titleZh": "奇迹的季节：玛丽·麦基洛普故居的圣诞节",
-      "sourceSummary": "Explore festive lights, live performances, treats and magical activations throughout this family-friendly event!",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-16300-2026-12-22": {
-      "sourceTitle": "Xmas Rave",
-      "titleZh": "圣诞狂欢派对",
-      "sourceSummary": "Seven nights of festive chaos with DJs, immersive installations and tequila specials.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-12-22": {
-      "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
-      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6393-2026-12-22": {
-      "sourceTitle": "OK? Ok, ok…",
-      "titleZh": "行行行",
-      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6425-2026-12-22": {
-      "sourceTitle": "Martin Place Christmas Markets",
-      "titleZh": "马丁广场圣诞集市",
-      "sourceSummary": "Sydney's most enchanting Christmas market experience, in the heart of the city and open late until Christmas Eve.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-8272-2026-12-22": {
-      "sourceTitle": "Floating Christmas Tree",
-      "titleZh": "漂浮圣诞树",
-      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
       "provider": "MyMemory (free, best effort)"
     },
     "city-17460-2026-12-23": {
@@ -253,28 +141,92 @@
       "translatedAt": "2026-12-22T03:21:34.434666Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-17435-2026-12-22": {
-      "sourceTitle": "Make Merry, Make Stuff: Design & Make Workshops",
-      "titleZh": "欢度佳节，动手制作：设计与制作工坊",
-      "sourceSummary": "Hands-on creative workshops exploring 3D printing, puzzles, percussion, lamps, fidgets and upcycling.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-2015-2026-12-22": {
-      "sourceTitle": "Cirque du Soleil – Kooza",
-      "titleZh": "太阳马戏团 – Kooza",
-      "sourceSummary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-10718-2026-12-24": {
       "sourceTitle": "Christmas Eve at Fitzroy Dining Room",
       "titleZh": "Fitzroy Dining Room 的平安夜",
       "sourceSummary": "Set menu Christmas favourites including glazed ham, gratin, and pudding at Fitzroy Dining Room.",
       "summaryZh": "",
       "translatedAt": "2026-12-22T03:21:34.434666Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-4128-2026-12-23": {
+      "sourceTitle": "Curtains Jazz Festival",
+      "titleZh": "库尔蒂内斯爵士音乐节",
+      "sourceSummary": "Live Jazz at Curtains Jazz Club",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6997-2026-12-23": {
+      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
+      "titleZh": "面向5–12岁儿童的科技与创意假日营",
+      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "usyd-09b325d5-7696-4d63-9996-c504482ff0af-2027-01-13": {
+      "sourceTitle": "Escape from Pompeii!",
+      "titleZh": "逃离庞贝！",
+      "sourceSummary": "Join our archaeologists and ancient historians for an interactive family workshop exploring life in ancient Pompeii, with real artefacts and activities for children aged 5–8 and their families. 费用说明：paid",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5193-2026-12-23": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“人生剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11824-2026-12-23": {
+      "sourceTitle": "Christmas under the lucky stars at Market City",
+      "titleZh": "在Market City的幸运星下欢度圣诞节",
+      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12883-2026-12-23": {
+      "sourceTitle": "Season of wonder: Christmas at Mary Mackillop Place",
+      "titleZh": "奇迹的季节：玛丽·麦基洛普故居的圣诞节",
+      "sourceSummary": "Explore festive lights, live performances, treats and magical activations throughout this family-friendly event!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-16300-2026-12-23": {
+      "sourceTitle": "Xmas Rave",
+      "titleZh": "圣诞狂欢派对",
+      "sourceSummary": "Seven nights of festive chaos with DJs, immersive installations and tequila specials.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5583-2026-12-23": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6393-2026-12-23": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6425-2026-12-23": {
+      "sourceTitle": "Martin Place Christmas Markets",
+      "titleZh": "马丁广场圣诞集市",
+      "sourceSummary": "Sydney's most enchanting Christmas market experience, in the heart of the city and open late until Christmas Eve.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-22T17:35:01.849002Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
