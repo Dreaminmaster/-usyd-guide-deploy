@@ -1,185 +1,31 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-22T17:34:43.160765Z",
-  "sourceCheckedAt": "2026-12-22T17:35:01.658Z",
+  "checkedAt": "2026-12-23T02:28:03.244342Z",
+  "sourceCheckedAt": "2026-12-23T02:28:16.663Z",
   "hasBaseline": true,
   "latest": [
     {
-      "kind": "possible_reschedule",
-      "id": "city-4128-2026-12-23",
-      "title": "Curtains Jazz Festival",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/curtains-jazz-festival",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6997-2026-12-23",
-      "title": "Tech & Creative Holiday Camps for ages 5–12",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tech-and-creative-holiday-camps-for-ages-5-12",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5193-2026-12-23",
-      "title": "Theatre of Life Exhibition",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/theatre-of-life-exhibition",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5583-2026-12-23",
-      "title": "Frontline yoga at the Anzac Memorial",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6425-2026-12-23",
-      "title": "Martin Place Christmas Markets",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6393-2026-12-23",
-      "title": "OK? Ok, ok…",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/ok-ok-ok",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8272-2026-12-23",
-      "title": "Floating Christmas Tree",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/floating-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-11824-2026-12-23",
-      "title": "Christmas under the lucky stars at Market City",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-12883-2026-12-23",
-      "title": "Season of wonder: Christmas at Mary Mackillop Place",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/season-of-wonder-christmas-at-mary-mackillop-place",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-16300-2026-12-23",
-      "title": "Xmas Rave",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/xmas-rave",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-17435-2026-12-23",
-      "title": "Make Merry, Make Stuff: Design & Make Workshops",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/scrap-happens-creative-plastic-waste-upcycling",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-2015-2026-12-23",
-      "title": "Cirque du Soleil – Kooza",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-23",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-7869-2026-12-24",
-      "title": "Fitness class for older adults",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-24",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/fitness-class-for-older-adults",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5088-2026-12-29",
-      "title": "Musical bingo and $1 dogs",
-      "oldDate": "2026-12-22",
-      "date": "2026-12-29",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/musical-bingo-and-usd1-dogs",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
       "kind": "new",
-      "id": "city-7516-2027-01-05",
-      "title": "Free Bachata Classes in Kings Cross",
-      "date": "2027-01-05",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-bachata-classes-in-kings-cross",
+      "id": "city-17498-2026-12-25",
+      "title": "Wayside Chapel Christmas Day Street Party",
+      "date": "2026-12-25",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/wayside-chapel-christmas-day-street-party",
       "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-15248-2027-01-05",
-      "title": "New Year Speed Dating in Chatswood | Ages 43-55",
-      "date": "2027-01-05",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-speed-dating-in-chatswood-ages-43-55",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
+      "detectedAt": "2026-12-23T02:28:03.244342Z",
       "notice": "First observed in Radar snapshot"
     }
   ],
   "history": [
+    {
+      "kind": "new",
+      "id": "city-17498-2026-12-25",
+      "title": "Wayside Chapel Christmas Day Street Party",
+      "date": "2026-12-25",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/wayside-chapel-christmas-day-street-party",
+      "priority": "low",
+      "detectedAt": "2026-12-23T02:28:03.244342Z",
+      "notice": "First observed in Radar snapshot"
+    },
     {
       "kind": "possible_reschedule",
       "id": "city-4128-2026-12-23",
@@ -1195,23 +1041,13 @@
       "priority": "low",
       "detectedAt": "2026-12-19T01:21:49.538786Z",
       "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-14010-2026-12-19",
-      "title": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
-      "date": "2026-12-19",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/elf-on-the-shelf-pop-up-shop-at-museum-of-illusions-sydney",
-      "priority": "low",
-      "detectedAt": "2026-12-19T01:21:49.538786Z",
-      "notice": "First observed in Radar snapshot"
     }
   ],
   "counts": {
-    "new": 2,
+    "new": 1,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 14,
+    "possibleReschedule": 0,
     "notObserved": 0
   },
   "warning": "A missing listing is NOT confirmation of cancellation. See original organiser."

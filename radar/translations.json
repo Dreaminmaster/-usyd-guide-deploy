@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T17:35:01.849002Z",
+  "updatedAt": "2026-12-23T02:28:16.784112Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 28,
+  "count": 36,
   "entries": {
     "supra-267482-2026-12-29": {
       "sourceTitle": "End-of-year Social",
@@ -109,14 +109,6 @@
       "translatedAt": "2026-12-21T01:18:04.303674Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12872-2026-12-23": {
-      "sourceTitle": "Jazz Upstairs featuring Gary Daley & Paul Cutlan",
-      "titleZh": "楼上爵士乐，特邀 Gary Daley 和 Paul Cutlan",
-      "sourceSummary": "Experience improvisational jazz with Gary Daley and Paul Cutlan in an intimate church setting.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-21T01:18:04.303674Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-baf24de8-5514-4350-be80-52dafc9e5489-2027-01-12": {
       "sourceTitle": "Escape from Pompeii!",
       "titleZh": "逃离庞贝！",
@@ -137,14 +129,6 @@
       "sourceTitle": "Free Salsa Classes in Surry Hills",
       "titleZh": "萨里山的免费萨尔萨舞课程",
       "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-10718-2026-12-24": {
-      "sourceTitle": "Christmas Eve at Fitzroy Dining Room",
-      "titleZh": "Fitzroy Dining Room 的平安夜",
-      "sourceSummary": "Set menu Christmas favourites including glazed ham, gratin, and pudding at Fitzroy Dining Room.",
       "summaryZh": "",
       "translatedAt": "2026-12-22T03:21:34.434666Z",
       "provider": "MyMemory (free, best effort)"
@@ -227,6 +211,86 @@
       "sourceSummary": "Sydney's most enchanting Christmas market experience, in the heart of the city and open late until Christmas Eve.",
       "summaryZh": "",
       "translatedAt": "2026-12-22T17:35:01.849002Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8272-2026-12-23": {
+      "sourceTitle": "Floating Christmas Tree",
+      "titleZh": "漂浮圣诞树",
+      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-17498-2026-12-25": {
+      "sourceTitle": "Wayside Chapel Christmas Day Street Party",
+      "titleZh": "Wayside Chapel 圣诞节街头派对",
+      "sourceSummary": "Free Christmas lunch with live music, dancing and festive activities at Kings Cross.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5088-2026-12-29": {
+      "sourceTitle": "Musical bingo and $1 dogs",
+      "titleZh": "音乐宾果游戏和 1 美元热狗",
+      "sourceSummary": "Your ultimate Tuesday night out",
+      "summaryZh": "",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7516-2027-01-05": {
+      "sourceTitle": "Free Bachata Classes in Kings Cross",
+      "titleZh": "国王十字区的免费巴恰塔舞课程",
+      "sourceSummary": "Discover Bachata with free trial classes in Kings Cross! No experience or partner needed",
+      "summaryZh": "",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-17435-2026-12-23": {
+      "sourceTitle": "Make Merry, Make Stuff: Design & Make Workshops",
+      "titleZh": "欢度佳节，动手制作：设计与制作工坊",
+      "sourceSummary": "Hands-on creative workshops exploring 3D printing, puzzles, percussion, lamps, fidgets and upcycling.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15081-2026-12-26": {
+      "sourceTitle": "NAZAKAT Bollywood Party",
+      "titleZh": "NAZAKAT 宝莱坞派对",
+      "sourceSummary": "Bollywood NAZAKAT Party for young and reckless at IndianClubx",
+      "summaryZh": "",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "usyd-d3f40007-b635-4310-a96f-09a8b947d353-2027-02-05": {
+      "sourceTitle": "Workshop: Humanising the University",
+      "titleZh": "研讨会：让大学更具人性化",
+      "sourceSummary": "In-person workshop. We envisage this collective conversation as an exercise in the practice of hope; one geared towards changing the university and world beyond its gates. 费用说明：free",
+      "summaryZh": "线下研讨会。我们设想将这次集体对话作为一次希望实践的练习；一次旨在改变大学及其校门之外的世界的练习。",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267569-2027-01-14": {
+      "sourceTitle": "Migration webinar for 485 visa applicants",
+      "titleZh": "针对485签证申请人的移民网络研讨会",
+      "sourceSummary": "Need help preparing your 485 visa application? Join SUPRA Legal Service for a practical session covering what you need, how to prepare, and answers to common 485 questions. Each section includes a short Q&A, and you’re welcome to submit questions anonymously a",
+      "summaryZh": "需要帮助准备485签证申请吗？参加SUPRA法律服务处的实用讲座，了解您需要什么、如何准备，以及485签证常见问题的解答。每个部分都包含简短的问答环节，欢迎您匿名提交问题。",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267572-2027-02-10": {
+      "sourceTitle": "Migration webinar for 485 visa applicants",
+      "titleZh": "针对485签证申请人的移民网络研讨会",
+      "sourceSummary": "Need help preparing your 485 visa application? Join SUPRA Legal Service for a practical session covering what you need, how to prepare, and answers to common 485 questions. Each section includes a short Q&A, and you’re welcome to submit questions anonymously a",
+      "summaryZh": "需要帮助准备485签证申请吗？欢迎参加SUPRA法律服务处的实用讲座，了解你需要什么、如何准备，以及485签证常见问题的解答。每个部分都包含简短的问答环节，欢迎您匿名提交问题。",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267597-2027-02-16": {
+      "sourceTitle": "Migration webinar for HDR & coursework students",
+      "titleZh": "面向HDR和授课型学生的迁移网络研讨会",
+      "sourceSummary": "Want clarity on your student visa or options after you finish your degree? Join SUPRA Legal Service for a guided overview of student visas and post‑study pathways. Each section includes a short Q&A, and you’re welcome to submit questions anonymously at any tim",
+      "summaryZh": "想清楚了解你的学生签证或毕业后的选择吗？加入SUPRA法律服务，获取有关学生签证和学业后的发展途径的指导性概述。每个部分都包含简短的问答环节，欢迎您随时匿名提问。",
+      "translatedAt": "2026-12-23T02:28:16.784112Z",
       "provider": "MyMemory (free, best effort)"
     }
   }

@@ -1,1 +1,86 @@
-{}
+{
+  "city-2015-2026-12-23": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Cirque du Soleil – Kooza",
+    "date": "2026-12-23",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza"
+  },
+  "city-12872-2026-12-23": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Jazz Upstairs featuring Gary Daley & Paul Cutlan",
+    "date": "2026-12-23",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/jazz-upstairs-featuring-gary-daley-paul-cutlan"
+  },
+  "city-5893-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "BonkerZ Comedy Clubs Weekly \"Catch A Rising Comic\" Show",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/valentine-2-for-1-show"
+  },
+  "city-10718-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Christmas Eve at Fitzroy Dining Room",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-eve-at-fitzroy-dining-room"
+  },
+  "city-7869-2026-12-24": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Fitness class for older adults",
+    "date": "2026-12-24",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/fitness-class-for-older-adults"
+  },
+  "city-6934-2026-12-25": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Clearview Glass Boat Christmas Day Cruise In Sydney",
+    "date": "2026-12-25",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/clearview-glass-boat-xmas-day-lunch-cruise-on-sydney-harbour"
+  },
+  "city-6116-2026-12-28": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Rooftop Comedy - Glebe",
+    "date": "2026-12-28",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle"
+  },
+  "city-15246-2026-12-29": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Pre-NYE Date Night in Crows Nest | Ages 43-55",
+    "date": "2026-12-29",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-nye-date-night-in-crows-nest-ages-43-55"
+  },
+  "city-6098-2027-01-02": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Kookies comedy show at the Royal Hotel Darlington",
+    "date": "2027-01-02",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/kookies-comedy"
+  },
+  "city-15247-2027-01-02": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "New Year Saturday Night Speed Dating Party | Ages 29-49",
+    "date": "2027-01-02",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-saturday-night-speed-dating-party-ages-29-49"
+  },
+  "city-8469-2027-01-04": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "Sydney night photography walks (phones and cameras)",
+    "date": "2027-01-04",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-night-walks-phone-photography"
+  },
+  "city-15248-2027-01-05": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-23T02:28:03.244342Z",
+    "title": "New Year Speed Dating in Chatswood | Ages 43-55",
+    "date": "2027-01-05",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-speed-dating-in-chatswood-ages-43-55"
+  }
+}

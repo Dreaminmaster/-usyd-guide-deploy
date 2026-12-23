@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-22T17:35:01.658Z",
-  "archivedAt": "2026-12-22T17:34:43.160765Z",
+  "checkedAt": "2026-12-23T02:28:16.663Z",
+  "archivedAt": "2026-12-23T02:28:03.244342Z",
   "timezone": "Australia/Sydney",
   "today": "2026-12-23",
   "status": "ok",
   "summary": {
-    "events": 56,
+    "events": 45,
     "news": 12,
     "high": 0,
     "recommended": 1,
     "fromWebsite": 14,
-    "fromCityDiscovery": 42,
+    "fromCityDiscovery": 31,
     "fromGPT": 0,
     "gptEnriched": 0,
     "successfulSources": 3,
     "failedSources": 0,
-    "fetchMs": 17742
+    "fetchMs": 12590
   },
   "coverage": {
     "sourceCount": 25,
@@ -120,7 +120,7 @@
           "City of Sydney · Seminars",
           "City of Sydney · Festivals"
         ],
-        "maxChannelRecordCount": 15,
+        "maxChannelRecordCount": 16,
         "zeroChannels": [],
         "partialChannels": [],
         "hasExtractedRecords": true
@@ -139,7 +139,7 @@
       "url": "https://whatson.sydney.edu.au/events",
       "status": "partial",
       "message": "已通过官方公开活动查询接口读取 9 条未来活动（10 页）；结果较多，已达到安全分页上限",
-      "checkedAt": "2026-12-22T17:35:01.620Z",
+      "checkedAt": "2026-12-23T02:28:16.606Z",
       "recordCount": 9
     },
     {
@@ -147,7 +147,7 @@
       "url": "https://usu.edu.au/events/usu-events/",
       "status": "partial",
       "message": "页面可访问，但未能可靠识别新增公开活动",
-      "checkedAt": "2026-12-22T17:34:45.572Z",
+      "checkedAt": "2026-12-23T02:28:05.730Z",
       "recordCount": 0
     },
     {
@@ -155,7 +155,7 @@
       "url": "https://nsw.nteu.au/sydney/news/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-22T17:34:46.254Z",
+      "checkedAt": "2026-12-23T02:28:06.538Z",
       "recordCount": 0
     },
     {
@@ -163,7 +163,7 @@
       "url": "https://nteufightback.org/strike/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-22T17:34:45.330Z",
+      "checkedAt": "2026-12-23T02:28:05.553Z",
       "recordCount": 0
     },
     {
@@ -171,7 +171,7 @@
       "url": "https://supra.net.au/events/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-22T17:34:46.354Z",
+      "checkedAt": "2026-12-23T02:28:06.831Z",
       "recordCount": 0
     },
     {
@@ -180,7 +180,7 @@
       "status": "failed",
       "recordCount": 0,
       "message": "访问或提取失败：HTTP 403",
-      "checkedAt": "2026-12-22T17:34:45.391Z"
+      "checkedAt": "2026-12-23T02:28:05.645Z"
     },
     {
       "name": "Service NSW · 官方资讯",
@@ -188,7 +188,7 @@
       "status": "ok",
       "recordCount": 3,
       "message": "已自动提取 3 则官方资讯（发布日不是活动日期）",
-      "checkedAt": "2026-12-22T17:34:45.430Z"
+      "checkedAt": "2026-12-23T02:28:05.698Z"
     },
     {
       "name": "NSW Government · 节庆活动",
@@ -196,7 +196,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-22T17:34:45.437Z"
+      "checkedAt": "2026-12-23T02:28:05.704Z"
     },
     {
       "name": "Transport for NSW · 出行警报",
@@ -204,7 +204,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-22T17:34:46.938Z"
+      "checkedAt": "2026-12-23T02:28:07.554Z"
     },
     {
       "name": "USYD Students · 学生服务",
@@ -212,7 +212,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-22T17:34:46.313Z"
+      "checkedAt": "2026-12-23T02:28:06.233Z"
     },
     {
       "name": "USYD SRC · 本科生权益",
@@ -220,7 +220,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-22T17:34:46.274Z"
+      "checkedAt": "2026-12-23T02:28:06.573Z"
     },
     {
       "name": "SUPRA · 研究生权益",
@@ -228,7 +228,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-22T17:34:46.541Z"
+      "checkedAt": "2026-12-23T02:28:06.791Z"
     },
     {
       "name": "USU · 全部公开活动",
@@ -236,7 +236,7 @@
       "status": "ok",
       "recordCount": 0,
       "message": "已读取 2 个官方活动页面，解析到 0 条日程",
-      "checkedAt": "2026-12-22T17:34:45.620Z"
+      "checkedAt": "2026-12-23T02:28:05.735Z"
     },
     {
       "name": "Transport for NSW · 官方新闻",
@@ -244,7 +244,7 @@
       "status": "ok",
       "recordCount": 12,
       "message": "解析 12 条交通消息，注意新闻日期不等于出行事故发生日",
-      "checkedAt": "2026-12-22T17:34:48.182Z"
+      "checkedAt": "2026-12-23T02:28:07.914Z"
     },
     {
       "name": "SUPRA · 活动接口",
@@ -252,7 +252,7 @@
       "status": "ok",
       "recordCount": 5,
       "message": "已读取官方活动接口；研究生专属活动不代表 CET 语言班可参加",
-      "checkedAt": "2026-12-22T17:34:46.800Z"
+      "checkedAt": "2026-12-23T02:28:07.004Z"
     },
     {
       "name": "SRC · 本科生代表组织活动",
@@ -260,7 +260,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "网页可访问，但没有识别到未来日期明确的活动",
-      "checkedAt": "2026-12-22T17:34:46.361Z"
+      "checkedAt": "2026-12-23T02:28:06.576Z"
     },
     {
       "name": "City of Sydney · Workshops",
@@ -268,7 +268,7 @@
       "status": "ok",
       "recordCount": 7,
       "message": "Official event-search JSON returned 7 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-22T17:34:44.541Z"
+      "checkedAt": "2026-12-23T02:28:04.731Z"
     },
     {
       "name": "City of Sydney · Technology",
@@ -276,15 +276,15 @@
       "status": "ok",
       "recordCount": 5,
       "message": "Official event-search JSON returned 5 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-22T17:34:44.541Z"
+      "checkedAt": "2026-12-23T02:28:04.731Z"
     },
     {
       "name": "City of Sydney · Coding",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events",
       "status": "ok",
-      "recordCount": 13,
-      "message": "Official event-search JSON returned 13 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-22T17:34:44.541Z"
+      "recordCount": 1,
+      "message": "Official event-search JSON returned 1 matches; only verified upcoming start dates are included; this is not exhaustive",
+      "checkedAt": "2026-12-23T02:28:04.731Z"
     },
     {
       "name": "City of Sydney · Seminars",
@@ -292,15 +292,15 @@
       "status": "ok",
       "recordCount": 1,
       "message": "Official event-search JSON returned 1 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-22T17:34:44.541Z"
+      "checkedAt": "2026-12-23T02:28:04.731Z"
     },
     {
       "name": "City of Sydney · Festivals",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events",
       "status": "ok",
-      "recordCount": 15,
-      "message": "Official event-search JSON returned 15 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-22T17:34:44.541Z"
+      "recordCount": 16,
+      "message": "Official event-search JSON returned 16 matches; only verified upcoming start dates are included; this is not exhaustive",
+      "checkedAt": "2026-12-23T02:28:04.731Z"
     },
     {
       "name": "University of Sydney · Chau Chak Wing Museum",
@@ -308,7 +308,7 @@
       "status": "ok",
       "recordCount": 4,
       "message": "5 structured listings parsed; 4 upcoming verified start dates; multi-day activities are not expanded into unverified sessions",
-      "checkedAt": "2026-12-22T17:34:44.541Z"
+      "checkedAt": "2026-12-23T02:28:04.731Z"
     },
     {
       "name": "University of Sydney · Sydney Ideas",
@@ -316,7 +316,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "45 structured listings parsed; 0 upcoming verified start dates; multi-day activities are not expanded into unverified sessions",
-      "checkedAt": "2026-12-22T17:34:44.541Z"
+      "checkedAt": "2026-12-23T02:28:04.731Z"
     },
     {
       "name": "USU · Official public event calendar",
@@ -324,14 +324,14 @@
       "status": "partial",
       "recordCount": 0,
       "message": "Read 2 event cards. Added only single-date official entries or explicitly confirmed Mon–Thu Exam Ready sessions; other ranges intentionally not expanded.",
-      "checkedAt": "2026-12-22T17:34:44.541Z"
+      "checkedAt": "2026-12-23T02:28:04.731Z"
     },
     {
       "name": "GPT-reviewed public discoveries (GitHub)",
       "url": "https://github.com/Dreaminmaster/-usyd-guide-deploy/blob/main/radar/ai-discoveries.json",
       "status": "ok",
       "recordCount": 0,
-      "checkedAt": "2026-12-22T17:34:44.826Z",
+      "checkedAt": "2026-12-23T02:28:04.928Z",
       "message": "Official or organiser source required. Public events only, no personal data."
     }
   ],
@@ -622,44 +622,6 @@
       "priorityReason": "Classified by source, date and relevance"
     },
     {
-      "id": "city-2015-2026-12-23",
-      "title": "Cirque du Soleil – Kooza",
-      "date": "2026-12-23",
-      "time": "12:00–23:00",
-      "location": "The Entertainment Quarter",
-      "category": "culture",
-      "priority": "low",
-      "score": 6,
-      "summary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
-      "id": "city-12872-2026-12-23",
-      "title": "Jazz Upstairs featuring Gary Daley & Paul Cutlan",
-      "date": "2026-12-23",
-      "time": "18:00–19:00",
-      "location": "St Stephen's Uniting Church",
-      "category": "culture",
-      "priority": "low",
-      "score": 6,
-      "summary": "Experience improvisational jazz with Gary Daley and Paul Cutlan in an intimate church setting.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/jazz-upstairs-featuring-gary-daley-paul-cutlan",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
       "id": "city-7438-2026-12-24",
       "title": "Free Salsa Classes in Surry Hills",
       "date": "2026-12-24",
@@ -736,77 +698,20 @@
       "priorityReason": "Classified by source, date and relevance"
     },
     {
-      "id": "city-5893-2026-12-24",
-      "title": "BonkerZ Comedy Clubs Weekly \"Catch A Rising Comic\" Show",
-      "date": "2026-12-24",
-      "time": "19:30–21:00",
-      "location": "Civic Hotel",
-      "category": "culture",
-      "priority": "low",
-      "score": 6,
-      "summary": "BonkerZ is back with a whole new show. Catch A Rising Comic features some of the cities hottest up and comers & newbies.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/valentine-2-for-1-show",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
-      "id": "city-10718-2026-12-24",
-      "title": "Christmas Eve at Fitzroy Dining Room",
-      "date": "2026-12-24",
-      "time": "17:00–21:00",
-      "location": "The Old Fitzroy Hotel",
-      "category": "culture",
-      "priority": "low",
-      "score": 6,
-      "summary": "Set menu Christmas favourites including glazed ham, gratin, and pudding at Fitzroy Dining Room.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-eve-at-fitzroy-dining-room",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
-      "id": "city-7869-2026-12-24",
-      "title": "Fitness class for older adults",
-      "date": "2026-12-24",
-      "time": "13:15–14:00",
-      "location": "Ultimo Community Centre",
-      "category": "culture",
-      "priority": "low",
-      "score": 6,
-      "summary": "Strength training and aerobic exercise to improve balance and flexibility.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/fitness-class-for-older-adults",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
-      "id": "city-6934-2026-12-25",
-      "title": "Clearview Glass Boat Christmas Day Cruise In Sydney",
+      "id": "city-17498-2026-12-25",
+      "title": "Wayside Chapel Christmas Day Street Party",
       "date": "2026-12-25",
-      "time": "11:45–14:45",
-      "location": "Sydney Harbour",
+      "time": "09:00–14:30",
+      "location": "29 Hughes Street",
       "category": "culture",
       "priority": "low",
-      "score": 6,
-      "summary": "A Christmas banquet with drinks included and 360° harbour views, served onboard on 25 December.",
+      "score": 15,
+      "summary": "Free Christmas lunch with live music, dancing and festive activities at Kings Cross.",
       "eligibility": "Check organiser attendance rules",
       "registration": "Check booking conditions on the original event page",
       "confidence": "confirmed",
       "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/clearview-glass-boat-xmas-day-lunch-cruise-on-sydney-harbour",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/wayside-chapel-christmas-day-street-party",
       "verified": "2026-12-23",
       "feedSource": "city-discovery",
       "priorityReason": "Classified by source, date and relevance"
@@ -907,25 +812,6 @@
       "priorityReason": "Classified by source, date and relevance"
     },
     {
-      "id": "city-6116-2026-12-28",
-      "title": "Rooftop Comedy - Glebe",
-      "date": "2026-12-28",
-      "time": "19:30–21:00",
-      "location": "185 Glebe Point Rd",
-      "category": "culture",
-      "priority": "low",
-      "score": 6,
-      "summary": "The funniest comedians in Sydney are coming to The Drummer every month!",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
       "id": "supra-267482-2026-12-29",
       "title": "End-of-year Social",
       "date": "2026-12-29",
@@ -959,25 +845,6 @@
       "confidence": "confirmed",
       "sourceName": "City of Sydney What's On",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events/musical-bingo-and-usd1-dogs",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
-      "id": "city-15246-2026-12-29",
-      "title": "Pre-NYE Date Night in Crows Nest | Ages 43-55",
-      "date": "2026-12-29",
-      "time": "19:00–21:30",
-      "location": "Crows Nest Hotel",
-      "category": "academic",
-      "priority": "low",
-      "score": 6,
-      "summary": "Meet singles aged 43-55 for mini-dates and drinks in a relaxed, social setting at Crows Nest Hotel.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-nye-date-night-in-crows-nest-ages-43-55",
       "verified": "2026-12-23",
       "feedSource": "city-discovery",
       "priorityReason": "Classified by source, date and relevance"
@@ -1021,63 +888,6 @@
       "priorityReason": "Classified by source, date and relevance"
     },
     {
-      "id": "city-6098-2027-01-02",
-      "title": "Kookies comedy show at the Royal Hotel Darlington",
-      "date": "2027-01-02",
-      "time": "19:30–21:30",
-      "location": "370 Abercrombie St",
-      "category": "culture",
-      "priority": "low",
-      "score": 0,
-      "summary": "A wild night of laughs with the funniest newcomers and pro drop-ins",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/kookies-comedy",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
-      "id": "city-15247-2027-01-02",
-      "title": "New Year Saturday Night Speed Dating Party | Ages 29-49",
-      "date": "2027-01-02",
-      "time": "19:00–21:30",
-      "location": "Hyde Park House",
-      "category": "culture",
-      "priority": "low",
-      "score": 0,
-      "summary": "Speed Dating in Darlinghurst for our first event of 2027.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-saturday-night-speed-dating-party-ages-29-49",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
-      "id": "city-8469-2027-01-04",
-      "title": "Sydney night photography walks (phones and cameras)",
-      "date": "2027-01-04",
-      "time": "18:00–21:00",
-      "location": "Martin Pl",
-      "category": "academic",
-      "priority": "low",
-      "score": 0,
-      "summary": "There's a secret-city feel to Sydney after dark – join us as the CBD shifts from day to night.",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-night-walks-phone-photography",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
       "id": "city-7516-2027-01-05",
       "title": "Free Bachata Classes in Kings Cross",
       "date": "2027-01-05",
@@ -1092,25 +902,6 @@
       "confidence": "confirmed",
       "sourceName": "City of Sydney What's On",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-bachata-classes-in-kings-cross",
-      "verified": "2026-12-23",
-      "feedSource": "city-discovery",
-      "priorityReason": "Classified by source, date and relevance"
-    },
-    {
-      "id": "city-15248-2027-01-05",
-      "title": "New Year Speed Dating in Chatswood | Ages 43-55",
-      "date": "2027-01-05",
-      "time": "19:00–21:30",
-      "location": "The Orchard Hotel",
-      "category": "academic",
-      "priority": "low",
-      "score": 0,
-      "summary": "Matched Speed Dating returns to The Orchard Hotel",
-      "eligibility": "Check organiser attendance rules",
-      "registration": "Check booking conditions on the original event page",
-      "confidence": "confirmed",
-      "sourceName": "City of Sydney What's On",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-speed-dating-in-chatswood-ages-43-55",
       "verified": "2026-12-23",
       "feedSource": "city-discovery",
       "priorityReason": "Classified by source, date and relevance"
@@ -1403,6 +1194,16 @@
   ],
   "news": [
     {
+      "id": "transport-news-2026-january-10-2027-train-timetable-changes",
+      "title": "January 10 2027 train timetable changes Train",
+      "date": "2026-12-22",
+      "source": "Transport for NSW",
+      "summary": "Transport for NSW 官方交通消息；前往官网核实适用线路、日期和即时运行情况。",
+      "url": "https://transportnsw.info/news/2026/january-10-2027-train-timetable-changes",
+      "type": "transport",
+      "dateReliable": true
+    },
+    {
       "id": "transport-news-2026-upcoming-metro-service-changes",
       "title": "Upcoming metro service changes Metro",
       "date": "2026-12-22",
@@ -1419,16 +1220,6 @@
       "source": "Transport for NSW",
       "summary": "Transport for NSW 官方交通消息；前往官网核实适用线路、日期和即时运行情况。",
       "url": "https://transportnsw.info/news/2026/explore-more-of-regional-nsw-by-bike-coach",
-      "type": "transport",
-      "dateReliable": true
-    },
-    {
-      "id": "transport-news-2026-january-10-2027-train-timetable-changes",
-      "title": "January 10 2027 train timetable changes Train",
-      "date": "2026-12-22",
-      "source": "Transport for NSW",
-      "summary": "Transport for NSW 官方交通消息；前往官网核实适用线路、日期和即时运行情况。",
-      "url": "https://transportnsw.info/news/2026/january-10-2027-train-timetable-changes",
       "type": "transport",
       "dateReliable": true
     },
