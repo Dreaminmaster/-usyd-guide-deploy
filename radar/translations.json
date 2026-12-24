@@ -1,42 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-24T02:42:17.711100Z",
+  "updatedAt": "2026-12-24T17:18:22.375492Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 41,
+  "count": 23,
   "entries": {
-    "supra-267482-2026-12-29": {
-      "sourceTitle": "End-of-year Social",
-      "titleZh": "岁末联谊会",
-      "sourceSummary": "Tuesday 29 December 2026 5–8pm The Royal Darlington (upstairs) Staying in Sydney over the summer break? Join fellow University of Sydney postgraduate students for a relaxed evening of food, conversation and new connections at The Royal Darlington! Food will be",
-      "summaryZh": "2026年12月29日（星期二）下午5点至8点The Royal Darlington（楼上）暑假期间留在悉尼吗？与悉尼大学的研究生同学们一起，在The Royal Darlington度过一个轻松愉快的夜晚，享受美食、畅谈交流并结识新朋友！美食将由",
-      "translatedAt": "2026-12-21T19:50:25.257024Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-3901-2026-12-24": {
-      "sourceTitle": "DJ Nights",
-      "titleZh": "DJ之夜",
-      "sourceSummary": "Thursdays just got better!",
-      "summaryZh": "",
-      "translatedAt": "2026-12-19T15:29:18.403169Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6269-2026-12-24": {
-      "sourceTitle": "Line Dancing Thursdays at Hay St",
-      "titleZh": "周四在Hay St跳排舞",
-      "sourceSummary": "Boots on, Sydney. Free line dancing, country DJs, food and drinks every Thursday night at Hay St.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-19T15:29:18.403169Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7949-2026-12-24": {
-      "sourceTitle": "iMeditate free meditation",
-      "titleZh": "iMeditate免费冥想",
-      "sourceSummary": "Find you inner peace amidst the hustle of the city",
-      "summaryZh": "",
-      "translatedAt": "2026-12-19T15:29:18.403169Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-10722-2026-12-26": {
       "sourceTitle": "Rolex Sydney Hobart Yacht Race",
       "titleZh": "2016劳力士悉尼至霍巴特帆船赛",
@@ -93,14 +61,6 @@
       "translatedAt": "2026-12-21T19:50:25.257024Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-7438-2026-12-24": {
-      "sourceTitle": "Free Salsa Classes in Surry Hills",
-      "titleZh": "萨里山的免费萨尔萨舞课程",
-      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
-      "summaryZh": "",
-      "translatedAt": "2026-12-22T03:21:34.434666Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-09b325d5-7696-4d63-9996-c504482ff0af-2027-01-13": {
       "sourceTitle": "Escape from Pompeii!",
       "titleZh": "逃离庞贝！",
@@ -149,188 +109,84 @@
       "translatedAt": "2026-12-23T02:28:16.784112Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "supra-267569-2027-01-14": {
-      "sourceTitle": "Migration webinar for 485 visa applicants",
-      "titleZh": "针对485签证申请人的移民网络研讨会",
-      "sourceSummary": "Need help preparing your 485 visa application? Join SUPRA Legal Service for a practical session covering what you need, how to prepare, and answers to common 485 questions. Each section includes a short Q&A, and you’re welcome to submit questions anonymously a",
-      "summaryZh": "需要帮助准备485签证申请吗？参加SUPRA法律服务处的实用讲座，了解您需要什么、如何准备，以及485签证常见问题的解答。每个部分都包含简短的问答环节，欢迎您匿名提交问题。",
-      "translatedAt": "2026-12-23T02:28:16.784112Z",
+    "usyd-museum-travelling-with-marco-polo-2027-01-15": {
+      "sourceTitle": "Travelling with Marco Polo",
+      "titleZh": "与马可·波罗一起旅行",
+      "sourceSummary": "Join a young Marco Polo for an immersive journey bridging medieval history and digital technology.",
+      "summaryZh": "与年轻的马可·波罗一起踏上沉浸式旅程，将中世纪历史与数字技术融为一体。",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "supra-267572-2027-02-10": {
-      "sourceTitle": "Migration webinar for 485 visa applicants",
-      "titleZh": "针对485签证申请人的移民网络研讨会",
-      "sourceSummary": "Need help preparing your 485 visa application? Join SUPRA Legal Service for a practical session covering what you need, how to prepare, and answers to common 485 questions. Each section includes a short Q&A, and you’re welcome to submit questions anonymously a",
-      "summaryZh": "需要帮助准备485签证申请吗？欢迎参加SUPRA法律服务处的实用讲座，了解你需要什么、如何准备，以及485签证常见问题的解答。每个部分都包含简短的问答环节，欢迎您匿名提交问题。",
-      "translatedAt": "2026-12-23T02:28:16.784112Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "supra-267597-2027-02-16": {
-      "sourceTitle": "Migration webinar for HDR & coursework students",
-      "titleZh": "面向HDR和授课型学生的迁移网络研讨会",
-      "sourceSummary": "Want clarity on your student visa or options after you finish your degree? Join SUPRA Legal Service for a guided overview of student visas and post‑study pathways. Each section includes a short Q&A, and you’re welcome to submit questions anonymously at any tim",
-      "summaryZh": "想清楚了解你的学生签证或毕业后的选择吗？加入SUPRA法律服务，获取有关学生签证和学业后的发展途径的指导性概述。每个部分都包含简短的问答环节，欢迎您随时匿名提问。",
-      "translatedAt": "2026-12-23T02:28:16.784112Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-4128-2026-12-24": {
+    "city-4128-2026-12-25": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6997-2026-12-24": {
+    "city-6997-2026-12-25": {
       "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
       "titleZh": "面向5–12岁儿童的科技与创意假日营",
       "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
       "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-5193-2026-12-24": {
+    "usyd-55a503c9-7797-476a-9a36-84a553ab53c4-2027-01-15": {
+      "sourceTitle": "Escape from Pompeii!",
+      "titleZh": "逃离庞贝！",
+      "sourceSummary": "Join our archaeologists and ancient historians for an interactive family workshop exploring life in ancient Pompeii, with real artefacts and activities for children aged 5–8 and their families. 费用说明：paid",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5193-2026-12-25": {
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-24": {
+    "city-11824-2026-12-25": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
       "titleZh": "在Market City的幸运星下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12883-2026-12-24": {
-      "sourceTitle": "Season of wonder: Christmas at Mary Mackillop Place",
-      "titleZh": "奇迹的季节：玛丽·麦基洛普故居的圣诞节",
-      "sourceSummary": "Explore festive lights, live performances, treats and magical activations throughout this family-friendly event!",
-      "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-16300-2026-12-24": {
+    "city-16300-2026-12-25": {
       "sourceTitle": "Xmas Rave",
       "titleZh": "圣诞狂欢派对",
       "sourceSummary": "Seven nights of festive chaos with DJs, immersive installations and tequila specials.",
       "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-17460-2026-12-24": {
-      "sourceTitle": "A Very Weird Xmas Market",
-      "titleZh": "一个非常奇怪的圣诞市场",
-      "sourceSummary": "Explore unusual locally made gifts and hands-on workshops at The Nest Creative Space in Alexandria.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-12-24": {
+    "city-5583-2026-12-25": {
       "sourceTitle": "Frontline yoga at the Anzac Memorial",
       "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
       "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
       "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6393-2026-12-24": {
+    "city-6393-2026-12-25": {
       "sourceTitle": "OK? Ok, ok…",
       "titleZh": "行行行",
       "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
       "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6425-2026-12-24": {
-      "sourceTitle": "Martin Place Christmas Markets",
-      "titleZh": "马丁广场圣诞集市",
-      "sourceSummary": "Sydney's most enchanting Christmas market experience, in the heart of the city and open late until Christmas Eve.",
+    "city-8272-2026-12-25": {
+      "sourceTitle": "Floating Christmas Tree",
+      "titleZh": "漂浮圣诞树",
+      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
       "summaryZh": "",
-      "translatedAt": "2026-12-23T17:23:58.148103Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-14010-2026-12-24": {
-      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
-      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
-      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6384-2026-12-24": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦幻骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11858-2026-12-24": {
-      "sourceTitle": "The Rocks Markets: One Last Shop this Christmas",
-      "titleZh": "岩石区集市：圣诞节的最后一站购物",
-      "sourceSummary": "Explore local makers' handcrafted gifts and unique finds at The Rocks Markets' extended Christmas trading.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-12921-2026-12-24": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-14018-2026-12-24": {
-      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
-      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
-      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-15167-2026-12-24": {
-      "sourceTitle": "The Iconic David Jones Christmas Choir",
-      "titleZh": "标志性的David Jones圣诞合唱团",
-      "sourceSummary": "Joyful live Christmas carols at David Jones Elizabeth Street during December mornings.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-15252-2026-12-24": {
-      "sourceTitle": "[Test]Tree Lighting Ceremony / Official Launch Event",
-      "titleZh": "[测试]圣诞树亮灯仪式/正式启动活动",
-      "sourceSummary": "Celebrate the holiday season with tree lighting, carols, treats, Santa photos and family fun.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-16364-2026-12-24": {
-      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
-      "titleZh": "悉尼富丽敦酒店的泰迪熊圣诞树",
-      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6517-2026-12-24": {
-      "sourceTitle": "Celebrate Christmas in Surry Hills",
-      "titleZh": "在萨里山庆祝圣诞节",
-      "sourceSummary": "You’re invited! Bring your friends and celebrate Christmas with carols, a hope-filled message, and the joy of community.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7399-2026-12-24": {
-      "sourceTitle": "Martin Place Christmas tree",
-      "titleZh": "马丁广场圣诞树",
-      "sourceSummary": "Experience the magic of Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
