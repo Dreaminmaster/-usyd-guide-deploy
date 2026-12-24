@@ -1,1 +1,58 @@
-{}
+{
+  "city-6116-2026-12-28": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-24T02:42:04.760415Z",
+    "title": "Rooftop Comedy - Glebe",
+    "date": "2026-12-28",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-drummer-comedy-featuring-annie-boyle"
+  },
+  "city-15246-2026-12-29": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-24T02:42:04.760415Z",
+    "title": "Pre-NYE Date Night in Crows Nest | Ages 43-55",
+    "date": "2026-12-29",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/pre-nye-date-night-in-crows-nest-ages-43-55"
+  },
+  "city-17465-2026-12-31": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-24T02:42:04.760415Z",
+    "title": "New Year’s Eve | The Last Sunset at Untied",
+    "date": "2026-12-31",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-years-eve-the-last-sunset-at-untied"
+  },
+  "city-6098-2027-01-02": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-24T02:42:04.760415Z",
+    "title": "Kookies comedy show at the Royal Hotel Darlington",
+    "date": "2027-01-02",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/kookies-comedy"
+  },
+  "city-15247-2027-01-02": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-24T02:42:04.760415Z",
+    "title": "New Year Saturday Night Speed Dating Party | Ages 29-49",
+    "date": "2027-01-02",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-saturday-night-speed-dating-party-ages-29-49"
+  },
+  "city-8469-2027-01-04": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-24T02:42:04.760415Z",
+    "title": "Sydney night photography walks (phones and cameras)",
+    "date": "2027-01-04",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-night-walks-phone-photography"
+  },
+  "city-15248-2027-01-05": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-24T02:42:04.760415Z",
+    "title": "New Year Speed Dating in Chatswood | Ages 43-55",
+    "date": "2027-01-05",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-speed-dating-in-chatswood-ages-43-55"
+  },
+  "city-15249-2027-01-06": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-24T02:42:04.760415Z",
+    "title": "New Year Smart Speed Dating in the CBD | ages 25-35",
+    "date": "2027-01-06",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/new-year-smart-speed-dating-in-the-cbd-ages-25-35"
+  }
+}

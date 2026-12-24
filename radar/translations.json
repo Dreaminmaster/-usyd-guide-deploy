@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T17:23:58.148103Z",
+  "updatedAt": "2026-12-24T02:42:17.711100Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 31,
+  "count": 41,
   "entries": {
     "supra-267482-2026-12-29": {
       "sourceTitle": "End-of-year Social",
@@ -251,6 +251,86 @@
       "sourceSummary": "Sydney's most enchanting Christmas market experience, in the heart of the city and open late until Christmas Eve.",
       "summaryZh": "",
       "translatedAt": "2026-12-23T17:23:58.148103Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14010-2026-12-24": {
+      "sourceTitle": "Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney",
+      "titleZh": "悉尼幻觉艺术博物馆的“架上小精灵”快闪店",
+      "sourceSummary": "Sydney's first Elf on the Shelf Pop Up Shop at Museum of Illusions Sydney this Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6384-2026-12-24": {
+      "sourceTitle": "Dream Horse",
+      "titleZh": "梦幻骏马",
+      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11858-2026-12-24": {
+      "sourceTitle": "The Rocks Markets: One Last Shop this Christmas",
+      "titleZh": "岩石区集市：圣诞节的最后一站购物",
+      "sourceSummary": "Explore local makers' handcrafted gifts and unique finds at The Rocks Markets' extended Christmas trading.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12921-2026-12-24": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14018-2026-12-24": {
+      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
+      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
+      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15167-2026-12-24": {
+      "sourceTitle": "The Iconic David Jones Christmas Choir",
+      "titleZh": "标志性的David Jones圣诞合唱团",
+      "sourceSummary": "Joyful live Christmas carols at David Jones Elizabeth Street during December mornings.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15252-2026-12-24": {
+      "sourceTitle": "[Test]Tree Lighting Ceremony / Official Launch Event",
+      "titleZh": "[测试]圣诞树亮灯仪式/正式启动活动",
+      "sourceSummary": "Celebrate the holiday season with tree lighting, carols, treats, Santa photos and family fun.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-16364-2026-12-24": {
+      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
+      "titleZh": "悉尼富丽敦酒店的泰迪熊圣诞树",
+      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6517-2026-12-24": {
+      "sourceTitle": "Celebrate Christmas in Surry Hills",
+      "titleZh": "在萨里山庆祝圣诞节",
+      "sourceSummary": "You’re invited! Bring your friends and celebrate Christmas with carols, a hope-filled message, and the joy of community.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7399-2026-12-24": {
+      "sourceTitle": "Martin Place Christmas tree",
+      "titleZh": "马丁广场圣诞树",
+      "sourceSummary": "Experience the magic of Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-24T02:42:17.711100Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
