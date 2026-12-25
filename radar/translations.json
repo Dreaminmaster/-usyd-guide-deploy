@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-24T17:18:22.375492Z",
+  "updatedAt": "2026-12-25T02:37:43.073815Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 23,
+  "count": 33,
   "entries": {
     "city-10722-2026-12-26": {
       "sourceTitle": "Rolex Sydney Hobart Yacht Race",
@@ -187,6 +187,86 @@
       "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
       "summaryZh": "",
       "translatedAt": "2026-12-24T17:18:22.375492Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267569-2027-01-14": {
+      "sourceTitle": "Migration webinar for 485 visa applicants",
+      "titleZh": "针对485签证申请人的移民网络研讨会",
+      "sourceSummary": "Need help preparing your 485 visa application? Join SUPRA Legal Service for a practical session covering what you need, how to prepare, and answers to common 485 questions. Each section includes a short Q&A, and you’re welcome to submit questions anonymously a",
+      "summaryZh": "需要帮助准备485签证申请吗？欢迎参加SUPRA法律服务处的实用讲座，了解您需要什么、如何准备，以及485签证常见问题的解答。每个部分都包含简短的问答环节，欢迎您匿名提交问题。",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267482-2026-12-29": {
+      "sourceTitle": "End-of-year Social",
+      "titleZh": "岁末联谊会",
+      "sourceSummary": "Tuesday 29 December 2026 5–8pm The Royal Darlington (upstairs) Staying in Sydney over the summer break? Join fellow University of Sydney postgraduate students for a relaxed evening of food, conversation and new connections at The Royal Darlington! Food will be",
+      "summaryZh": "2026年12月29日（星期二）下午5点至8点The Royal Darlington（楼上）暑假期间留在悉尼吗？与悉尼大学的研究生同学们一起，在The Royal Darlington度过一个轻松愉快的夜晚，享受美食、畅谈交流并结识新朋友！美食将由",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6384-2026-12-25": {
+      "sourceTitle": "Dream Horse",
+      "titleZh": "梦幻骏马",
+      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11857-2026-12-25": {
+      "sourceTitle": "The Rocks Markets: Christmas Edition",
+      "titleZh": "岩石区集市：圣诞版",
+      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12921-2026-12-25": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-16364-2026-12-25": {
+      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
+      "titleZh": "悉尼富丽敦酒店的泰迪熊圣诞树",
+      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6517-2026-12-25": {
+      "sourceTitle": "Celebrate Christmas in Surry Hills",
+      "titleZh": "在萨里山庆祝圣诞节",
+      "sourceSummary": "You’re invited! Bring your friends and celebrate Christmas with carols, a hope-filled message, and the joy of community.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7399-2026-12-25": {
+      "sourceTitle": "Martin Place Christmas tree",
+      "titleZh": "马丁广场圣诞树",
+      "sourceSummary": "Experience the magic of Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8494-2026-12-25": {
+      "sourceTitle": "Canopy of Light",
+      "titleZh": "光之穹顶",
+      "sourceSummary": "Transforming Pitt Street Mall",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-9383-2026-12-25": {
+      "sourceTitle": "Homegrown Christmas at The Rocks",
+      "titleZh": "The Rocks 的本土圣诞节",
+      "sourceSummary": "Embrace a Homegrown Christmas in The Rocks, with festive markets, dining, shopping and summer magic.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T02:37:43.073815Z",
       "provider": "MyMemory (free, best effort)"
     }
   }

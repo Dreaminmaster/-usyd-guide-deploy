@@ -1,38 +1,37 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-24T17:18:08.574848Z",
-  "feedCheckedAt": "2026-12-24T17:18:22.250Z",
+  "checkedAt": "2026-12-25T02:37:31.664008Z",
+  "feedCheckedAt": "2026-12-25T02:37:42.997Z",
   "feedStatus": "ok",
-  "events": 45,
+  "events": 61,
   "news": 12,
   "sourceCount": 25,
   "archiveMethod": "GitHub Actions",
   "runEvent": "schedule",
-  "lastScheduledRunAt": "2026-12-24T17:18:08.574848Z",
+  "lastScheduledRunAt": "2026-12-25T02:37:31.664008Z",
   "changes": {
-    "new": 8,
+    "new": 16,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 12,
+    "possibleReschedule": 0,
     "notObserved": 0
   },
   "coverage": {
     "sourceCount": 25,
     "failed": [
-      "SUPRA 研究生协会",
-      "City of Sydney · What's On",
-      "SUPRA · 研究生权益",
-      "SUPRA · 活动接口"
+      "City of Sydney · What's On"
     ],
     "partial": [
       "悉尼大学 What's On",
       "USU 学生会",
       "NTEU 教职员工工会",
       "NTEU 工业行动动态",
+      "SUPRA 研究生协会",
       "NSW Government · 节庆活动",
       "Transport for NSW · 出行警报",
       "USYD Students · 学生服务",
       "USYD SRC · 本科生权益",
+      "SUPRA · 研究生权益",
       "SRC · 本科生代表组织活动",
       "City of Sydney · Seminars",
       "University of Sydney · Sydney Ideas",
@@ -42,10 +41,12 @@
       "USU 学生会",
       "NTEU 教职员工工会",
       "NTEU 工业行动动态",
+      "SUPRA 研究生协会",
       "NSW Government · 节庆活动",
       "Transport for NSW · 出行警报",
       "USYD Students · 学生服务",
       "USYD SRC · 本科生权益",
+      "SUPRA · 研究生权益",
       "USU · 全部公开活动",
       "SRC · 本科生代表组织活动",
       "City of Sydney · Seminars",
@@ -55,8 +56,10 @@
     ],
     "campusZeroExtracted": [
       "USU 学生会",
+      "SUPRA 研究生协会",
       "USYD Students · 学生服务",
       "USYD SRC · 本科生权益",
+      "SUPRA · 研究生权益",
       "USU · 全部公开活动",
       "SRC · 本科生代表组织活动",
       "University of Sydney · Sydney Ideas",
@@ -80,11 +83,19 @@
       },
       "SUPRA": {
         "sourceCount": 3,
-        "channelsWithRecords": [],
-        "maxChannelRecordCount": 0,
-        "zeroChannels": [],
-        "partialChannels": [],
-        "hasExtractedRecords": false
+        "channelsWithRecords": [
+          "SUPRA · 活动接口"
+        ],
+        "maxChannelRecordCount": 5,
+        "zeroChannels": [
+          "SUPRA 研究生协会",
+          "SUPRA · 研究生权益"
+        ],
+        "partialChannels": [
+          "SUPRA 研究生协会",
+          "SUPRA · 研究生权益"
+        ],
+        "hasExtractedRecords": true
       },
       "SRC": {
         "sourceCount": 2,
@@ -108,7 +119,7 @@
           "City of Sydney · Coding",
           "City of Sydney · Festivals"
         ],
-        "maxChannelRecordCount": 15,
+        "maxChannelRecordCount": 26,
         "zeroChannels": [
           "City of Sydney · Seminars"
         ],
@@ -120,7 +131,6 @@
     },
     "priorityProviderGaps": [
       "USU",
-      "SUPRA",
       "SRC"
     ],
     "complete": false,
