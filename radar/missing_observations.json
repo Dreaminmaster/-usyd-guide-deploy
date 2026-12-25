@@ -1,1 +1,23 @@
-{}
+{
+  "city-14018-2026-12-26": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-25T17:15:14.294902Z",
+    "title": "Christmas, once upon a time at Vaucluse House",
+    "date": "2026-12-26",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house"
+  },
+  "city-16315-2026-12-26": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-25T17:15:14.294902Z",
+    "title": "Paddington's Boxing Day Market",
+    "date": "2026-12-26",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/paddingtons-boxing-day-market"
+  },
+  "city-8275-2027-01-06": {
+    "observations": 1,
+    "firstMissingAt": "2026-12-25T17:15:14.294902Z",
+    "title": "Rhythm n Bubs",
+    "date": "2027-01-06",
+    "url": "https://whatson.cityofsydney.nsw.gov.au/events/rhythm-n-bubs"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T02:37:43.073815Z",
+  "updatedAt": "2026-12-25T17:15:30.011797Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 33,
+  "count": 26,
   "entries": {
     "city-10722-2026-12-26": {
       "sourceTitle": "Rolex Sydney Hobart Yacht Race",
@@ -69,14 +69,6 @@
       "translatedAt": "2026-12-22T17:35:01.849002Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-17498-2026-12-25": {
-      "sourceTitle": "Wayside Chapel Christmas Day Street Party",
-      "titleZh": "Wayside Chapel 圣诞节街头派对",
-      "sourceSummary": "Free Christmas lunch with live music, dancing and festive activities at Kings Cross.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-23T02:28:16.784112Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-5088-2026-12-29": {
       "sourceTitle": "Musical bingo and $1 dogs",
       "titleZh": "音乐宾果游戏和 1 美元热狗",
@@ -117,74 +109,10 @@
       "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-25": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T17:18:22.375492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6997-2026-12-25": {
-      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
-      "titleZh": "面向5–12岁儿童的科技与创意假日营",
-      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T17:18:22.375492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-55a503c9-7797-476a-9a36-84a553ab53c4-2027-01-15": {
       "sourceTitle": "Escape from Pompeii!",
       "titleZh": "逃离庞贝！",
       "sourceSummary": "Join our archaeologists and ancient historians for an interactive family workshop exploring life in ancient Pompeii, with real artefacts and activities for children aged 5–8 and their families. 费用说明：paid",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T17:18:22.375492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5193-2026-12-25": {
-      "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
-      "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T17:18:22.375492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-12-25": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T17:18:22.375492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-16300-2026-12-25": {
-      "sourceTitle": "Xmas Rave",
-      "titleZh": "圣诞狂欢派对",
-      "sourceSummary": "Seven nights of festive chaos with DJs, immersive installations and tequila specials.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T17:18:22.375492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-12-25": {
-      "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
-      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T17:18:22.375492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6393-2026-12-25": {
-      "sourceTitle": "OK? Ok, ok…",
-      "titleZh": "行行行",
-      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-24T17:18:22.375492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-8272-2026-12-25": {
-      "sourceTitle": "Floating Christmas Tree",
-      "titleZh": "漂浮圣诞树",
-      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
       "summaryZh": "",
       "translatedAt": "2026-12-24T17:18:22.375492Z",
       "provider": "MyMemory (free, best effort)"
@@ -205,68 +133,84 @@
       "translatedAt": "2026-12-25T02:37:43.073815Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6384-2026-12-25": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦幻骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+    "city-4128-2026-12-26": {
+      "sourceTitle": "Curtains Jazz Festival",
+      "titleZh": "库尔蒂内斯爵士音乐节",
+      "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11857-2026-12-25": {
-      "sourceTitle": "The Rocks Markets: Christmas Edition",
-      "titleZh": "岩石区集市：圣诞版",
-      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
+    "city-6997-2026-12-28": {
+      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
+      "titleZh": "面向5–12岁儿童的科技与创意假日营",
+      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
       "summaryZh": "",
-      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-12921-2026-12-25": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+    "city-5193-2026-12-28": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“人生剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
       "summaryZh": "",
-      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-16364-2026-12-25": {
-      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
-      "titleZh": "悉尼富丽敦酒店的泰迪熊圣诞树",
-      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
+    "city-11824-2026-12-26": {
+      "sourceTitle": "Christmas under the lucky stars at Market City",
+      "titleZh": "在Market City的幸运星空下欢度圣诞",
+      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6517-2026-12-25": {
-      "sourceTitle": "Celebrate Christmas in Surry Hills",
-      "titleZh": "在萨里山庆祝圣诞节",
-      "sourceSummary": "You’re invited! Bring your friends and celebrate Christmas with carols, a hope-filled message, and the joy of community.",
+    "city-5583-2026-12-26": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
       "summaryZh": "",
-      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-7399-2026-12-25": {
-      "sourceTitle": "Martin Place Christmas tree",
-      "titleZh": "马丁广场圣诞树",
-      "sourceSummary": "Experience the magic of Christmas.",
+    "city-8272-2026-12-26": {
+      "sourceTitle": "Floating Christmas Tree",
+      "titleZh": "漂浮圣诞树",
+      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
       "summaryZh": "",
-      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-8494-2026-12-25": {
-      "sourceTitle": "Canopy of Light",
-      "titleZh": "光之穹顶",
-      "sourceSummary": "Transforming Pitt Street Mall",
+    "city-6393-2026-12-28": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
       "summaryZh": "",
-      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-9383-2026-12-25": {
-      "sourceTitle": "Homegrown Christmas at The Rocks",
-      "titleZh": "The Rocks 的本土圣诞节",
-      "sourceSummary": "Embrace a Homegrown Christmas in The Rocks, with festive markets, dining, shopping and summer magic.",
+    "city-7438-2026-12-28": {
+      "sourceTitle": "Free Salsa Classes in Surry Hills",
+      "titleZh": "萨里山的免费萨尔萨舞课程",
+      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
       "summaryZh": "",
-      "translatedAt": "2026-12-25T02:37:43.073815Z",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6261-2026-12-30": {
+      "sourceTitle": "Salsa Wednesdays at Hay St",
+      "titleZh": "海街周三萨尔萨舞之夜",
+      "sourceSummary": "Turn your midweek into a dance floor –  lesson, DJ and live Latin music.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7517-2026-12-30": {
+      "sourceTitle": "Free Salsa Classes in Kings Cross",
+      "titleZh": "国王十字区的免费萨尔萨舞课程",
+      "sourceSummary": "Discover the fun and energy of salsa with our Wednesday night classes in Kings Cross",
+      "summaryZh": "",
+      "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
