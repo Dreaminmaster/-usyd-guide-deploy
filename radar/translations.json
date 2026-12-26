@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T17:15:30.011797Z",
+  "updatedAt": "2026-12-26T02:22:40.812738Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 26,
+  "count": 36,
   "entries": {
     "city-10722-2026-12-26": {
       "sourceTitle": "Rolex Sydney Hobart Yacht Race",
@@ -211,6 +211,86 @@
       "sourceSummary": "Discover the fun and energy of salsa with our Wednesday night classes in Kings Cross",
       "summaryZh": "",
       "translatedAt": "2026-12-25T17:15:30.011797Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6384-2026-12-26": {
+      "sourceTitle": "Dream Horse",
+      "titleZh": "梦幻骏马",
+      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11857-2026-12-26": {
+      "sourceTitle": "The Rocks Markets: Christmas Edition",
+      "titleZh": "岩石区集市：圣诞版",
+      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12921-2026-12-26": {
+      "sourceTitle": "Sydney Town Hall Christmas lights show",
+      "titleZh": "悉尼市政厅圣诞灯光秀",
+      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14018-2026-12-26": {
+      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
+      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
+      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-16315-2026-12-26": {
+      "sourceTitle": "Paddington's Boxing Day Market",
+      "titleZh": "帕丁顿的节礼日市集",
+      "sourceSummary": "Discover unique gifts from Sydney designers and enjoy festive treats.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-16364-2026-12-26": {
+      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
+      "titleZh": "悉尼富丽敦酒店的泰迪熊圣诞树",
+      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7399-2026-12-26": {
+      "sourceTitle": "Martin Place Christmas tree",
+      "titleZh": "马丁广场圣诞树",
+      "sourceSummary": "Experience the magic of Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8494-2026-12-26": {
+      "sourceTitle": "Canopy of Light",
+      "titleZh": "光之穹顶",
+      "sourceSummary": "Transforming Pitt Street Mall",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-3901-2026-12-31": {
+      "sourceTitle": "DJ Nights",
+      "titleZh": "DJ之夜",
+      "sourceSummary": "Thursdays just got better!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15285-2027-01-06": {
+      "sourceTitle": "Laneway Cinema at The Rocks",
+      "titleZh": "岩石区巷道电影院",
+      "sourceSummary": "Free outdoor cinema at The Rocks featuring Tropfest shorts and iconic Australian feature films.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T02:22:40.812738Z",
       "provider": "MyMemory (free, best effort)"
     }
   }

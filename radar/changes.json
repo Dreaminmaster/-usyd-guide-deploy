@@ -1,120 +1,191 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T17:15:14.294902Z",
-  "sourceCheckedAt": "2026-12-25T17:15:29.813Z",
+  "checkedAt": "2026-12-26T02:22:23.809609Z",
+  "sourceCheckedAt": "2026-12-26T02:22:40.700Z",
   "hasBaseline": true,
   "latest": [
     {
-      "kind": "possible_reschedule",
-      "id": "city-4128-2026-12-26",
-      "title": "Curtains Jazz Festival",
-      "oldDate": "2026-12-25",
+      "kind": "new",
+      "id": "city-6384-2026-12-26",
+      "title": "Dream Horse",
       "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/curtains-jazz-festival",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dream-horse",
       "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5583-2026-12-26",
-      "title": "Frontline yoga at the Anzac Memorial",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8434-2026-12-26",
-      "title": "Gen Xi",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/gen-xi",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8272-2026-12-26",
-      "title": "Floating Christmas Tree",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/floating-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-11824-2026-12-26",
-      "title": "Christmas under the lucky stars at Market City",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-2015-2026-12-26",
-      "title": "Cirque du Soleil – Kooza",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6997-2026-12-28",
-      "title": "Tech & Creative Holiday Camps for ages 5–12",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-28",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tech-and-creative-holiday-camps-for-ages-5-12",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5193-2026-12-28",
-      "title": "Theatre of Life Exhibition",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-28",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/theatre-of-life-exhibition",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6393-2026-12-28",
-      "title": "OK? Ok, ok…",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-28",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/ok-ok-ok",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
     },
     {
       "kind": "new",
-      "id": "city-15250-2027-01-08",
-      "title": "TGIF Date Night in Crows Nest | Ages 35-49",
-      "date": "2027-01-08",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tgif-date-night-in-crows-nest-ages-35-49",
+      "id": "city-14018-2026-12-26",
+      "title": "Christmas, once upon a time at Vaucluse House",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house",
       "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-11857-2026-12-26",
+      "title": "The Rocks Markets: Christmas Edition",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-rocks-markets-christmas-edition",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-12921-2026-12-26",
+      "title": "Sydney Town Hall Christmas lights show",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-16315-2026-12-26",
+      "title": "Paddington's Boxing Day Market",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/paddingtons-boxing-day-market",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-16364-2026-12-26",
+      "title": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/teddy-bear-christmas-tree-at-the-fullerton-hotel-sydney",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-8494-2026-12-26",
+      "title": "Canopy of Light",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pitt-st-mall-canopy-of-light",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-7399-2026-12-26",
+      "title": "Martin Place Christmas tree",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-8275-2027-01-06",
+      "title": "Rhythm n Bubs",
+      "date": "2027-01-06",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rhythm-n-bubs",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
       "notice": "First observed in Radar snapshot"
     }
   ],
   "history": [
+    {
+      "kind": "new",
+      "id": "city-6384-2026-12-26",
+      "title": "Dream Horse",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dream-horse",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-14018-2026-12-26",
+      "title": "Christmas, once upon a time at Vaucluse House",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-11857-2026-12-26",
+      "title": "The Rocks Markets: Christmas Edition",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-rocks-markets-christmas-edition",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-12921-2026-12-26",
+      "title": "Sydney Town Hall Christmas lights show",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-16315-2026-12-26",
+      "title": "Paddington's Boxing Day Market",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/paddingtons-boxing-day-market",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-16364-2026-12-26",
+      "title": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/teddy-bear-christmas-tree-at-the-fullerton-hotel-sydney",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-8494-2026-12-26",
+      "title": "Canopy of Light",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pitt-st-mall-canopy-of-light",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-7399-2026-12-26",
+      "title": "Martin Place Christmas tree",
+      "date": "2026-12-26",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-8275-2027-01-06",
+      "title": "Rhythm n Bubs",
+      "date": "2027-01-06",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rhythm-n-bubs",
+      "priority": "low",
+      "detectedAt": "2026-12-26T02:22:23.809609Z",
+      "notice": "First observed in Radar snapshot"
+    },
     {
       "kind": "possible_reschedule",
       "id": "city-4128-2026-12-26",
@@ -306,40 +377,10 @@
     },
     {
       "kind": "new",
-      "id": "city-14018-2026-12-26",
-      "title": "Christmas, once upon a time at Vaucluse House",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house",
-      "priority": "low",
-      "detectedAt": "2026-12-25T02:37:31.664008Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-16315-2026-12-26",
-      "title": "Paddington's Boxing Day Market",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/paddingtons-boxing-day-market",
-      "priority": "low",
-      "detectedAt": "2026-12-25T02:37:31.664008Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
       "id": "supra-267482-2026-12-29",
       "title": "End-of-year Social",
       "date": "2026-12-29",
       "url": "https://supra.net.au/event/end-of-year-social-2026/",
-      "priority": "low",
-      "detectedAt": "2026-12-25T02:37:31.664008Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-8275-2027-01-06",
-      "title": "Rhythm n Bubs",
-      "date": "2027-01-06",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rhythm-n-bubs",
       "priority": "low",
       "detectedAt": "2026-12-25T02:37:31.664008Z",
       "notice": "First observed in Radar snapshot"
@@ -1104,76 +1145,13 @@
       "priority": "low",
       "detectedAt": "2026-12-22T17:34:43.160765Z",
       "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-7516-2027-01-05",
-      "title": "Free Bachata Classes in Kings Cross",
-      "date": "2027-01-05",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-bachata-classes-in-kings-cross",
-      "priority": "low",
-      "detectedAt": "2026-12-22T17:34:43.160765Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-17435-2026-12-22",
-      "title": "Make Merry, Make Stuff: Design & Make Workshops",
-      "date": "2026-12-22",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/scrap-happens-creative-plastic-waste-upcycling",
-      "priority": "low",
-      "detectedAt": "2026-12-22T03:21:24.596123Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-15081-2026-12-26",
-      "title": "NAZAKAT Bollywood Party",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/befikre-copy",
-      "priority": "low",
-      "detectedAt": "2026-12-22T03:21:24.596123Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-4128-2026-12-22",
-      "title": "Curtains Jazz Festival",
-      "oldDate": "2026-12-21",
-      "date": "2026-12-22",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/curtains-jazz-festival",
-      "priority": "low",
-      "detectedAt": "2026-12-21T19:50:10.222679Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6997-2026-12-22",
-      "title": "Tech & Creative Holiday Camps for ages 5–12",
-      "oldDate": "2026-12-21",
-      "date": "2026-12-22",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tech-and-creative-holiday-camps-for-ages-5-12",
-      "priority": "low",
-      "detectedAt": "2026-12-21T19:50:10.222679Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5193-2026-12-22",
-      "title": "Theatre of Life Exhibition",
-      "oldDate": "2026-12-21",
-      "date": "2026-12-22",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/theatre-of-life-exhibition",
-      "priority": "low",
-      "detectedAt": "2026-12-21T19:50:10.222679Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
     }
   ],
   "counts": {
-    "new": 1,
+    "new": 9,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 9,
+    "possibleReschedule": 0,
     "notObserved": 0
   },
   "warning": "A missing listing is NOT confirmation of cancellation. See original organiser."
