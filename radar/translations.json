@@ -1,42 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T02:22:40.812738Z",
+  "updatedAt": "2026-12-26T16:27:59.680951Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 36,
+  "count": 29,
   "entries": {
-    "city-10722-2026-12-26": {
-      "sourceTitle": "Rolex Sydney Hobart Yacht Race",
-      "titleZh": "2016劳力士悉尼至霍巴特帆船赛",
-      "sourceSummary": "An iconic 628-nautical-mile offshore yacht race from Sydney to Hobart, testing skill and endurance.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-19T15:29:18.403169Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-15284-2026-12-26": {
-      "sourceTitle": "Bondi Boxing Day Party",
-      "titleZh": "邦迪节礼日派对",
-      "sourceSummary": "DJ spins summery house tunes at Beach Road Hotel.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-20T15:42:29.988604Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-16353-2026-12-26": {
-      "sourceTitle": "Boxing Day Rodeo Night",
-      "titleZh": "节礼日牛仔竞技之夜",
-      "sourceSummary": "Mechanical bull rides, cowboy hats, and country bangers keep the dancefloor alive until 4am.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-20T15:42:29.988604Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6270-2026-12-26": {
-      "sourceTitle": "Latin Nights - Block Party at Hay St",
-      "titleZh": "拉丁之夜 - 海伊街街区派对",
-      "sourceSummary": "Salsa, bachata, live music and DJs take over two dance floors every Saturday night at Hay St Market.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-20T15:42:29.988604Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-11790-2026-12-31": {
       "sourceTitle": "Le CTRL Freak: New Year's Eve",
       "titleZh": "Le CTRL Freak：除夕夜",
@@ -85,14 +53,6 @@
       "translatedAt": "2026-12-23T02:28:16.784112Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-15081-2026-12-26": {
-      "sourceTitle": "NAZAKAT Bollywood Party",
-      "titleZh": "NAZAKAT 宝莱坞派对",
-      "sourceSummary": "Bollywood NAZAKAT Party for young and reckless at IndianClubx",
-      "summaryZh": "",
-      "translatedAt": "2026-12-23T02:28:16.784112Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-d3f40007-b635-4310-a96f-09a8b947d353-2027-02-05": {
       "sourceTitle": "Workshop: Humanising the University",
       "titleZh": "研讨会：让大学更具人性化",
@@ -133,14 +93,6 @@
       "translatedAt": "2026-12-25T02:37:43.073815Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-26": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
-      "summaryZh": "",
-      "translatedAt": "2026-12-25T17:15:30.011797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-6997-2026-12-28": {
       "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
       "titleZh": "面向5–12岁儿童的科技与创意假日营",
@@ -153,30 +105,6 @@
       "sourceTitle": "Theatre of Life Exhibition",
       "titleZh": "“人生剧场”展览",
       "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-25T17:15:30.011797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-12-26": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星空下欢度圣诞",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-25T17:15:30.011797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-12-26": {
-      "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
-      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
-      "summaryZh": "",
-      "translatedAt": "2026-12-25T17:15:30.011797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-8272-2026-12-26": {
-      "sourceTitle": "Floating Christmas Tree",
-      "titleZh": "漂浮圣诞树",
-      "sourceSummary": "The perfect backdrop for your festive photos and magical moments this Christmas.",
       "summaryZh": "",
       "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
@@ -213,70 +141,6 @@
       "translatedAt": "2026-12-25T17:15:30.011797Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6384-2026-12-26": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦幻骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11857-2026-12-26": {
-      "sourceTitle": "The Rocks Markets: Christmas Edition",
-      "titleZh": "岩石区集市：圣诞版",
-      "sourceSummary": "Handcrafted gifts, festive food and a picnic spot.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-12921-2026-12-26": {
-      "sourceTitle": "Sydney Town Hall Christmas lights show",
-      "titleZh": "悉尼市政厅圣诞灯光秀",
-      "sourceSummary": "Sydney Town Hall transforms into a festive wonderland with lights, animations and Christmas scenes.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-14018-2026-12-26": {
-      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
-      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
-      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-16315-2026-12-26": {
-      "sourceTitle": "Paddington's Boxing Day Market",
-      "titleZh": "帕丁顿的节礼日市集",
-      "sourceSummary": "Discover unique gifts from Sydney designers and enjoy festive treats.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-16364-2026-12-26": {
-      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
-      "titleZh": "悉尼富丽敦酒店的泰迪熊圣诞树",
-      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7399-2026-12-26": {
-      "sourceTitle": "Martin Place Christmas tree",
-      "titleZh": "马丁广场圣诞树",
-      "sourceSummary": "Experience the magic of Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-8494-2026-12-26": {
-      "sourceTitle": "Canopy of Light",
-      "titleZh": "光之穹顶",
-      "sourceSummary": "Transforming Pitt Street Mall",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-3901-2026-12-31": {
       "sourceTitle": "DJ Nights",
       "titleZh": "DJ之夜",
@@ -291,6 +155,86 @@
       "sourceSummary": "Free outdoor cinema at The Rocks featuring Tropfest shorts and iconic Australian feature films.",
       "summaryZh": "",
       "translatedAt": "2026-12-26T02:22:40.812738Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15127-2027-01-09": {
+      "sourceTitle": "Compost and worm farm basics talk",
+      "titleZh": "堆肥和蚯蚓养殖基础知识讲座",
+      "sourceSummary": "Learn how to turn your organic waste into something special for your garden or pot plants.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-17406-2027-01-09": {
+      "sourceTitle": "30 Years of Growth",
+      "titleZh": "30 年的成长历程",
+      "sourceSummary": "Explore Minh Pham’s bonsai installation and join a workshop to learn ornamental planting techniques.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-17442-2027-01-09": {
+      "sourceTitle": "Come & Try Dragon Boating with ACCA",
+      "titleZh": "来与ACCA一起体验划龙舟",
+      "sourceSummary": "Looking for a new fitness challenge? Dragon boating is fun, fast, addictive, and the ultimate team sport.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6116-2026-12-28": {
+      "sourceTitle": "Rooftop Comedy - Glebe",
+      "titleZh": "屋顶喜剧 - 格莱贝",
+      "sourceSummary": "The funniest comedians in Sydney are coming to The Drummer every month!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15246-2026-12-29": {
+      "sourceTitle": "Pre-NYE Date Night in Crows Nest | Ages 43-55",
+      "titleZh": "Crows Nest跨年夜前约会之夜|43-55岁",
+      "sourceSummary": "Meet singles aged 43-55 for mini-dates and drinks in a relaxed, social setting at Crows Nest Hotel.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-17465-2026-12-31": {
+      "sourceTitle": "New Year’s Eve | The Last Sunset at Untied",
+      "titleZh": "除夕夜 | Untied 的最后一抹夕阳",
+      "sourceSummary": "Rooftop drinks, canapés, frozen cocktails and DJs celebrate New Year's Eve above Barangaroo.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15247-2027-01-02": {
+      "sourceTitle": "New Year Saturday Night Speed Dating Party | Ages 29-49",
+      "titleZh": "新年周六晚速配派对 | 29-49岁",
+      "sourceSummary": "Speed Dating in Darlinghurst for our first event of 2027.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6098-2027-01-02": {
+      "sourceTitle": "Kookies comedy show at the Royal Hotel Darlington",
+      "titleZh": "达灵顿皇家酒店的 Kookies 喜剧秀",
+      "sourceSummary": "A wild night of laughs with the funniest newcomers and pro drop-ins",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8469-2027-01-04": {
+      "sourceTitle": "Sydney night photography walks (phones and cameras)",
+      "titleZh": "悉尼夜景摄影漫步（手机和相机）",
+      "sourceSummary": "There's a secret-city feel to Sydney after dark – join us as the CBD shifts from day to night.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15248-2027-01-05": {
+      "sourceTitle": "New Year Speed Dating in Chatswood | Ages 43-55",
+      "titleZh": "查茨伍德新年速配 | 43-55岁",
+      "sourceSummary": "Matched Speed Dating returns to The Orchard Hotel",
+      "summaryZh": "",
+      "translatedAt": "2026-12-26T16:27:59.680951Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
