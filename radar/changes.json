@@ -1,141 +1,51 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T01:36:25.488865Z",
-  "sourceCheckedAt": "2026-12-27T01:36:43.688Z",
+  "checkedAt": "2026-12-27T16:58:47.394925Z",
+  "sourceCheckedAt": "2026-12-27T16:59:01.578Z",
   "hasBaseline": true,
   "latest": [
     {
       "kind": "new",
-      "id": "city-4128-2026-12-27",
-      "title": "Curtains Jazz Festival",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/curtains-jazz-festival",
+      "id": "city-16342-2027-01-10",
+      "title": "Email your MP on climate workshop: Climate Writers 🌱",
+      "date": "2027-01-10",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/email-your-mp-on-climate-workshop-climate-writers-jan",
       "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
+      "detectedAt": "2026-12-27T16:58:47.394925Z",
       "notice": "First observed in Radar snapshot"
     },
     {
       "kind": "new",
-      "id": "city-6384-2026-12-27",
-      "title": "Dream Horse",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dream-horse",
+      "id": "city-17486-2027-01-10",
+      "title": "Experience the Magic of Lunar New Year at Market City",
+      "date": "2027-01-10",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/experience-the-magic-of-lunar-new-year-at-market-city",
       "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-5583-2026-12-27",
-      "title": "Frontline yoga at the Anzac Memorial",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-8434-2026-12-27",
-      "title": "Gen Xi",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/gen-xi",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-11824-2026-12-27",
-      "title": "Christmas under the lucky stars at Market City",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-14018-2026-12-27",
-      "title": "Christmas, once upon a time at Vaucluse House",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-11857-2026-12-27",
-      "title": "The Rocks Markets: Christmas Edition",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-rocks-markets-christmas-edition",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-16364-2026-12-27",
-      "title": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/teddy-bear-christmas-tree-at-the-fullerton-hotel-sydney",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-8494-2026-12-27",
-      "title": "Canopy of Light",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pitt-st-mall-canopy-of-light",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-7399-2026-12-27",
-      "title": "Martin Place Christmas tree",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-2015-2026-12-27",
-      "title": "Cirque du Soleil – Kooza",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6270-2027-01-02",
-      "title": "Latin Nights - Block Party at Hay St",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/latin-nights-block-party-at-hay-st",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-8275-2027-01-06",
-      "title": "Rhythm n Bubs",
-      "date": "2027-01-06",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rhythm-n-bubs",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
+      "detectedAt": "2026-12-27T16:58:47.394925Z",
       "notice": "First observed in Radar snapshot"
     }
   ],
   "history": [
+    {
+      "kind": "new",
+      "id": "city-16342-2027-01-10",
+      "title": "Email your MP on climate workshop: Climate Writers 🌱",
+      "date": "2027-01-10",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/email-your-mp-on-climate-workshop-climate-writers-jan",
+      "priority": "low",
+      "detectedAt": "2026-12-27T16:58:47.394925Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-17486-2027-01-10",
+      "title": "Experience the Magic of Lunar New Year at Market City",
+      "date": "2027-01-10",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/experience-the-magic-of-lunar-new-year-at-market-city",
+      "priority": "low",
+      "detectedAt": "2026-12-27T16:58:47.394925Z",
+      "notice": "First observed in Radar snapshot"
+    },
     {
       "kind": "new",
       "id": "city-4128-2026-12-27",
@@ -1149,31 +1059,10 @@
       "priority": "low",
       "detectedAt": "2026-12-23T17:23:45.159323Z",
       "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6934-2026-12-25",
-      "title": "Clearview Glass Boat Christmas Day Cruise In Sydney",
-      "date": "2026-12-25",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/clearview-glass-boat-xmas-day-lunch-cruise-on-sydney-harbour",
-      "priority": "low",
-      "detectedAt": "2026-12-23T17:23:45.159323Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-7517-2026-12-30",
-      "title": "Free Salsa Classes in Kings Cross",
-      "oldDate": "2026-12-23",
-      "date": "2026-12-30",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-salsa-classes-in-woolloomooloo",
-      "priority": "low",
-      "detectedAt": "2026-12-23T17:23:45.159323Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
     }
   ],
   "counts": {
-    "new": 13,
+    "new": 2,
     "newlyObserved": 0,
     "updated": 0,
     "possibleReschedule": 0,

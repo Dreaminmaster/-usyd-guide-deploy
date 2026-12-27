@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T16:27:59.680951Z",
+  "updatedAt": "2026-12-27T16:59:01.784433Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 29,
+  "count": 39,
   "entries": {
     "city-11790-2026-12-31": {
       "sourceTitle": "Le CTRL Freak: New Year's Eve",
@@ -235,6 +235,86 @@
       "sourceSummary": "Matched Speed Dating returns to The Orchard Hotel",
       "summaryZh": "",
       "translatedAt": "2026-12-26T16:27:59.680951Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "usyd-c01d0d37-8e95-4980-add6-d308a3691851-2027-01-18": {
+      "sourceTitle": "Escape from Pompeii!",
+      "titleZh": "逃离庞贝！",
+      "sourceSummary": "Join our archaeologists and ancient historians for an interactive family workshop exploring life in ancient Pompeii, with real artefacts and activities for children aged 5–8 and their families. 费用说明：paid",
+      "summaryZh": "",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6270-2027-01-02": {
+      "sourceTitle": "Latin Nights - Block Party at Hay St",
+      "titleZh": "拉丁之夜 - Hay 街街区派对",
+      "sourceSummary": "Salsa, bachata, live music and DJs take over two dance floors every Saturday night at Hay St Market.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-16342-2027-01-10": {
+      "sourceTitle": "Email your MP on climate workshop: Climate Writers 🌱",
+      "titleZh": "向您的国会议员发送有关气候研讨会的电子邮件：气候作家🌱",
+      "sourceSummary": "​Concerned about climate change? Join a gatho to email politicians to take climate action and learn from experts",
+      "summaryZh": "",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-17486-2027-01-10": {
+      "sourceTitle": "Experience the Magic of Lunar New Year at Market City",
+      "titleZh": "在Market City体验春节的魅力",
+      "sourceSummary": "Free Lunar New Year celebrations with acrobatics, workshops, giveaways and interactive installations.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15249-2027-01-06": {
+      "sourceTitle": "New Year Smart Speed Dating in the CBD | ages 25-35",
+      "titleZh": "CBD新年智能速配 | 25-35岁",
+      "sourceSummary": "Smart Speed Dating returns to Papa Gedes.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15250-2027-01-08": {
+      "sourceTitle": "TGIF Date Night in Crows Nest | Ages 35-49",
+      "titleZh": "Crows Nest 的 TGIF 约会之夜 | 35-49 岁",
+      "sourceSummary": "Speed Dating returns to the Crows Nest Hotel on a Friday night.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15276-2027-01-09": {
+      "sourceTitle": "50+ Saturday Speed Dating 2.0 in Crows Nest | Ages 50-65",
+      "titleZh": "克劳斯内斯特周六50+快速约会2.0 | 50-65岁",
+      "sourceSummary": "Ready to meet your match? Get around 8 of your best live-selected, mini-dates!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267572-2027-02-10": {
+      "sourceTitle": "Migration webinar for 485 visa applicants",
+      "titleZh": "针对485签证申请人的移民网络研讨会",
+      "sourceSummary": "Need help preparing your 485 visa application? Join SUPRA Legal Service for a practical session covering what you need, how to prepare, and answers to common 485 questions. Each section includes a short Q&A, and you’re welcome to submit questions anonymously a",
+      "summaryZh": "需要帮助准备485签证申请吗？欢迎参加SUPRA法律服务中心的实用讲座，了解你需要准备什么、如何准备，以及485签证常见问题的解答。每个部分都包含简短的问答环节，欢迎您匿名提问。",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267597-2027-02-16": {
+      "sourceTitle": "Migration webinar for HDR & coursework students",
+      "titleZh": "面向HDR和授课型学生的迁移网络研讨会",
+      "sourceSummary": "Want clarity on your student visa or options after you finish your degree? Join SUPRA Legal Service for a guided overview of student visas and post‑study pathways. Each section includes a short Q&A, and you’re welcome to submit questions anonymously at any tim",
+      "summaryZh": "想更清楚地了解学生签证或毕业后的选择？加入SUPRA法律服务，获取有关学生签证和学业后的发展途径的指导性概述。每个部分都包含简短的问答环节，欢迎您随时匿名提问。",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "supra-267620-2027-02-18": {
+      "sourceTitle": "Skilled migration pathways webinar",
+      "titleZh": "技术移民途径网络研讨会",
+      "sourceSummary": "Thinking about skilled migration or permanent residency after your degree? Join SUPRA Legal Service for a practical session covering skilled migration pathways, points-tested visas, employer sponsorship options, and what to consider when planning your next ste",
+      "summaryZh": "在获得学位后，您是否在考虑技术移民或永久居留？参加SUPRA法律服务处的实用讲座，了解技术移民途径、积分制签证、雇主担保选项，以及在规划下一步时需要考虑的事项。",
+      "translatedAt": "2026-12-27T16:59:01.784433Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
