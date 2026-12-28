@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-28T02:11:17.058233Z",
-  "feedCheckedAt": "2026-12-28T02:11:31.545Z",
+  "checkedAt": "2026-12-28T20:50:41.951804Z",
+  "feedCheckedAt": "2026-12-28T20:50:54.573Z",
   "feedStatus": "ok",
-  "events": 56,
-  "news": 12,
+  "events": 54,
+  "news": 11,
   "sourceCount": 25,
   "archiveMethod": "GitHub Actions",
   "runEvent": "schedule",
-  "lastScheduledRunAt": "2026-12-28T02:11:17.058233Z",
+  "lastScheduledRunAt": "2026-12-28T20:50:41.951804Z",
   "changes": {
-    "new": 10,
+    "new": 4,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 0,
+    "possibleReschedule": 9,
     "notObserved": 0
   },
   "coverage": {
@@ -33,7 +33,6 @@
       "USYD SRC · 本科生权益",
       "SUPRA · 研究生权益",
       "SRC · 本科生代表组织活动",
-      "City of Sydney · Seminars",
       "University of Sydney · Sydney Ideas",
       "USU · Official public event calendar"
     ],
@@ -49,7 +48,6 @@
       "SUPRA · 研究生权益",
       "USU · 全部公开活动",
       "SRC · 本科生代表组织活动",
-      "City of Sydney · Seminars",
       "University of Sydney · Sydney Ideas",
       "USU · Official public event calendar",
       "GPT-reviewed public discoveries (GitHub)"
@@ -117,15 +115,12 @@
           "City of Sydney · Workshops",
           "City of Sydney · Technology",
           "City of Sydney · Coding",
+          "City of Sydney · Seminars",
           "City of Sydney · Festivals"
         ],
-        "maxChannelRecordCount": 17,
-        "zeroChannels": [
-          "City of Sydney · Seminars"
-        ],
-        "partialChannels": [
-          "City of Sydney · Seminars"
-        ],
+        "maxChannelRecordCount": 14,
+        "zeroChannels": [],
+        "partialChannels": [],
         "hasExtractedRecords": true
       }
     },

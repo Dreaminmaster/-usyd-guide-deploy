@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T02:11:31.643163Z",
+  "updatedAt": "2026-12-28T20:50:54.641303Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 47,
+  "count": 44,
   "entries": {
     "city-11790-2026-12-31": {
       "sourceTitle": "Le CTRL Freak: New Year's Eve",
@@ -93,38 +93,6 @@
       "translatedAt": "2026-12-25T02:37:43.073815Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6997-2026-12-28": {
-      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
-      "titleZh": "面向5–12岁儿童的科技与创意假日营",
-      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
-      "summaryZh": "",
-      "translatedAt": "2026-12-25T17:15:30.011797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5193-2026-12-28": {
-      "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
-      "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-25T17:15:30.011797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6393-2026-12-28": {
-      "sourceTitle": "OK? Ok, ok…",
-      "titleZh": "行行行",
-      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-25T17:15:30.011797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7438-2026-12-28": {
-      "sourceTitle": "Free Salsa Classes in Surry Hills",
-      "titleZh": "萨里山的免费萨尔萨舞课程",
-      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
-      "summaryZh": "",
-      "translatedAt": "2026-12-25T17:15:30.011797Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-6261-2026-12-30": {
       "sourceTitle": "Salsa Wednesdays at Hay St",
       "titleZh": "海街周三萨尔萨舞之夜",
@@ -177,14 +145,6 @@
       "sourceTitle": "Come & Try Dragon Boating with ACCA",
       "titleZh": "来与ACCA一起体验划龙舟",
       "sourceSummary": "Looking for a new fitness challenge? Dragon boating is fun, fast, addictive, and the ultimate team sport.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T16:27:59.680951Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6116-2026-12-28": {
-      "sourceTitle": "Rooftop Comedy - Glebe",
-      "titleZh": "屋顶喜剧 - 格莱贝",
-      "sourceSummary": "The funniest comedians in Sydney are coming to The Drummer every month!",
       "summaryZh": "",
       "translatedAt": "2026-12-26T16:27:59.680951Z",
       "provider": "MyMemory (free, best effort)"
@@ -317,68 +277,84 @@
       "translatedAt": "2026-12-27T16:59:01.784433Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-28": {
+    "city-4128-2026-12-29": {
       "sourceTitle": "Curtains Jazz Festival",
       "titleZh": "库尔蒂内斯爵士音乐节",
       "sourceSummary": "Live Jazz at Curtains Jazz Club",
       "summaryZh": "",
-      "translatedAt": "2026-12-28T02:11:31.643163Z",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6384-2026-12-28": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦幻骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+    "city-6997-2026-12-29": {
+      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
+      "titleZh": "面向5–12岁儿童的科技与创意假日营",
+      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
       "summaryZh": "",
-      "translatedAt": "2026-12-28T02:11:31.643163Z",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-11824-2026-12-28": {
+    "city-5193-2026-12-29": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“人生剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
+      "summaryZh": "",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11824-2026-12-29": {
       "sourceTitle": "Christmas under the lucky stars at Market City",
       "titleZh": "在Market City的幸运星下欢度圣诞",
       "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
       "summaryZh": "",
-      "translatedAt": "2026-12-28T02:11:31.643163Z",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-16364-2026-12-28": {
-      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
-      "titleZh": "悉尼富豪酒店的泰迪熊圣诞树",
-      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-28T02:11:31.643163Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-12-28": {
+    "city-5583-2026-12-29": {
       "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆练习一线瑜伽",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
       "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
       "summaryZh": "",
-      "translatedAt": "2026-12-28T02:11:31.643163Z",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-7399-2026-12-28": {
-      "sourceTitle": "Martin Place Christmas tree",
-      "titleZh": "马丁广场圣诞树",
-      "sourceSummary": "Experience the magic of Christmas.",
+    "city-6393-2026-12-29": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
       "summaryZh": "",
-      "translatedAt": "2026-12-28T02:11:31.643163Z",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-8494-2026-12-28": {
-      "sourceTitle": "Canopy of Light",
-      "titleZh": "光之穹顶",
-      "sourceSummary": "Transforming Pitt Street Mall",
+    "city-8434-2026-12-30": {
+      "sourceTitle": "Gen Xi",
+      "titleZh": "玄溪",
+      "sourceSummary": "Gen Xi is shaping its own future—and, increasingly, the future of the world around it.",
       "summaryZh": "",
-      "translatedAt": "2026-12-28T02:11:31.643163Z",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-14018-2026-12-30": {
-      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
-      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
-      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+    "city-7438-2026-12-31": {
+      "sourceTitle": "Free Salsa Classes in Surry Hills",
+      "titleZh": "萨里山的免费萨尔萨舞课程",
+      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
       "summaryZh": "",
-      "translatedAt": "2026-12-28T02:11:31.643163Z",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-3718-2027-01-11": {
+      "sourceTitle": "Forms and case management help in Mandarin and Hokkien",
+      "titleZh": "提供普通话和闽南语的表格和个案管理帮助",
+      "sourceSummary": "This free service is provided by Chinese Australian Services Society (CASS) trained volunteers and caseworkers.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5107-2027-01-11": {
+      "sourceTitle": "Stand-up comedy class - Sydney Comedy School",
+      "titleZh": "单口喜剧课程 - 悉尼喜剧学校",
+      "sourceSummary": "Join this free stand up comedy class to have fun, meet new people and improve your comedy and public speaking skills!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-28T20:50:54.641303Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
