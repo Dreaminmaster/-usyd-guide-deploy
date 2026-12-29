@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T20:50:54.641303Z",
+  "updatedAt": "2026-12-29T04:14:12.986688Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 44,
+  "count": 54,
   "entries": {
     "city-11790-2026-12-31": {
       "sourceTitle": "Le CTRL Freak: New Year's Eve",
@@ -355,6 +355,86 @@
       "sourceSummary": "Join this free stand up comedy class to have fun, meet new people and improve your comedy and public speaking skills!",
       "summaryZh": "",
       "translatedAt": "2026-12-28T20:50:54.641303Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6384-2026-12-29": {
+      "sourceTitle": "Dream Horse",
+      "titleZh": "梦幻骏马",
+      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-16364-2026-12-29": {
+      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
+      "titleZh": "悉尼富丽敦酒店的泰迪熊圣诞树",
+      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7399-2026-12-29": {
+      "sourceTitle": "Martin Place Christmas tree",
+      "titleZh": "马丁广场圣诞树",
+      "sourceSummary": "Experience the magic of Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8494-2026-12-29": {
+      "sourceTitle": "Canopy of Light",
+      "titleZh": "光之穹顶",
+      "sourceSummary": "Transforming Pitt Street Mall",
+      "summaryZh": "",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14018-2026-12-30": {
+      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
+      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
+      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-2015-2026-12-29": {
+      "sourceTitle": "Cirque du Soleil – Kooza",
+      "titleZh": "太阳马戏团 – Kooza",
+      "sourceSummary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6116-2027-01-07": {
+      "sourceTitle": "Rooftop Comedy - Glebe",
+      "titleZh": "屋顶喜剧 - 格莱贝",
+      "sourceSummary": "The funniest comedians in Sydney are coming to The Drummer every month!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15172-2027-01-11": {
+      "sourceTitle": "Teens Mixed Media Surrealist Scapes",
+      "titleZh": "青少年混合媒介超现实主义风景画",
+      "sourceSummary": "Teens create Dalí-inspired dreamscapes using painting, collage and surrealist drawing games.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "usyd-793bdc58-a5da-4e2f-9914-c36e2023608a-2027-02-17": {
+      "sourceTitle": "Quantum Future Talent 2027 Careers Fair",
+      "titleZh": "2027年量子未来人才招聘会",
+      "sourceSummary": "Join Quantum Future Talent (QFT) – Australia's largest quantum careers fair for students, researchers and early-career talent – to discover the in-demand skills, opportunities and connections for building a career in Australia’s rapidly growing quantum ecosyst",
+      "summaryZh": "加入量子未来人才（QFT）——澳大利亚面向学生、研究人员和职场新人的最大量子职业博览会——探索在澳大利亚快速发展的量子生态系统中发展职业生涯所需的技能、机会和人脉。",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "usyd-museum-playing-diotima-2027-02-04": {
+      "sourceTitle": "Playing Diotima: A performance",
+      "titleZh": "演绎狄奥提玛：一场表演",
+      "sourceSummary": "A performance as part of the 2027 ASCS conference",
+      "summaryZh": "作为2027年ASCS大会的一部分的演出",
+      "translatedAt": "2026-12-29T04:14:12.986688Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
