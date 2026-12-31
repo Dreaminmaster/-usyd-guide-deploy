@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T21:19:09.693492Z",
+  "updatedAt": "2026-12-31T02:48:20.754350Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 54,
+  "count": 60,
   "entries": {
     "city-11790-2026-12-31": {
       "sourceTitle": "Le CTRL Freak: New Year's Eve",
@@ -435,6 +435,54 @@
       "sourceSummary": "Experience the magic of Christmas.",
       "summaryZh": "",
       "translatedAt": "2026-12-30T21:19:09.693492Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8494-2026-12-31": {
+      "sourceTitle": "Canopy of Light",
+      "titleZh": "光之穹顶",
+      "sourceSummary": "Transforming Pitt Street Mall",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T02:48:20.754350Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6261-2027-01-06": {
+      "sourceTitle": "Salsa Wednesdays at Hay St",
+      "titleZh": "海街周三萨尔萨舞之夜",
+      "sourceSummary": "Turn your midweek into a dance floor –  lesson, DJ and live Latin music.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T02:48:20.754350Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7517-2027-01-06": {
+      "sourceTitle": "Free Salsa Classes in Kings Cross",
+      "titleZh": "国王十字区的免费萨尔萨舞课程",
+      "sourceSummary": "Discover the fun and energy of salsa with our Wednesday night classes in Kings Cross",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T02:48:20.754350Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-10490-2027-01-13": {
+      "sourceTitle": "School holidays - Mini underwater world craft",
+      "titleZh": "学校假期 - 微型水下世界手工",
+      "sourceSummary": "Create a colourful underwater world using recycled materials in this fun, hands-on craft activity.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T02:48:20.754350Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15193-2027-01-13": {
+      "sourceTitle": "Science Art: Craft 3D Illusions (ages 13–18)",
+      "titleZh": "科学与艺术：制作3D错觉（13–18岁）",
+      "sourceSummary": "Explore the science behind 3D illusions and craft impossible shapes in this hands-on workshop.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T02:48:20.754350Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-2015-2026-12-31": {
+      "sourceTitle": "Cirque du Soleil – Kooza",
+      "titleZh": "太阳马戏团 – Kooza",
+      "sourceSummary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T02:48:20.754350Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
