@@ -1,10 +1,309 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T02:48:09.526043Z",
-  "sourceCheckedAt": "2026-12-31T02:48:20.631Z",
+  "checkedAt": "2026-12-31T17:55:54.946044Z",
+  "sourceCheckedAt": "2026-12-31T17:56:12.446Z",
   "hasBaseline": true,
-  "latest": [],
+  "latest": [
+    {
+      "kind": "possible_reschedule",
+      "id": "city-6997-2027-01-01",
+      "title": "Tech & Creative Holiday Camps for ages 5–12",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tech-and-creative-holiday-camps-for-ages-5-12",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-5193-2027-01-01",
+      "title": "Theatre of Life Exhibition",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/theatre-of-life-exhibition",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-5583-2027-01-01",
+      "title": "Frontline yoga at the Anzac Memorial",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-6393-2027-01-01",
+      "title": "OK? Ok, ok…",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/ok-ok-ok",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-8434-2027-01-01",
+      "title": "Gen Xi",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/gen-xi",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-11824-2027-01-01",
+      "title": "Christmas under the lucky stars at Market City",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-2015-2027-01-01",
+      "title": "Cirque du Soleil – Kooza",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-7438-2027-01-04",
+      "title": "Free Salsa Classes in Surry Hills",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-04",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-salsa-classes-in-moore-park",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-3901-2027-01-07",
+      "title": "DJ Nights",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-07",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dj-nights",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "new",
+      "id": "city-15186-2027-01-14",
+      "title": "Robotics 101 For Teens (ages 13-18)",
+      "date": "2027-01-14",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/school-holiday-fun-robotics-101-for-teens-ages-13-18",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-12895-2027-01-14",
+      "title": "Scrappy Bugs: Hand sewing workshop",
+      "date": "2027-01-14",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/handmade-for-the-holidays-hand-sewing-workshop-copy",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15219-2027-01-14",
+      "title": "Shut Up and Write!",
+      "date": "2027-01-14",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/shut-up-and-write-copy",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-7146-2027-01-14",
+      "title": "Open Day: Sydney Swans x ISCA Diploma of Sport Management",
+      "date": "2027-01-14",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/open-day-sydney-swans-x-isca-diploma-of-sport-management",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "usyd-e1db88bb-8200-4bb8-b947-a27e4ec899e2-2027-02-20",
+      "title": "Harbour Voices at Seymour",
+      "date": "2027-02-20",
+      "url": "https://whatson.sydney.edu.au/event/e1db88bb-8200-4bb8-b947-a27e4ec899e2/Harbour-Voices-at-Seymour",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    }
+  ],
   "history": [
+    {
+      "kind": "possible_reschedule",
+      "id": "city-6997-2027-01-01",
+      "title": "Tech & Creative Holiday Camps for ages 5–12",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tech-and-creative-holiday-camps-for-ages-5-12",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-5193-2027-01-01",
+      "title": "Theatre of Life Exhibition",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/theatre-of-life-exhibition",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-5583-2027-01-01",
+      "title": "Frontline yoga at the Anzac Memorial",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-6393-2027-01-01",
+      "title": "OK? Ok, ok…",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/ok-ok-ok",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-8434-2027-01-01",
+      "title": "Gen Xi",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/gen-xi",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-11824-2027-01-01",
+      "title": "Christmas under the lucky stars at Market City",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-2015-2027-01-01",
+      "title": "Cirque du Soleil – Kooza",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-01",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-7438-2027-01-04",
+      "title": "Free Salsa Classes in Surry Hills",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-04",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/free-salsa-classes-in-moore-park",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "possible_reschedule",
+      "id": "city-3901-2027-01-07",
+      "title": "DJ Nights",
+      "oldDate": "2026-12-31",
+      "date": "2027-01-07",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dj-nights",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "Date differs across public snapshots; verify at organiser."
+    },
+    {
+      "kind": "new",
+      "id": "city-15186-2027-01-14",
+      "title": "Robotics 101 For Teens (ages 13-18)",
+      "date": "2027-01-14",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/school-holiday-fun-robotics-101-for-teens-ages-13-18",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-12895-2027-01-14",
+      "title": "Scrappy Bugs: Hand sewing workshop",
+      "date": "2027-01-14",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/handmade-for-the-holidays-hand-sewing-workshop-copy",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-15219-2027-01-14",
+      "title": "Shut Up and Write!",
+      "date": "2027-01-14",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/shut-up-and-write-copy",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "city-7146-2027-01-14",
+      "title": "Open Day: Sydney Swans x ISCA Diploma of Sport Management",
+      "date": "2027-01-14",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/open-day-sydney-swans-x-isca-diploma-of-sport-management",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "usyd-e1db88bb-8200-4bb8-b947-a27e4ec899e2-2027-02-20",
+      "title": "Harbour Voices at Seymour",
+      "date": "2027-02-20",
+      "url": "https://whatson.sydney.edu.au/event/e1db88bb-8200-4bb8-b947-a27e4ec899e2/Harbour-Voices-at-Seymour",
+      "priority": "low",
+      "detectedAt": "2026-12-31T17:55:54.946044Z",
+      "notice": "First observed in Radar snapshot"
+    },
     {
       "kind": "possible_reschedule",
       "id": "city-4128-2026-12-31",
@@ -895,162 +1194,13 @@
       "priority": "low",
       "detectedAt": "2026-12-26T02:22:23.809609Z",
       "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-7399-2026-12-26",
-      "title": "Martin Place Christmas tree",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2026-12-26T02:22:23.809609Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-4128-2026-12-26",
-      "title": "Curtains Jazz Festival",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/curtains-jazz-festival",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5583-2026-12-26",
-      "title": "Frontline yoga at the Anzac Memorial",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8434-2026-12-26",
-      "title": "Gen Xi",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/gen-xi",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8272-2026-12-26",
-      "title": "Floating Christmas Tree",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/floating-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-11824-2026-12-26",
-      "title": "Christmas under the lucky stars at Market City",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-2015-2026-12-26",
-      "title": "Cirque du Soleil – Kooza",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-26",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6997-2026-12-28",
-      "title": "Tech & Creative Holiday Camps for ages 5–12",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-28",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tech-and-creative-holiday-camps-for-ages-5-12",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5193-2026-12-28",
-      "title": "Theatre of Life Exhibition",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-28",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/theatre-of-life-exhibition",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6393-2026-12-28",
-      "title": "OK? Ok, ok…",
-      "oldDate": "2026-12-25",
-      "date": "2026-12-28",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/ok-ok-ok",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-15250-2027-01-08",
-      "title": "TGIF Date Night in Crows Nest | Ages 35-49",
-      "date": "2027-01-08",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tgif-date-night-in-crows-nest-ages-35-49",
-      "priority": "low",
-      "detectedAt": "2026-12-25T17:15:14.294902Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6384-2026-12-25",
-      "title": "Dream Horse",
-      "date": "2026-12-25",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dream-horse",
-      "priority": "low",
-      "detectedAt": "2026-12-25T02:37:31.664008Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-11857-2026-12-25",
-      "title": "The Rocks Markets: Christmas Edition",
-      "date": "2026-12-25",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/the-rocks-markets-christmas-edition",
-      "priority": "low",
-      "detectedAt": "2026-12-25T02:37:31.664008Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-12921-2026-12-25",
-      "title": "Sydney Town Hall Christmas lights show",
-      "date": "2026-12-25",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
-      "priority": "low",
-      "detectedAt": "2026-12-25T02:37:31.664008Z",
-      "notice": "First observed in Radar snapshot"
     }
   ],
   "counts": {
-    "new": 0,
+    "new": 5,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 0,
+    "possibleReschedule": 9,
     "notObserved": 0
   },
   "warning": "A missing listing is NOT confirmation of cancellation. See original organiser."

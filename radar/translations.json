@@ -1,26 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T02:48:20.754350Z",
+  "updatedAt": "2026-12-31T17:56:12.540343Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 60,
+  "count": 53,
   "entries": {
-    "city-11790-2026-12-31": {
-      "sourceTitle": "Le CTRL Freak: New Year's Eve",
-      "titleZh": "Le CTRL Freak：除夕夜",
-      "sourceSummary": "Dance to Balearic beats, disco and house at Razz Room with UNDR CTRL's New Year's Eve party.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-20T15:42:29.988604Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-8274-2026-12-31": {
-      "sourceTitle": "New Year's Eve at Darling Harbour",
-      "titleZh": "达令港跨年夜",
-      "sourceSummary": "Darling Harbour is your ultimate destination to ring in 2026!",
-      "summaryZh": "",
-      "translatedAt": "2026-12-20T15:42:29.988604Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-baf24de8-5514-4350-be80-52dafc9e5489-2027-01-12": {
       "sourceTitle": "Escape from Pompeii!",
       "titleZh": "逃离庞贝！",
@@ -77,14 +61,6 @@
       "translatedAt": "2026-12-25T02:37:43.073815Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-3901-2026-12-31": {
-      "sourceTitle": "DJ Nights",
-      "titleZh": "DJ之夜",
-      "sourceSummary": "Thursdays just got better!",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T02:22:40.812738Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-15285-2027-01-06": {
       "sourceTitle": "Laneway Cinema at The Rocks",
       "titleZh": "岩石区巷道电影院",
@@ -113,14 +89,6 @@
       "sourceTitle": "Come & Try Dragon Boating with ACCA",
       "titleZh": "来与ACCA一起体验划龙舟",
       "sourceSummary": "Looking for a new fitness challenge? Dragon boating is fun, fast, addictive, and the ultimate team sport.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-26T16:27:59.680951Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-17465-2026-12-31": {
-      "sourceTitle": "New Year’s Eve | The Last Sunset at Untied",
-      "titleZh": "除夕夜 | Untied 的最后一抹夕阳",
-      "sourceSummary": "Rooftop drinks, canapés, frozen cocktails and DJs celebrate New Year's Eve above Barangaroo.",
       "summaryZh": "",
       "translatedAt": "2026-12-26T16:27:59.680951Z",
       "provider": "MyMemory (free, best effort)"
@@ -237,14 +205,6 @@
       "translatedAt": "2026-12-27T16:59:01.784433Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-7438-2026-12-31": {
-      "sourceTitle": "Free Salsa Classes in Surry Hills",
-      "titleZh": "萨里山的免费萨尔萨舞课程",
-      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
-      "summaryZh": "",
-      "translatedAt": "2026-12-28T20:50:54.641303Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-3718-2027-01-11": {
       "sourceTitle": "Forms and case management help in Mandarin and Hokkien",
       "titleZh": "提供普通话和闽南语的表格和个案管理帮助",
@@ -357,94 +317,6 @@
       "translatedAt": "2026-12-30T02:44:31.789443Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-4128-2026-12-31": {
-      "sourceTitle": "Curtains Jazz Festival",
-      "titleZh": "库尔蒂内斯爵士音乐节",
-      "sourceSummary": "Live Jazz at Curtains Jazz Club",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6997-2026-12-31": {
-      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
-      "titleZh": "面向5–12岁儿童的科技与创意假日营",
-      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5193-2026-12-31": {
-      "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
-      "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6384-2026-12-31": {
-      "sourceTitle": "Dream Horse",
-      "titleZh": "梦幻骏马",
-      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2026-12-31": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-14018-2026-12-31": {
-      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
-      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
-      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-16364-2026-12-31": {
-      "sourceTitle": "Teddy Bear Christmas Tree at The Fullerton Hotel Sydney",
-      "titleZh": "悉尼富丽敦酒店的泰迪熊圣诞树",
-      "sourceSummary": "The teddy bear Christmas tree features over 1,000 handcrafted bears and a new fluffy snowman bear.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2026-12-31": {
-      "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
-      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6393-2026-12-31": {
-      "sourceTitle": "OK? Ok, ok…",
-      "titleZh": "行行行",
-      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-7399-2026-12-31": {
-      "sourceTitle": "Martin Place Christmas tree",
-      "titleZh": "马丁广场圣诞树",
-      "sourceSummary": "Experience the magic of Christmas.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-30T21:19:09.693492Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-8494-2026-12-31": {
-      "sourceTitle": "Canopy of Light",
-      "titleZh": "光之穹顶",
-      "sourceSummary": "Transforming Pitt Street Mall",
-      "summaryZh": "",
-      "translatedAt": "2026-12-31T02:48:20.754350Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-6261-2027-01-06": {
       "sourceTitle": "Salsa Wednesdays at Hay St",
       "titleZh": "海街周三萨尔萨舞之夜",
@@ -477,12 +349,84 @@
       "translatedAt": "2026-12-31T02:48:20.754350Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-2015-2026-12-31": {
-      "sourceTitle": "Cirque du Soleil – Kooza",
-      "titleZh": "太阳马戏团 – Kooza",
-      "sourceSummary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
+    "city-15186-2027-01-14": {
+      "sourceTitle": "Robotics 101 For Teens (ages 13-18)",
+      "titleZh": "青少年机器人学入门（13-18岁）",
+      "sourceSummary": "Introductory robotics workshop coding motors and sensors with VEX IQ for teens aged 13 to 18.",
       "summaryZh": "",
-      "translatedAt": "2026-12-31T02:48:20.754350Z",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6997-2027-01-01": {
+      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
+      "titleZh": "面向5–12岁儿童的科技与创意假日营",
+      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5193-2027-01-01": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“人生剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11824-2027-01-01": {
+      "sourceTitle": "Christmas under the lucky stars at Market City",
+      "titleZh": "在Market City的幸运星下欢度圣诞",
+      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5583-2027-01-01": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6393-2027-01-01": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7438-2027-01-04": {
+      "sourceTitle": "Free Salsa Classes in Surry Hills",
+      "titleZh": "萨里山的免费萨尔萨舞课程",
+      "sourceSummary": "Discover the fun and energy of salsa with our Thursday night classes in Surry Hills",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-3901-2027-01-07": {
+      "sourceTitle": "DJ Nights",
+      "titleZh": "DJ之夜",
+      "sourceSummary": "Thursdays just got better!",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-12895-2027-01-14": {
+      "sourceTitle": "Scrappy Bugs: Hand sewing workshop",
+      "titleZh": "Scrappy Bugs：手工缝纫工坊",
+      "sourceSummary": "Hand sew a buggy character.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15219-2027-01-14": {
+      "sourceTitle": "Shut Up and Write!",
+      "titleZh": "闭嘴，写吧！",
+      "sourceSummary": "Join fellow writers each week to show up, sit down, and get words on the page.",
+      "summaryZh": "",
+      "translatedAt": "2026-12-31T17:56:12.540343Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
