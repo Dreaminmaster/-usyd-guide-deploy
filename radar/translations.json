@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T02:47:03.138506Z",
+  "updatedAt": "2027-01-01T18:16:44.455430Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 56,
+  "count": 60,
   "entries": {
     "usyd-baf24de8-5514-4350-be80-52dafc9e5489-2027-01-12": {
       "sourceTitle": "Escape from Pompeii!",
@@ -357,46 +357,6 @@
       "translatedAt": "2026-12-31T17:56:12.540343Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-6997-2027-01-01": {
-      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
-      "titleZh": "面向5–12岁儿童的科技与创意假日营",
-      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
-      "summaryZh": "",
-      "translatedAt": "2026-12-31T17:56:12.540343Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5193-2027-01-01": {
-      "sourceTitle": "Theatre of Life Exhibition",
-      "titleZh": "“人生剧场”展览",
-      "sourceSummary": "Welcome to the Theatre of Life",
-      "summaryZh": "",
-      "translatedAt": "2026-12-31T17:56:12.540343Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-11824-2027-01-01": {
-      "sourceTitle": "Christmas under the lucky stars at Market City",
-      "titleZh": "在Market City的幸运星下欢度圣诞",
-      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-31T17:56:12.540343Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-5583-2027-01-01": {
-      "sourceTitle": "Frontline yoga at the Anzac Memorial",
-      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
-      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
-      "summaryZh": "",
-      "translatedAt": "2026-12-31T17:56:12.540343Z",
-      "provider": "MyMemory (free, best effort)"
-    },
-    "city-6393-2027-01-01": {
-      "sourceTitle": "OK? Ok, ok…",
-      "titleZh": "行行行",
-      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
-      "summaryZh": "",
-      "translatedAt": "2026-12-31T17:56:12.540343Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "city-7438-2027-01-04": {
       "sourceTitle": "Free Salsa Classes in Surry Hills",
       "titleZh": "萨里山的免费萨尔萨舞课程",
@@ -437,20 +397,92 @@
       "translatedAt": "2027-01-01T02:47:03.138506Z",
       "provider": "MyMemory (free, best effort)"
     },
-    "city-2015-2027-01-01": {
-      "sourceTitle": "Cirque du Soleil – Kooza",
-      "titleZh": "太阳马戏团 – Kooza",
-      "sourceSummary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
-      "summaryZh": "",
-      "translatedAt": "2027-01-01T02:47:03.138506Z",
-      "provider": "MyMemory (free, best effort)"
-    },
     "usyd-e1db88bb-8200-4bb8-b947-a27e4ec899e2-2027-02-20": {
       "sourceTitle": "Harbour Voices at Seymour",
       "titleZh": "西摩的港湾之声",
       "sourceSummary": "An invitation for you to Come & Sing Celebrating AIDA, this year’s Opera on Sydney Harbour 费用说明：paid",
       "summaryZh": "",
       "translatedAt": "2027-01-01T02:47:03.138506Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6997-2027-01-04": {
+      "sourceTitle": "Tech & Creative Holiday Camps for ages 5–12",
+      "titleZh": "面向5–12岁儿童的科技与创意假日营",
+      "sourceSummary": "Hands-on activities in coding, robotics, Minecraft, Roblox, animation, crafting and more for fun learning these holidays",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6384-2027-01-02": {
+      "sourceTitle": "Dream Horse",
+      "titleZh": "梦幻骏马",
+      "sourceSummary": "A site-specific exhibition that transforms the street-facing vitrine into an oversized toy box for everyone.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5193-2027-01-04": {
+      "sourceTitle": "Theatre of Life Exhibition",
+      "titleZh": "“人生剧场”展览",
+      "sourceSummary": "Welcome to the Theatre of Life",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-11824-2027-01-02": {
+      "sourceTitle": "Christmas under the lucky stars at Market City",
+      "titleZh": "在Market City的幸运星下欢度圣诞",
+      "sourceSummary": "Spectacular Christmas light installation and festive experiences at Market City in Sydney's Chinatown.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-14018-2027-01-02": {
+      "sourceTitle": "Christmas, once upon a time at Vaucluse House",
+      "titleZh": "圣诞节，很久以前在沃克卢斯庄园",
+      "sourceSummary": "Experience the warmth and wonder of Christmas, once upon a time, with a magical Victorian Christmas at Vaucluse House.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-5583-2027-01-02": {
+      "sourceTitle": "Frontline yoga at the Anzac Memorial",
+      "titleZh": "在澳新军团纪念馆（Anzac Memorial）练习一线瑜伽",
+      "sourceSummary": "Australia's first and only national yoga program for first responders, emergency services and military veterans",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7399-2027-01-02": {
+      "sourceTitle": "Martin Place Christmas tree",
+      "titleZh": "马丁广场圣诞树",
+      "sourceSummary": "Experience the magic of Christmas.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8494-2027-01-02": {
+      "sourceTitle": "Canopy of Light",
+      "titleZh": "光之穹顶",
+      "sourceSummary": "Transforming Pitt Street Mall",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-6393-2027-01-04": {
+      "sourceTitle": "OK? Ok, ok…",
+      "titleZh": "行行行",
+      "sourceSummary": "Part of the Transience series by Wong Ching Yee (Jenny) 黃靜儀. The assemblage has had many lives and continues to evolve.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-15061-2027-01-15": {
+      "sourceTitle": "School holidays - Weaving wonders",
+      "titleZh": "学校假期 - 编织奇迹",
+      "sourceSummary": "Weave, thread and create in this colourful workshop for young makers.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T18:16:44.455430Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
