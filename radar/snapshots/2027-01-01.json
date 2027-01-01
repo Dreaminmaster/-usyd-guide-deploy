@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T17:56:12.446Z",
-  "archivedAt": "2026-12-31T17:55:54.946044Z",
+  "checkedAt": "2027-01-01T02:47:02.921Z",
+  "archivedAt": "2027-01-01T02:46:46.532881Z",
   "timezone": "Australia/Sydney",
   "today": "2027-01-01",
   "status": "ok",
@@ -16,7 +16,7 @@
     "gptEnriched": 0,
     "successfulSources": 3,
     "failedSources": 0,
-    "fetchMs": 17004
+    "fetchMs": 15656
   },
   "coverage": {
     "sourceCount": 25,
@@ -139,7 +139,7 @@
       "url": "https://whatson.sydney.edu.au/events",
       "status": "partial",
       "message": "已通过官方公开活动查询接口读取 11 条未来活动（10 页）；结果较多，已达到安全分页上限",
-      "checkedAt": "2026-12-31T17:56:12.394Z",
+      "checkedAt": "2027-01-01T02:47:02.883Z",
       "recordCount": 11
     },
     {
@@ -147,7 +147,7 @@
       "url": "https://usu.edu.au/events/usu-events/",
       "status": "partial",
       "message": "页面可访问，但未能可靠识别新增公开活动",
-      "checkedAt": "2026-12-31T17:55:56.989Z",
+      "checkedAt": "2027-01-01T02:46:48.675Z",
       "recordCount": 0
     },
     {
@@ -155,7 +155,7 @@
       "url": "https://nsw.nteu.au/sydney/news/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-31T17:55:58.754Z",
+      "checkedAt": "2027-01-01T02:46:49.637Z",
       "recordCount": 0
     },
     {
@@ -163,7 +163,7 @@
       "url": "https://nteufightback.org/strike/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-31T17:55:56.923Z",
+      "checkedAt": "2027-01-01T02:46:48.732Z",
       "recordCount": 0
     },
     {
@@ -171,7 +171,7 @@
       "url": "https://supra.net.au/events/",
       "status": "partial",
       "message": "已验证来源可以访问；此来源暂未建立可靠的活动提取，不能视作完成监测。",
-      "checkedAt": "2026-12-31T17:55:58.389Z",
+      "checkedAt": "2027-01-01T02:46:49.781Z",
       "recordCount": 0
     },
     {
@@ -180,7 +180,7 @@
       "status": "failed",
       "recordCount": 0,
       "message": "访问或提取失败：HTTP 403",
-      "checkedAt": "2026-12-31T17:55:56.770Z"
+      "checkedAt": "2027-01-01T02:46:48.612Z"
     },
     {
       "name": "Service NSW · 官方资讯",
@@ -188,7 +188,7 @@
       "status": "ok",
       "recordCount": 2,
       "message": "已自动提取 2 则官方资讯（发布日不是活动日期）",
-      "checkedAt": "2026-12-31T17:55:56.823Z"
+      "checkedAt": "2027-01-01T02:46:48.664Z"
     },
     {
       "name": "NSW Government · 节庆活动",
@@ -196,7 +196,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-31T17:55:56.807Z"
+      "checkedAt": "2027-01-01T02:46:48.810Z"
     },
     {
       "name": "Transport for NSW · 出行警报",
@@ -204,7 +204,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-31T17:55:58.289Z"
+      "checkedAt": "2027-01-01T02:46:48.928Z"
     },
     {
       "name": "USYD Students · 学生服务",
@@ -212,7 +212,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-31T17:55:57.710Z"
+      "checkedAt": "2027-01-01T02:46:49.359Z"
     },
     {
       "name": "USYD SRC · 本科生权益",
@@ -220,7 +220,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-31T17:55:58.083Z"
+      "checkedAt": "2027-01-01T02:46:49.701Z"
     },
     {
       "name": "SUPRA · 研究生权益",
@@ -228,7 +228,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "来源可访问，尚未完成结构化内容收录；仅供查询和后续接入",
-      "checkedAt": "2026-12-31T17:55:58.257Z"
+      "checkedAt": "2027-01-01T02:46:49.895Z"
     },
     {
       "name": "USU · 全部公开活动",
@@ -236,7 +236,7 @@
       "status": "ok",
       "recordCount": 0,
       "message": "已读取 2 个官方活动页面，解析到 0 条日程",
-      "checkedAt": "2026-12-31T17:55:57.078Z"
+      "checkedAt": "2027-01-01T02:46:48.944Z"
     },
     {
       "name": "Transport for NSW · 官方新闻",
@@ -244,7 +244,7 @@
       "status": "ok",
       "recordCount": 12,
       "message": "解析 12 条交通消息，注意新闻日期不等于出行事故发生日",
-      "checkedAt": "2026-12-31T17:55:59.496Z"
+      "checkedAt": "2027-01-01T02:46:50.886Z"
     },
     {
       "name": "SUPRA · 活动接口",
@@ -252,7 +252,7 @@
       "status": "ok",
       "recordCount": 4,
       "message": "已读取官方活动接口；研究生专属活动不代表 CET 语言班可参加",
-      "checkedAt": "2026-12-31T17:55:58.204Z"
+      "checkedAt": "2027-01-01T02:46:49.822Z"
     },
     {
       "name": "SRC · 本科生代表组织活动",
@@ -260,7 +260,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "网页可访问，但没有识别到未来日期明确的活动",
-      "checkedAt": "2026-12-31T17:55:57.807Z"
+      "checkedAt": "2027-01-01T02:46:49.650Z"
     },
     {
       "name": "City of Sydney · Workshops",
@@ -268,7 +268,7 @@
       "status": "ok",
       "recordCount": 19,
       "message": "Official event-search JSON returned 19 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-31T17:55:56.089Z"
+      "checkedAt": "2027-01-01T02:46:47.847Z"
     },
     {
       "name": "City of Sydney · Technology",
@@ -276,7 +276,7 @@
       "status": "ok",
       "recordCount": 6,
       "message": "Official event-search JSON returned 6 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-31T17:55:56.089Z"
+      "checkedAt": "2027-01-01T02:46:47.847Z"
     },
     {
       "name": "City of Sydney · Coding",
@@ -284,7 +284,7 @@
       "status": "ok",
       "recordCount": 14,
       "message": "Official event-search JSON returned 14 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-31T17:55:56.089Z"
+      "checkedAt": "2027-01-01T02:46:47.847Z"
     },
     {
       "name": "City of Sydney · Seminars",
@@ -292,7 +292,7 @@
       "status": "ok",
       "recordCount": 1,
       "message": "Official event-search JSON returned 1 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-31T17:55:56.089Z"
+      "checkedAt": "2027-01-01T02:46:47.847Z"
     },
     {
       "name": "City of Sydney · Festivals",
@@ -300,7 +300,7 @@
       "status": "ok",
       "recordCount": 7,
       "message": "Official event-search JSON returned 7 matches; only verified upcoming start dates are included; this is not exhaustive",
-      "checkedAt": "2026-12-31T17:55:56.089Z"
+      "checkedAt": "2027-01-01T02:46:47.847Z"
     },
     {
       "name": "University of Sydney · Chau Chak Wing Museum",
@@ -308,7 +308,7 @@
       "status": "ok",
       "recordCount": 4,
       "message": "5 structured listings parsed; 4 upcoming verified start dates; multi-day activities are not expanded into unverified sessions",
-      "checkedAt": "2026-12-31T17:55:56.089Z"
+      "checkedAt": "2027-01-01T02:46:47.847Z"
     },
     {
       "name": "University of Sydney · Sydney Ideas",
@@ -316,7 +316,7 @@
       "status": "partial",
       "recordCount": 0,
       "message": "45 structured listings parsed; 0 upcoming verified start dates; multi-day activities are not expanded into unverified sessions",
-      "checkedAt": "2026-12-31T17:55:56.089Z"
+      "checkedAt": "2027-01-01T02:46:47.847Z"
     },
     {
       "name": "USU · Official public event calendar",
@@ -324,14 +324,14 @@
       "status": "partial",
       "recordCount": 0,
       "message": "Read 2 event cards. Added only single-date official entries or explicitly confirmed Mon–Thu Exam Ready sessions; other ranges intentionally not expanded.",
-      "checkedAt": "2026-12-31T17:55:56.089Z"
+      "checkedAt": "2027-01-01T02:46:47.847Z"
     },
     {
       "name": "GPT-reviewed public discoveries (GitHub)",
       "url": "https://github.com/Dreaminmaster/-usyd-guide-deploy/blob/main/radar/ai-discoveries.json",
       "status": "ok",
       "recordCount": 0,
-      "checkedAt": "2026-12-31T17:55:56.239Z",
+      "checkedAt": "2027-01-01T02:46:48.155Z",
       "message": "Official or organiser source required. Public events only, no personal data."
     }
   ],

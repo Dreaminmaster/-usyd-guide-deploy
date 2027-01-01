@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T17:56:12.540343Z",
+  "updatedAt": "2027-01-01T02:47:03.138506Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 53,
+  "count": 56,
   "entries": {
     "usyd-baf24de8-5514-4350-be80-52dafc9e5489-2027-01-12": {
       "sourceTitle": "Escape from Pompeii!",
@@ -427,6 +427,30 @@
       "sourceSummary": "Join fellow writers each week to show up, sit down, and get words on the page.",
       "summaryZh": "",
       "translatedAt": "2026-12-31T17:56:12.540343Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-7146-2027-01-14": {
+      "sourceTitle": "Open Day: Sydney Swans x ISCA Diploma of Sport Management",
+      "titleZh": "开放日：悉尼天鹅队 x ISCA体育管理文凭",
+      "sourceSummary": "Study at the Sydney Swans HQ, be surrounded by elite athletes, coaches and staff.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T02:47:03.138506Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-2015-2027-01-01": {
+      "sourceTitle": "Cirque du Soleil – Kooza",
+      "titleZh": "太阳马戏团 – Kooza",
+      "sourceSummary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T02:47:03.138506Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "usyd-e1db88bb-8200-4bb8-b947-a27e4ec899e2-2027-02-20": {
+      "sourceTitle": "Harbour Voices at Seymour",
+      "titleZh": "西摩的港湾之声",
+      "sourceSummary": "An invitation for you to Come & Sing Celebrating AIDA, this year’s Opera on Sydney Harbour 费用说明：paid",
+      "summaryZh": "",
+      "translatedAt": "2027-01-01T02:47:03.138506Z",
       "provider": "MyMemory (free, best effort)"
     }
   }
