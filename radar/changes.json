@@ -1,10 +1,71 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T02:43:08.947918Z",
-  "sourceCheckedAt": "2027-01-02T02:43:21.321Z",
+  "checkedAt": "2027-01-02T16:56:30.582117Z",
+  "sourceCheckedAt": "2027-01-02T16:56:47.055Z",
   "hasBaseline": true,
-  "latest": [],
+  "latest": [
+    {
+      "kind": "new",
+      "id": "city-13976-2027-01-16",
+      "title": "Portrait drawing for beginners workshop",
+      "date": "2027-01-16",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/portrait-drawing-for-beginners-january-workshop",
+      "priority": "low",
+      "detectedAt": "2027-01-02T16:56:30.582117Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "usyd-museum-welcome-fest-ccwm-2027-2027-02-17",
+      "title": "Welcome Fest at the Chau Chak Wing Museum",
+      "date": "2027-02-17",
+      "url": "https://www.sydney.edu.au/museum/whats-on/talks-and-events/welcome-fest-ccwm-2027.html",
+      "priority": "low",
+      "detectedAt": "2027-01-02T16:56:30.582117Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "supra-267574-2027-03-09",
+      "title": "Migration webinar for 485 visa applicants",
+      "date": "2027-03-09",
+      "url": "https://supra.net.au/event/need-help-preparing-your-485-visa-application-8/",
+      "priority": "low",
+      "detectedAt": "2027-01-02T16:56:30.582117Z",
+      "notice": "First observed in Radar snapshot"
+    }
+  ],
   "history": [
+    {
+      "kind": "new",
+      "id": "city-13976-2027-01-16",
+      "title": "Portrait drawing for beginners workshop",
+      "date": "2027-01-16",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/portrait-drawing-for-beginners-january-workshop",
+      "priority": "low",
+      "detectedAt": "2027-01-02T16:56:30.582117Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "usyd-museum-welcome-fest-ccwm-2027-2027-02-17",
+      "title": "Welcome Fest at the Chau Chak Wing Museum",
+      "date": "2027-02-17",
+      "url": "https://www.sydney.edu.au/museum/whats-on/talks-and-events/welcome-fest-ccwm-2027.html",
+      "priority": "low",
+      "detectedAt": "2027-01-02T16:56:30.582117Z",
+      "notice": "First observed in Radar snapshot"
+    },
+    {
+      "kind": "new",
+      "id": "supra-267574-2027-03-09",
+      "title": "Migration webinar for 485 visa applicants",
+      "date": "2027-03-09",
+      "url": "https://supra.net.au/event/need-help-preparing-your-485-visa-application-8/",
+      "priority": "low",
+      "detectedAt": "2027-01-02T16:56:30.582117Z",
+      "notice": "First observed in Radar snapshot"
+    },
     {
       "kind": "new",
       "id": "city-6384-2027-01-02",
@@ -1021,40 +1082,10 @@
       "priority": "low",
       "detectedAt": "2026-12-27T01:36:25.488865Z",
       "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-7399-2026-12-27",
-      "title": "Martin Place Christmas tree",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-2015-2026-12-27",
-      "title": "Cirque du Soleil – Kooza",
-      "date": "2026-12-27",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-6270-2027-01-02",
-      "title": "Latin Nights - Block Party at Hay St",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/latin-nights-block-party-at-hay-st",
-      "priority": "low",
-      "detectedAt": "2026-12-27T01:36:25.488865Z",
-      "notice": "First observed in Radar snapshot"
     }
   ],
   "counts": {
-    "new": 0,
+    "new": 3,
     "newlyObserved": 0,
     "updated": 0,
     "possibleReschedule": 0,
