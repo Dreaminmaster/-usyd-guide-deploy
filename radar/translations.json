@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T18:16:44.455430Z",
+  "updatedAt": "2027-01-02T02:43:21.430013Z",
   "provider": "MyMemory",
   "notice": "Public event translations; verify crucial details at organiser.",
-  "count": 60,
+  "count": 62,
   "entries": {
     "usyd-baf24de8-5514-4350-be80-52dafc9e5489-2027-01-12": {
       "sourceTitle": "Escape from Pompeii!",
@@ -483,6 +483,22 @@
       "sourceSummary": "Weave, thread and create in this colourful workshop for young makers.",
       "summaryZh": "",
       "translatedAt": "2027-01-01T18:16:44.455430Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-8434-2027-01-02": {
+      "sourceTitle": "Gen Xi",
+      "titleZh": "玄溪",
+      "sourceSummary": "Gen Xi is shaping its own future—and, increasingly, the future of the world around it.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-02T02:43:21.430013Z",
+      "provider": "MyMemory (free, best effort)"
+    },
+    "city-2015-2027-01-02": {
+      "sourceTitle": "Cirque du Soleil – Kooza",
+      "titleZh": "太阳马戏团 – Kooza",
+      "sourceSummary": "Be swept away by this internationally acclaimed production of death-defying acrobatics and thrilling artistry.",
+      "summaryZh": "",
+      "translatedAt": "2027-01-02T02:43:21.430013Z",
       "provider": "MyMemory (free, best effort)"
     }
   }

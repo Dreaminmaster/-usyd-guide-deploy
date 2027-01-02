@@ -1,147 +1,9 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T18:16:27.579867Z",
-  "sourceCheckedAt": "2027-01-01T18:16:44.279Z",
+  "checkedAt": "2027-01-02T02:43:08.947918Z",
+  "sourceCheckedAt": "2027-01-02T02:43:21.321Z",
   "hasBaseline": true,
-  "latest": [
-    {
-      "kind": "new",
-      "id": "city-6384-2027-01-02",
-      "title": "Dream Horse",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/dream-horse",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5583-2027-01-02",
-      "title": "Frontline yoga at the Anzac Memorial",
-      "oldDate": "2027-01-01",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/frontline-yoga-at-the-anzac-memorial",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-8434-2027-01-02",
-      "title": "Gen Xi",
-      "oldDate": "2027-01-01",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/gen-xi",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-11824-2027-01-02",
-      "title": "Christmas under the lucky stars at Market City",
-      "oldDate": "2027-01-01",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-under-the-lucky-stars-at-market-city-2",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-14018-2027-01-02",
-      "title": "Christmas, once upon a time at Vaucluse House",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-celebrations-at-vaucluse-house",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-8494-2027-01-02",
-      "title": "Canopy of Light",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/pitt-st-mall-canopy-of-light",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-7399-2027-01-02",
-      "title": "Martin Place Christmas tree",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-2015-2027-01-02",
-      "title": "Cirque du Soleil – Kooza",
-      "oldDate": "2027-01-01",
-      "date": "2027-01-02",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/cirque-du-soleil-kooza",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6997-2027-01-04",
-      "title": "Tech & Creative Holiday Camps for ages 5–12",
-      "oldDate": "2027-01-01",
-      "date": "2027-01-04",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/tech-and-creative-holiday-camps-for-ages-5-12",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-5193-2027-01-04",
-      "title": "Theatre of Life Exhibition",
-      "oldDate": "2027-01-01",
-      "date": "2027-01-04",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/theatre-of-life-exhibition",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "possible_reschedule",
-      "id": "city-6393-2027-01-04",
-      "title": "OK? Ok, ok…",
-      "oldDate": "2027-01-01",
-      "date": "2027-01-04",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/ok-ok-ok",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "Date differs across public snapshots; verify at organiser."
-    },
-    {
-      "kind": "new",
-      "id": "city-8275-2027-01-06",
-      "title": "Rhythm n Bubs",
-      "date": "2027-01-06",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rhythm-n-bubs",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "First observed in Radar snapshot"
-    },
-    {
-      "kind": "new",
-      "id": "city-15061-2027-01-15",
-      "title": "School holidays - Weaving wonders",
-      "date": "2027-01-15",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/school-holidays-weaving-wonders-2",
-      "priority": "low",
-      "detectedAt": "2027-01-01T18:16:27.579867Z",
-      "notice": "First observed in Radar snapshot"
-    }
-  ],
+  "latest": [],
   "history": [
     {
       "kind": "new",
@@ -1192,10 +1054,10 @@
     }
   ],
   "counts": {
-    "new": 6,
+    "new": 0,
     "newlyObserved": 0,
     "updated": 0,
-    "possibleReschedule": 7,
+    "possibleReschedule": 0,
     "notObserved": 0
   },
   "warning": "A missing listing is NOT confirmation of cancellation. See original organiser."
